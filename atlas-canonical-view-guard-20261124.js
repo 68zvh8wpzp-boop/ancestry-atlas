@@ -29,7 +29,7 @@ function auditArk(e){
 }
 function reconcileAuditedSources(node,canonical){
   var sources=(canonical.evidence||[]).filter(function(e){
-    return typeof e.provenance==="string"&&(/FamilySearch record, reconciled against the November (?:25|26–27), 2026 source audit\./.test(e.provenance)||e.provenance.startsWith("Historical audit reconciliation, November 27, 2026.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. A077 Gooley deeds.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. Jessie existing approved evidence.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. Gooley existing approved records."));
+    return typeof e.provenance==="string"&&(/FamilySearch record, reconciled against the November (?:25|26–27), 2026 source audit\./.test(e.provenance)||e.provenance.startsWith("Historical audit reconciliation, November 27, 2026.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. A077 Gooley deeds.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. Jessie existing approved evidence.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. Gooley existing approved records.")||e.provenance.startsWith("Historical audit reconciliation, November 29, 2026. A368 Mary Ann death record."));
   });
   if(!sources.length)return;
   var gallery=Array.isArray(node.evidence)?node.evidence:[];
