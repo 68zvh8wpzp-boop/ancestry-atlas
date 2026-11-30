@@ -673,6 +673,21 @@ function validate(){
  }
 })();
 
+
+/* T61 — Missouri state archive original access: verified both pages, no duplicate binary. */
+(()=>{
+ const uri="https://www.sos.mo.gov/images/archives/deathcerts/1963/1963_00005708.PDF";
+ for(const id of ["isaiah_hill","russell_hill","davia_dunbar"]){
+  const p=DATA.nodes.find(n=>n.id===id);
+  const matches=p.evidence.filter(e=>e.sourcePage===uri);
+  if(matches.length!==1||matches[0].originalAsset)throw Error("T61 original link preflight "+id);
+  const e=matches[0];
+  e.originalAsset=uri;
+  e.sourceReference+=" On 30 November 2026 both pages of the official state facsimile were visually verified online. Page 2 is a licensed embalmer statement and contains no additional parental identification. Direct original PDF linked; local binary download failed, so no local byte copy or hash claimed.";
+  e.transcription+="\n[Reverse, separately inspected 30 November 2026: licensed embalmer statement signed; no further parental fields. Front identifies mother as David N. Dunbar; this is not corrected to Davia in the transcription.]";
+ }
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
