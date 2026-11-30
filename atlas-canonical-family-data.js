@@ -352,6 +352,19 @@ john.note+=" Three separate 1861 Canada East census entries in Barnston were exa
 })();
 
 
+ // T50: provenance QA: distinguish public page rendition from original clipping PDF; remove unsupported original-file pointer for photographic PDF.
+(function(){
+const n=DATA.nodes.find(x=>x.id==="marian_skinner"),j=DATA.nodes.find(x=>x.id==="jessie_irene_aurin"),a=DATA.nodes.find(x=>x.id==="brenay_ammon");
+const ob=n.evidence.find(e=>e.title==="Mother Jessie Skinner — 1956 obituary naming Mrs. Charles Brenay");
+const src=j.evidence.find(e=>e.title==="Jessie Skinner — 1956 Alpena News obituary");
+if(!ob||!src||ob.originalAsset!==src.full||src.originalAsset)throw Error("T50 obituary preflight");
+delete ob.originalAsset;ob.provenance+=" T50: displayed JPEG is a page rendition of the two-page clipping PDF; the complete PDF remains archived separately, not asserted to be this JPEG.";
+const pdf=a.evidence.find(e=>e.title==="Bringing Mom and Dad Home");
+if(!pdf||pdf.originalAsset!=="assets/marian-skinner/letters-original.pdf"||pdf.sourcePage!=="https://www.familysearch.org/en/memories/memory/238454116")throw Error("T50 Ammon preflight");
+delete pdf.originalAsset;pdf.provenance+=" T50: unrelated letters-PDF path removed from original link. The verified FamilySearch memory link and page-one preview are retained; original binary path requires verification before assignment.";
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
