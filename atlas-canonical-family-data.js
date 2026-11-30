@@ -649,6 +649,30 @@ function validate(){
  j.note+=" Wartime ration books record Jay and Marion in Vernon, Arizona, on 6 May 1942; the two Book One records share the issue date and local board.";
 })();
 
+
+/* T60 — citizenship timeline and documented identity disambiguation, no new source acquisition. */
+(()=>{
+ const p=DATA.nodes.find(n=>n.id==="charles_albert");
+ const facts=p.evidence.find(e=>e.title==="Naturalization — facts sheet and examiner’s certificate, 1919");
+ const petition=p.evidence.find(e=>e.title==="Naturalization — petition and witnesses, 24 October 1919");
+ const oath=p.evidence.find(e=>e.title==="Naturalization — signed oath and citizenship admission, 7 June 1920");
+ const father=p.evidence.find(e=>e.title==="Father's signed 1919 naturalization petition — Albert's Canadian birth");
+ if(!facts||!petition||!oath||!father||!oath.transcription.includes("1382452"))throw Error("T60 naturalization sources not reconciled");
+ p.note=p.note.replace("Clean Canadian-born anchor.","Multiple original records strongly corroborate his Canadian birth; the contemporary Ontario civil birth registration remains missing.");
+ p.note=p.note.replace("The 1950 citizenship field is a reported census answer, not the naturalization instrument.","His 24 October 1919 naturalization petition independently reports his birth in Arnstein, Ontario, on 29 March 1897. He signed the oath and was admitted to United States citizenship in Alpena County, Michigan, on 7 June 1920 (certificate 1382452). The 1950 citizenship field is a reported census answer, not the naturalization instrument. These historical facts do not by themselves determine citizenship under present Canadian law.");
+ p.hold={...p.hold,kind:"document",label:"Ontario 1897 birth registration or baptism remains unresolved. Prior original evidence: 1901 Ontario census, 1918 draft, 1919 father's petition, own 1919 petition and 1920 U.S. citizenship order."};
+ const common="Archives of Michigan, RG 2003-61, DGS 7790824, Alpena County Circuit Court Naturalization Records, 1824–1983, volume 12; petition volume 4, no. 321. Previously authenticated source audit, 25 September 2026; existing original scans and complete transcriptions retained.";
+ for(const [card,frame] of [[facts,"0692"],[petition,"0694"],[oath,"0696"]]){
+  card.sourceReference=[card.sourceReference,common+" Image "+frame+"."].filter(Boolean).join(" ");
+ }
+ father.summary+=" The same petition lists William Arthur separately, born in 1899. This distinction supports the earlier audit's exclusion of the 1920 parental-household entry for Auther Brenaz as evidence of Charles Albert's residence.";
+ const fatherNode=DATA.nodes.find(n=>n.id==="charles_godfrey"), motherNode=DATA.nodes.find(n=>n.id==="ida_mae");
+ for(const n of [fatherNode,motherNode]){
+  const c=n.evidence.find(e=>e.title==="The Brenay household — 1920 census");
+  if(c&&!c.summary.includes("William Arthur"))c.summary+=" The son recorded as Auther, aged 20, is more likely William Arthur than Charles Albert; the father's 1919 petition separately names the two sons. This row is not used to establish Charles Albert's 1920 residence.";
+ }
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
