@@ -606,6 +606,33 @@ function validate(){
  const g=DATA.nodes.find(p=>p.id==="jamar_webb").evidence.find(e=>e.title==="Jamar Webb grave marker — “Our Little Angel”");
  g.transcription="PREVIOUSLY DOCUMENTED MARKER INSCRIPTION: OUR LITTLE ANGEL / JAMAR / SON OF / JAMES & MARION WEBB / 9 NOV 1946 — 9 NOV 1946. From existing marker reading in provenance; no new image inspection.";
 })();
+
+/* T58 — Jamar civil death certificate and burial permit distinction; reconcile existing authenticated Jay audit. */
+(()=>{
+ const jamar=DATA.nodes.find(p=>p.id==="jamar_webb");
+ const permit=jamar.evidence.find(e=>e.title==="Arizona burial or removal permit — Jamar Webb");
+ const index=jamar.evidence.find(e=>e.title==="Arizona Deaths, 1870–1963 — Jamar Webb indexed entry");
+ if(!permit||!index)throw new Error("T58 expected Jamar evidence missing");
+ permit.sourcePage="https://www.familysearch.org/en/tree/person/memories/KJJH-XGL";
+ permit.provenance+=" The civil death certificate image is a separate source, not the permit image.";
+ index.kind="document";
+ index.title="Jamar Webb — original 1946 Arizona death certificate (with index citation)";
+ index.date="9 November 1946";
+ index.sourcePage="https://www.familysearch.org/ark:/61903/3:1:S3HY-DZ73-PDV";
+ index.sourceLevel="original";
+ index.sourceReference="Arizona death certificate, state file 5, FamilySearch original S3HY-DZ73-PDV, displayed frame 1205. Prior Jay audit cites FLJW-K43; earlier Jamar capture cites FLJW-K4S (microfilm 2114733, batch I00237-1). Index identifier discrepancy retained pending direct verification; stable original image identifier used.";
+ index.provenance="Jay_Webb_FamilySearch_Audit.md, previously authenticated original inspection. Original JPEG 2031 × 2657, SHA-256 50c98b84559f47f6b1ca7d5d5d8bfff01ec8a48c684c87474bfdfb45cd1fc0fd, library reference libfile_244cf56643c48191b9978447c26d82c7. Binary not transferred or independently re-read in T58.";
+ index.transcription="SELECTED PREVIOUSLY DOCUMENTED CIVIL CERTIFICATE FIELDS (not a full verbatim transcription): Jamar Webb; stillborn; Springerville, Arizona; father James Webb of Pinedale; mother Marian Brenay of Saginaw, Michigan; burial Vernon; informant James Webb of Vernon. Family recollection differs about survival and place of death; both accounts retained.";
+ index.summary="The previously inspected civil certificate names James Webb and Marian Brenay as parents, records Springerville and stillbirth, and identifies Vernon burial. The family recollection reports a brief life and death at St. Johns. The civil certificate and burial permit are separate documents.";
+ index.confidence="original previously visually inspected; selected audit extract; not freshly inspected";
+ for(const id of ["james_wilford","marion_brenay"]){
+  const p=DATA.nodes.find(n=>n.id===id);
+  p.evidence=p.evidence||[];
+  if(!p.evidence.some(e=>(e.sourcePage||"").includes("S3HY-DZ73-PDV")))p.evidence.push({...index});
+ }
+ jamar.note+=" The previously inspected civil death certificate (state file 5) explicitly reports stillbirth at Springerville; the burial permit is separately sourced. The family's differing recollection is preserved.";
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
