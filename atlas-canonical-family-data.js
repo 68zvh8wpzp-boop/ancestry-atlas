@@ -496,6 +496,45 @@ m.transcription="SELECTED CERTIFICATE FIELDS FROM PREVIOUSLY EXAMINED SCREEN REN
 })();
 
 
+ // T56: integrate existing Carling household readings, reuse the matching public 1880 facsimile.
+(function(){
+const get=(id,source)=>{const n=DATA.nodes.find(x=>x.id===id);const matches=n&&n.evidence.filter(x=>x.sourcePage===source);if(!matches||matches.length!==1||matches[0].transcription||matches[0].original_text)throw Error("T56 preflight "+id+" "+source);return matches[0];};
+const prefix="https://www.familysearch.org/ark:/61903/3:1:";
+for(const id of ["sarah_carling","isaac_carling","asenath_browning"]){
+ const e=get(id,prefix+"33SQ-GBS8-9G45");
+ e.transcription="SELECTED ORIGINAL ROWS (authenticated review 26 November 2026): line 1 Isaac V. Carlen, 28, farmer, born New York; line 4 Sarah, 4, born U.T., school column marked. Other rows not transcribed here. No relationships stated in this schedule.";
+ e.sourceReference="1860 U.S. census, Fillmore City, Millard County, Utah Territory, 12 July 1860, schedule p.101, dwelling 873, family 798, index MH27-BWG. Same original sheet already matched to Edward Webb Jr.'s separate Owens household, NARA facsimile leaf n172. No duplicate image acquisition.";
+ const c=get(id,prefix+"S3HY-XHRQ-RJG");
+ c.transcription="SELECTED ORIGINAL CONTINUATION ROWS (26 November 2026): lines 1–6 Olive, 7; Catherine, 5; Lydia M., 4; Martha, 3; Jesse, 1; Phoebe, 8/12 [fraction tentative]. All Utah-born. Line 7 begins a separate dwelling/family: Ann Carling, 65, England-born. Preceding sheet S3HY-XHRQ-13B contains Isaac and Elizabeth and the older children; do not infer formal relationship labels from either sheet.";
+ c.sourceReference="1870 U.S. census, Fillmore, Millard County, Utah Territory, handwritten p.7/stamped 338, DGS 004267907 item 1, viewer image 23; preceding p.6 image 22. Original JPG preserved 26 November 2026, SHA256 83992008ac1f546eb3b441d5a82d1f770aedb8083216da2f5aab30262b5d81b6.";
+}
+const o=get("sarah_carling",prefix+"33SQ-GYBJ-62X");
+const shared=DATA.nodes.find(x=>x.id==="edward_milo_jr").evidence.find(x=>x.title==="1880 census — Edward, Ellen and their children");
+if(!shared||shared.originalAsset!=="https://archive.org/download/10thcensus1336unit/page/n549.jpg"||!shared.full)throw Error("T56 exact page not confirmed");
+o.full=shared.full;o.originalAsset=shared.originalAsset;
+o.transcription="SELECTED ORIGINAL HOUSEHOLD FIELDS (26 November 2026; independently matched October 17 facsimile): line 40 Sarah E. Webb, 24, keeping house, born Utah, father New York, mother Illinois; line 41 Owen A., son, 2; line 42 Catherine A., daughter, 5/12, Dec in birth-month column. Children Utah-born, father Missouri, mother Utah. Edward M. and Ellen begin separate dwelling 138/family 171 on line 43.";
+o.sourceReference="1880 U.S. census, Orderville, Kane County, Utah Territory, ED29, manuscript p.19/stamped450C, dwelling137/family170, lines40–42; NARA T9 roll1336, FamilySearch DGS005162568 item6 image60/75. Same sheet verified and preserved via Internet Archive 10thcensus1336unit leaf549. Reader rendition shared with Edward's card; distinct household, no duplicate asset.";
+for(const id of ["sarah_carling","edward_milo_jr"]){
+ const e=get(id,prefix+"33S7-95H6-YGD");
+ e.transcription="SELECTED ORIGINAL SPANISH EXCERPTS (26 November 2026): el Día 7. siete de Febrero de 1912; falleció en este mismo punto á consecuencia de pulmonía el joven Burr Webb … natural de Woodruff Arizona … de 25 … años de edad, soltero artezano, hijo de los Señores Eduardo M. Webb y Sarah Webb; á las tres de la tarde de Día 6. seis de Enero; la inhumacion se verificó hoy á las 6. seis de la tarde. Not a full transcription.";
+ e.translation="Burr Webb, born Woodruff, Arizona, aged 25, unmarried, artisan, son of Eduardo M. Webb and Sarah Webb, died locally from pneumonia at 3 p.m. on 6 January. Appearance before civil registrar 7 February 1912; burial stated as today at 6 p.m. The interval is unusual and requires independent corroboration.";
+ e.sourceReference="Colonia Juárez, Chihuahua, civil death register, entry 6, continuation p.16. Original JPG preserved and date readings rechecked 26 November 2026; do not conflate registration and death dates.";
+ const b=get(id,prefix+"3Q9M-CSZL-S3JW-1");
+ b.transcription="SELECTED ORIGINAL INDEX-CARD FIELDS (26 November 2026): Webb, Laura Martha; Navajo; Snowflake; November 22, 1891; Edward Milo Webb; Sarah Elizabeth Carling. Card 314. Not the underlying birth certificate.";
+ b.sourceReference="Arizona birth index card 314, FamilySearch image 3Q9M-CSZL-S3JW-1, index Z4VW-71ZM. Original index-card JPG previously preserved. Underlying civil certificate outstanding.";
+}
+for(const [source,trans,ref] of [
+ ["33SQ-GR6D-SVD","Sarah E. Webb, head, 63, widowed, Utah-born, both parents reported United States, no occupation; May E., daughter, 26, single, Arizona-born, primary-school teacher; Sydney J., son, 24, single, Arizona-born, home-farm manager. Children's parental birthplaces Missouri and Utah.","1920 U.S. census, Navajo County, Arizona, sheet 1B, dwelling 14/family 15, lines 86–88, index MCRG-2N1."],
+ ["33S7-9R4H-4KX","Sarah Webb, head, 74, widowed, Utah-born, no occupation; Sydney, son, 33, single, Arizona-born, farmer, general farm. Sarah's parental birthplace fields heavily overwritten; Sydney's parental birthplaces Missouri and Utah.","1930 U.S. census, Pinedale, Navajo County, Arizona, sheet 2A, dwelling/family 21, lines 9–10, index XH1Q-KJG."],
+ ["3QS7-89M1-G4DL","Sydney Webb, head, 44, divorced, Arizona-born, farmer on own farm; Sarah, mother, 84, widowed, Utah-born. Both report same house in April 1935.","1940 U.S. census, Pinedale, Navajo County, Arizona, ED 9-23, sheet 8A, household 142, lines 14–15, index VY4S-S4Z."]
+]){
+ const e=get("sarah_carling",prefix+source);
+ e.transcription="SELECTED ORIGINAL HOUSEHOLD FIELDS (26 November 2026): "+trans+" Other columns omitted.";
+ e.sourceReference=ref+" Original JPG previously preserved and selected rows visually reviewed 26 November 2026; no binary transfer in this tranche.";
+}
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
