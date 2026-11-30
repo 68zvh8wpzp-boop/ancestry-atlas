@@ -323,6 +323,26 @@ godfrey.note=godfrey.note.replace(old,"Original Alpena naturalization declaratio
 })();
 
 
+ // T48: reconcile previously published originals and preserve explicitly qualified maternal evidence.
+(function(){
+const get=id=>{const n=DATA.nodes.find(n=>n.id===id);if(!n)throw Error("T48 missing "+id);return n;};
+const jessie=get("jessie_irene_aurin"),marian=get("marian_skinner"),amelia=get("amelia_l_cotton"),richard=get("richard_francis_skinner"),mary=get("marian_lewis_skinner_c1838");
+const src=jessie.evidence.find(e=>e.full==="assets/richard-skinner/richard-jessie-marriage-1899-original.jpg");
+const existing=amelia.evidence.find(e=>e.sourcePage===src.sourcePage);
+if(!src||!existing||existing.full)throw Error("T48 marriage upgrade preflight");
+Object.assign(existing,{full:src.full,thumb:src.thumb,originalAsset:src.full,transcription:src.transcription,original_text:src.original_text,translation:src.translation,previewStatus:src.previewStatus,provenance:"Shared unchanged original already published for Richard and Jessie; previously inspected 1899 marriage. Amelia Cotton is named as mother of bride; father of bride is recorded as unknown."});
+const links=[
+[marian,jessie,"assets/jessie-aurin/1956-jessie-alpena-news-obituary-page-2.jpg","Mother Jessie Skinner — 1956 obituary naming Mrs. Charles Brenay","The obituary names surviving daughter Mrs. Charles Brenay of Hurricane, Utah. Her identification as Marian Beulah Skinner Brenay is corroborated by the 1920 marriage, 1930 census, and Amanda Skinner's 1936 marriage witness entry. This is retrospective family testimony, not an original birth registration."],
+[jessie,marian,"assets/richard-skinner/marion-skinner-albert-brenay-1920-marriage-original.jpg","Marian Skinner — 1920 marriage (mother not named)","The original names Richard Skinner as father of the bride but records the mother as not known. The absence must be preserved; Jessie's maternity is supported separately by correlated census and obituary evidence, not this marriage's mother field."],
+[mary,richard,"assets/richard-skinner/richard-skinner-1920-briley-census-original.jpg","1920 Richard Skinner household — possible Mary Shoemaker identity","Mary Shoemaker, aged 80, widowed, is listed as mother of Richard F. Skinner. The surname differs from Marian Lewis Skinner; a bridge between these identities remains unproved. Treat this as a candidate identity lead, not an established record of Marian."]
+];
+for(const [target,owner,file,title,summary] of links){const e=owner.evidence.find(x=>x.full===file);if(!e||target.evidence.some(x=>x.full===file||x.sourcePage===e.sourcePage))throw Error("T48 missing or duplicate "+file);target.evidence.push({...e,personId:target.id,title,summary,originalAsset:e.originalAsset||e.full});}
+const census=marian.evidence.find(e=>e.sourcePage==="https://www.familysearch.org/ark:/61903/3:1:33SQ-GR4R-H5J");
+if(!census||!census.summary.includes("mother-in-law"))throw Error("T48 census context absent");
+census.summary+=" The recorded relationship is to household head Charles A. Brenay, giving direct evidence that Jessie was his mother-in-law; in combination with the named wife and the 1956 obituary, this supports Marian's maternity. The separate birth record remains unlocated.";
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
