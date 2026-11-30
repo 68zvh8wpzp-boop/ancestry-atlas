@@ -365,6 +365,28 @@ delete pdf.originalAsset;pdf.provenance+=" T50: unrelated letters-PDF path remov
 })();
 
 
+ // T51: incorporate already verified Danish manuscript readings, not reconstructed full transcriptions.
+(function(){
+const get=(id,title)=>{const n=DATA.nodes.find(x=>x.id===id);const e=n&&n.evidence.find(x=>x.title===title);if(!e||e.transcription||e.original_text)throw Error("T51 preflight "+id+" "+title);return e;};
+for(const id of ["morten_peder","peder_mortensen_1806","helena_sandersen"]){
+ const e=get(id,"Morten Pedersen — 1828 original Fanefjord birth and baptism");
+ e.transcription="SELECTED VERIFIED ORIGINAL FIELDS (A015/A219; not full entry): den 24de Mai 1828; Den 3die Søndag ef. Trinitatis, den 22 Juni [1828]; Morten Pedersen; [occupation abbreviation unclear] Peder Mortensen og Kone Lene Peders Datter i Haarbølle. Faddere [clipped in preserved viewer captures; not transcribed].";
+ e.translation="24 May 1828; third Sunday after Trinity, 22 June 1828; Morten Pedersen; [occupation unclear] Peder Mortensen and wife Lene Pedersdatter in Hårbølle. Sponsors not fully visible.";
+ e.sourceReference="Rigsarkivet, Fanefjord parish, Kontraministerialbog, Fødte Mænd 1825–1838, p. 28, entry 19, image 36/132. Previously visually read A015, rechecked A219; two unchanged viewer screen captures, not archival master. Birth-date capture SHA256 29280ce217fc46b18bbb638b00c4690a43f57f889fa8f886d4c718a23d5d2f1a.";
+}
+for(const id of ["peder_mortensen_1806","karen_hansdatter_1766"]){
+ const e=get(id,"1834 Hårbølle census — Peder Mortensen and mother Karen Hansdatter");
+ e.transcription="SELECTED VERIFIED ORIGINAL TERM: Mandens Moder. A265 records Peder Mortensen, 29, cooper, and Karen Hansdatter, 68, widow. Remaining manuscript columns not reproduced here.";
+ e.translation="The husband's mother. This relationship is recorded for Karen in Peder's household, not a statement about his father's identity.";
+ e.sourceReference="1834 Danish national census, Fanefjord, Hårbølle, p.175, household 286 (not 386). Original A230, read A265 and rechecked A349; SHA256 bd14bada3d881accb6936061f28e38c4fab02e6f07da21185d832334eb1c529f. Previously preserved original; no new image transfer.";
+}
+for(const id of ["morten_pedersen_1771","karen_hansdatter_1766"]){
+ const e=get(id,"Morten Pedersen and Karen Hansdatter — original 1804 marriage");
+ e.sourceReference="Rigsarkivet, Fanefjord Enesteministerialbog FVD 1801–1814, book 4, image 158/169, right page eighth couple, archival image 24690796. A224/A264 original read; A359 verified saved JPEG SHA256 f628a423977dfd0a98584334b40d6af036b1519f2229c8122618474e489a8343. Wedding 22 June; separate 14 April banns not independently verified.";
+}
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
