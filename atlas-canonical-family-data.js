@@ -535,6 +535,35 @@ for(const [source,trans,ref] of [
 })();
 
 
+ // T57: synchronize shared original extracts and reconcile Julius birthplace reading.
+(function(){
+const get=(id,title)=>{const n=DATA.nodes.find(x=>x.id===id);const e=n&&n.evidence.find(x=>x.title===title);if(!e)throw Error("T57 missing "+id+" "+title);return e;};
+const copy=(target,source)=>{const t=source.transcription||source.original_text;if(target.transcription||target.original_text||!t)throw Error("T57 copy guard "+target.title);target.transcription=t;};
+const census=get("jessie_irene_aurin","Jessie and Amelia L. Aurin — original 1880 Elbridge household");
+for(const [id,title] of [["amelia_l_cotton","Jessie and Amelia L. Aurin — 1880 Elbridge original census"],["john_auene_1879","Jonas and infant Jessie — original 1880 Elbridge census"]]){
+ const e=get(id,title);if(e.sourcePage!==census.sourcePage)throw Error("T57 source mismatch");copy(e,census);e.sourceReference=census.sourceReference;
+}
+const marriage=get("amelia_l_cotton","Jonas Aurin and Amelia — original 1879 marriage register");
+const father=get("john_auene_1879","Jonas Aurin and Amelia — 1879 original Oceana marriage (probable father)");
+if(!marriage.sourceReference.includes("004207608")||!father.sourceReference.includes("004207608"))throw Error("T57 marriage source mismatch");
+copy(father,marriage);
+father.sourceReference+=" Shared manuscript field extract from Amelia's exact p.39 entry 6, image 438; day numeral and bride surname qualified. No exact image ARK verified.";
+const july="SELECTED ORIGINAL FIELDS (A215 and A311 enlarged-image reread, 18 and 20 November 2026): Julius S. [middle initial reading qualified] Aurene; male, white; born 29 November 1881, Elbridge; father John [middle initial unclear] Aurene, mother Amelia Aurene; both reside Elbridge; father's birthplace Michigan (later two readings); mother's New York; father farmer; recorded 7 June 1882. Earlier transcription read father's birthplace Unknown; retained as a superseded reading, not a second record. No full-page diplomatic transcription claimed.";
+for(const [id,title] of [["jessie_irene_aurin","Julius S. Aurene — 1881 original birth of Jessie's brother"],["amelia_l_cotton","Julius S. Aurene — 1881 original birth of Jessie's brother"],["john_auene_1879","Julius Aurene — 1881 original Michigan birth return (identity discrepancy)"]]){
+ const e=get(id,title);if(!e.sourcePage.includes("S3HT-6PXQ-WQ7"))throw Error("T57 birth source mismatch");
+ if(e.original_text){e.original_text=july;}else{e.transcription=july;}
+ e.summary="The 1881 original names John Aurene and Amelia Aurene as parents of Julius, born 29 November at Elbridge. A215 and A311 re-examined the same saved image and read the father's birthplace as Michigan, superseding the earlier Unknown reading. This conflicts with the Swedish birthplace in the 1879 Jessie birth and 1880 Jonas census; it does not establish that the fathers are identical or identify Karl Johan Aurén. No new kinship inference.";
+ e.sourceReference+=" A215 (18 November) and A311 (20 November) reread the same original; Michigan reading supersedes earlier Unknown. Same record, no duplicate.";
+}
+const th=get("thomas_prather","Thomas Prather — 1880 census with parents");
+const j=get("john_s_prather","1880 census — John S., Louella, Thomas");
+if(!th.sourceReference.includes("A126")||!j.sourceReference.includes("A126"))throw Error("T57 A126 mismatch");copy(j,th);
+const d=get("thomas_prather","Thomas Prather — 1950 Arizona death certificate");
+const jd=get("john_s_prather","1950 Arizona death certificate — Thomas's father");
+if(!d.sourceReference.includes("3360")||!jd.sourceReference.includes("3360"))throw Error("T57 A196 mismatch");copy(jd,d);
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
