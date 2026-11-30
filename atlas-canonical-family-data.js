@@ -441,6 +441,41 @@ for(const id of ["grace_hill","thomas_prather"]){
 })();
 
 
+ // T54: reconcile prior completed Jay Webb audit and existing 1930 household transcription; no new research or restricted-media publication.
+(function(){
+const get=(id,source)=>{const n=DATA.nodes.find(x=>x.id===id);const matches=n&&n.evidence.filter(x=>x.sourcePage===source);if(!matches||matches.length!==1||matches[0].transcription||matches[0].original_text)throw Error("T54 preflight "+id+" "+source);return matches[0];};
+const prefix="https://www.familysearch.org/ark:/61903/3:1:";
+for(const id of ["james_wilford","jonathan_henry","della_ray"]){
+ const e=get(id,prefix+"3Q9M-CSZL-M9HL-4");
+ e.transcription="SELECTED ORIGINAL CERTIFICATE FIELDS (A132; rechecked in completed Jay audit): James Wilford Webb; male; born 5 October 1924, Pinedale District, Navajo County, Arizona; father J. Henry Webb, 38, born Woodruff, Arizona; mother Della Ray, 33, born Colonia Pacheco, Mexico, housewife; both resident Pinedale. County registrar no.301. Filed locally 10 October and at county 20 November 1924. Attendant signature not securely transcribed. Not a certified copy or complete diplomatic transcription.";
+ e.sourceReference="Arizona State Board of Health, Bureau of Vital Statistics, Original Certificate of Birth no.301, state genealogy image 2439142. A132 preserved original PDF (91771 bytes; SHA256 70989f6bece79460c034a2d235ccda22cecfe1b65a97ea9daa213beba33b82cb). Same certificate visually confirmed at FamilySearch alternate image S3HY-D4BH-9Y9; do not count separately.";
+}
+for(const id of ["james_wilford","jonathan_henry","della_ray"]){
+ const e=get(id,prefix+"33S7-9R4H-4QX");
+ e.transcription="SELECTED ORIGINAL HOUSEHOLD TRANSCRIPTION (previously preserved household transcription): line 1 Webb, Johnathon H., head, 43, married at 22, Arizona, father Missouri, mother Utah, lumberman, lumbering; line 2 Della, wife, 38, married at 17, Old Mex [citizenship annotation uncertain], parents Utah, no occupation; line 3 Henry R, son, 18, Old Mex, sawyer, lumber mill; line 4 Earl A [reading], son, 16, Arizona, mechanic, lumber mill; line 5 Maurice E, son, 13; line 6 Junius E, son, 11; line 7 Gwen, daughter, 10; line 8 Zola M, daughter, 7; line 9 James W, son, 5 [fraction uncertain]; line 10 Louise, daughter, 3 [fraction uncertain]. Lines 5–10 report Arizona birth. All children report father born Arizona, mother Old Mex. Home owned, farm no; radio appears yes. Some printed columns omitted; complete archived household transcription retained separately.";
+ e.sourceReference="1930 U.S. census, Navajo County, Arizona, ED 9-21, sheet 4A, dwelling 60/family 61, lines 1–10, 7 April 1930, enumerator Arthur Palmer; Lakeside Town (heading corrections uncertain); FamilySearch image 1049/1064, native 6000×4243 JPEG already in Atlas. Jay line 9.";
+}
+for(const id of ["james_wilford","jonathan_henry","della_ray"]){
+ const e=get(id,prefix+"3QS7-89M1-G4H4");
+ e.transcription="SELECTED ORIGINAL FIELD (previous authenticated Jay audit): James Webb, age 15, son, line 43; Town of Lakeside, Navajo County. This is the continuation page; preceding household page not reproduced here. Viewer collection title says Mohave, but manuscript page says Navajo.";
+ e.sourceReference="1940 U.S. census, Navajo County, Arizona, Lakeside, DGS 005461866, displayed frame 959 (preceding frame 958), index VY4S-7KJ. Original visually inspected; download disabled by contract; no unauthorized image copy.";
+}
+for(const id of ["james_wilford","marion_brenay"]){
+ const e=get(id,prefix+"3QS7-9981-S9W4-W");
+ e.transcription="SELECTED ORIGINAL LICENSE AND CERTIFICATE FIELDS (previous authenticated audit): James Wilford Webb of Showlow and Marian Bula Brenay of Mesa. License 5 May 1941, issued by Myrlan G. Brown. Married 5 May 1941, St. Johns, Bishop Hugh Richey officiating; witnesses Fred McNeil and Nellie Richey. Filed 6 May at 10 A.M. Literal bride name retained, not normalized in the extract.";
+ e.sourceReference="Arizona marriage register p.187, lower entry, FamilySearch DGS 007541664 frame 348, index QG1X-4WTG. Original unmarked JPG previously preserved; binary not transferred this tranche.";
+}
+const d=get("james_wilford",prefix+"3Q9M-CSMK-BS2C-J");
+d.transcription="SELECTED ORIGINAL DRAFT CARD FIELDS: James Wilford Webb (signed), 18, Vernon, Arizona; born 5 October 1924, Pinedale; wife/contact Mrs. Marion Beulah Webb; employer Ray Webb; registered 18 December 1942. Both sides previously inspected. Other fields omitted.";
+d.sourceReference="World War II draft registration, FamilySearch index QKV9-9375, frame 291; original visually inspected in completed Jay audit, viewer download disabled.";
+const a=get("james_wilford",prefix+"3Q9M-C9Y4-VSY8-V");
+a.transcription="SELECTED ORIGINAL SEPARATION FIELDS: Staff Sergeant, 438th Anti-Aircraft Artillery Automatic Weapons Battalion; entered service 23 March 1944, Fort MacArthur; honorably discharged 26 March 1946, Fort Bliss; campaigns Rhineland and Central Europe; Combat Infantryman's Badge, European African Middle Eastern Ribbon, Good Conduct Medal, Victory Medal. Other fields omitted; no inference of specific combat participation.";
+a.sourceReference="County separation record, DGS 007692402 item 2 frame 103, left page, index DMV7-4CZM. Original previously visually inspected; download disabled. Family-held scans of service records separately preserved.";
+const o=get("james_wilford",prefix+"3QS7-L9GC-J9SF-2");
+o.sourceReference="Henry Ray Webb obituary, 1999, FamilySearch DGS 100743143 frame 7949, index Q2W7-W1FF. Original visually inspected; download disabled. Deceased Henry Ray, aged 87; Jay is listed among surviving brothers. Not Jay's obituary.";
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
