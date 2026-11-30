@@ -343,6 +343,15 @@ census.summary+=" The recorded relationship is to household head Charles A. Bren
 })();
 
 
+ // T49: point all 1930 Mesa census full views at the existing verified archival master; document unplaced Barnston candidates.
+(function(){
+const ids=["marion_brenay","charles_albert","marian_skinner","jessie_irene_aurin"];
+for(const id of ids){const n=DATA.nodes.find(x=>x.id===id);const a=n.evidence.filter(e=>e.sourcePage==="https://www.familysearch.org/ark:/61903/3:1:33SQ-GR4R-H5J");if(a.length!==1||a[0].full!=="assets/brenay-civil-records/brenay-1930-mesa.jpg"||a[0].originalAsset!=="assets/brenay-civil-records/brenay-1930-mesa-original.jpg")throw Error("T49 Mesa source preflight "+id);a[0].full=a[0].originalAsset;a[0].confidence="Previously visually examined original; archival master preserved at verified repository path";a[0].provenance=(a[0].provenance||"")+" T49: full view corrected to the existing original master (tranche 9 exact-file match); reduced rendition retained as thumbnail. No new binary or fresh hash claimed.";}
+const john=DATA.nodes.find(x=>x.id==="john_peter");if(!john||john.note.includes("Barnston page 26"))throw Error("T49 candidate note preflight");
+john.note+=" Three separate 1861 Canada East census entries in Barnston were examined and preserved during A368: page 23 Peter Gooley, about 33, with Loiza about 31; page 25 Peter Gooley Jr., age next birthday 15; Barnston page 26 John Gooley, age next birthday 20, laborer, Roman Catholic, born Lower Canada. The last is age-compatible with the later Michigan man but unplaced. Consecutive surname entries do not prove relationships; no identity bridge, parentage or exact birthplace is established. These are comparative research candidates, not established personal evidence, and are not merged into the pedigree.";
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
