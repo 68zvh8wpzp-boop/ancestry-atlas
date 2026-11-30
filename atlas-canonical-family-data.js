@@ -595,6 +595,17 @@ function validate(){
   }
   return Object.freeze({persons:ids.size,parents:DATA.edges.length,unions:(DATA.unions||[]).length,researchLinks:(DATA.researchLinks||[]).length});
 }
+/* T57 — qualified birth date and previously documented evidence extracts; no new source acquisition. */
+(()=>{
+ const ida=DATA.nodes.find(p=>p.id==="ida_mae");
+ ida.note=ida.note.replace("Born 11 Jul 1872 in Alpena, Michigan.","Born in July 1872 in Alpena County, Michigan; exact day unresolved. Charles's 1919 naturalization petition gives 4 July, Wilson Township; the 1932 death index gives 11 July, Alpena. Both are retrospective reports; no contemporary birth or baptism original has yet been verified.");
+ for(const id of ["james_sheldon","james_wilford","marion_brenay"]){
+  const e=DATA.nodes.find(p=>p.id===id).evidence.find(e=>e.title==="Jay and Marion Webb household — original 1950 census");
+  e.transcription="PREVIOUSLY DOCUMENTED SELECTED NAME FIELDS — 1950 U.S. census, Apache County, ED 1-6, sheet 8, lines 11–14: James W. Webb; Marion B. Webb; James S. Webb; Diane Webb. Extract from existing source audit, not a fresh image reading or full household transcription. Native original retained privately.";
+ }
+ const g=DATA.nodes.find(p=>p.id==="jamar_webb").evidence.find(e=>e.title==="Jamar Webb grave marker — “Our Little Angel”");
+ g.transcription="PREVIOUSLY DOCUMENTED MARKER INSCRIPTION: OUR LITTLE ANGEL / JAMAR / SON OF / JAMES & MARION WEBB / 9 NOV 1946 — 9 NOV 1946. From existing marker reading in provenance; no new image inspection.";
+})();
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
