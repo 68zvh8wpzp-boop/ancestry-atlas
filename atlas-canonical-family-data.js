@@ -387,6 +387,27 @@ for(const id of ["morten_pedersen_1771","karen_hansdatter_1766"]){
 })();
 
 
+ // T52: integrate qualified 1801 household readings and the precise 1802 original marriage custody reference.
+(function(){
+const get=(id,title)=>{const n=DATA.nodes.find(x=>x.id===id);const e=n&&n.evidence.find(x=>x.title===title);if(!e||e.transcription||e.original_text)throw Error("T52 preflight "+id+" "+title);return e;};
+for(const id of ["peder_sandersen","levin_madsen","margrethe_anders"]){
+ const e=get(id,"1801 Fanefjord census — Peder and parental household (original)");
+ e.transcription="PRELIMINARY SELECTED ORIGINAL FIELDS (A151; approximate manuscript reading, not full household): [Levin / Sander] Madsen, 62, Husbond; Margrethe Andersdatter, 64, hans Kone; Peder Sandersen, 24, deres Børn. Head's exact given-name glyphs uncertain; normalized identity supported by correlated reconstruction.";
+ e.translation="[Levin/Sander] Madsen, 62, head of household; Margrethe Andersdatter, 64, his wife; Peder Sandersen, 24, one of their children. The remaining household members are not transcribed here.";
+ e.sourceReference="Denmark 1801 census, Præstø Amt, Mønbo Herred, Fanefjord Sogn, Tostenæs og Bredemad, manuscript p.128, household 3, image 29/36. Original user-supplied PDF preserved as A151_1801_Fanefjord_census_image29_original.pdf; A151 previously inspected. No new scan or fresh full transcription.";
+ e.summary+=" A151 records Peder age 24 under their children; this supports the parental link and is consistent with the reported 1777 birth, while the age 8 in 1787 remains discrepant.";
+}
+const a=get("ane_kirstine","1801 Fanefjord census — Ane Kirstine in Christen Nielsen household (original)");
+a.transcription="SELECTED FIELD READING (A147/A163; original plus independently transcribed concordance, not full diplomatic transcription): Christen Nielsen 71; Gyde/Jyde Christophersdatter 55; Ane Kirstine Christensdatter 13 (child); Ane Kirstine Jørgensdatter 23 (Tienestefolk). Exact lesser-member name glyphs not certified.";
+a.translation="Christen Nielsen, 71, head; Gyde/Jyde Christophersdatter, 55, wife; Ane Kirstine Christensdatter, 13, a child; Ane Kirstine Jørgensdatter, 23, among servants. Distinct individuals.";
+a.sourceReference="1801 Danish census, Fanefjord, Tostenæs og Bredemad, manuscript p.129, household 11, image 30/36. Original preserved A147; reopened A163; independently transcribed concordance Damsbo Ahnentafel, FT-1801 b9310 household 11.";
+for(const id of ["peder_sandersen","ane_kirstine"]){
+ const e=get(id,"Peder Sandersen and Ane Kirstine Jørgensdatter — 1802 marriage (original)");
+ e.sourceReference="Rigsarkivet Fanefjord FKVD 1788–1815, entry 8, archival image 24690196. A145 original previously examined; A318/A356/A370 verified original JPEG SHA256 17850e5dfc55b274b81c3b576a3c13d69bad2b9acde94e7130a6198620db845b. Betrothal 22 May, marriage 9 July 1802. Exact guarantor spelling remains qualified.";
+}
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
