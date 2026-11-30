@@ -408,6 +408,39 @@ for(const id of ["peder_sandersen","ane_kirstine"]){
 })();
 
 
+ // T53: exact locators and previously verified original excerpts; no duplicate acquisition.
+(function(){
+const get=(id,title)=>{const n=DATA.nodes.find(x=>x.id===id);const e=n&&n.evidence.find(x=>x.title===title);if(!e||e.transcription||e.original_text)throw Error("T53 preflight "+id+" "+title);return e;};
+for(const id of ["morten_pedersen_1771","karen_hansdatter_1766"]){
+ const e=get(id,"Morten Pedersen and Karen Hansdatter — original 1804 marriage");
+ e.transcription="SELECTED ORIGINAL EXCERPT (A264): Den 22 Junij cop: Ungkarl Morten Pedersen af Dame, og Karen Hans Datter af Haarbølle [...]. Full witness wording not securely read.";
+ e.translation="On 22 June [1804], bachelor Morten Pedersen of Damme married Karen Hansdatter of Hårbølle [...].";
+ e.sourcePage="https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17114637#149308,24690796";
+}
+for(const id of ["morten_pedersen_1771","peder_mortensen_1784","mette_jorg"]){
+ const b=get(id,"Morten Pedersen — original 1771 Fanefjord baptism");
+ b.sourcePage="https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17114637#149306,24690394";
+ b.sourceReference+=" F 1754–1776, book 2, image 136/192; preceding image 135 dates Dom. Oculi to 3 March 1771.";
+ const p=get(id,"Peder Mortensen — original 1784 estate proceedings");
+ p.sourcePage="https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=22918828#487728,86840001";
+ p.summary+=" The proceedings of 21 July 1784 also name Anne Margrete Pedersdatter, 14, and Christiane Sophie Pedersdatter, 8. Niels Jørgensen of Lerbæk represents the widow; Ole Mortensen of Bidsinge is guardian of the children. Their kinship is not stated. Morten's recorded age is slightly lower than expected from his 1771 baptism. These are selected findings from A264, not a verbatim probate transcription.";
+}
+for(const id of ["grace_hill","isaiah_hill","nannie_reed"]){
+ const e=get(id,"Zay Hill household — original 1920 census");
+ e.transcription="SELECTED HOUSEHOLD FIELDS (original visually checked 25 November 2026): Hill, Zay, head; Mannie, wife (indexed spelling, handwriting faint); Grace, daughter, 11; Carl, son; Ethel, daughter; Marvin, son; Gladys, daughter. Other census columns not transcribed here.";
+ e.sourceReference="1920 U.S. census, Richmond, Ray County, Missouri, ED 148, sheet 11A, lines 16–22, NARA T625 roll 942, viewer image 263. Original JPG previously preserved and visually checked 25 November 2026; recorded SHA256 5624d292c3bf736b8695da6001715806c9a83267b4cc9e10d1bed0b320bce4c4.";
+}
+const e=get("grace_hill","Cecil and Grace Smith — original 1930 census");
+e.transcription="SELECTED HOUSEHOLD FIELDS (original visually checked 25 November 2026): Smith, Cecil, head, 24, age at first marriage 19, laborer, coal mine; Grace, wife, 21, age at first marriage 17. Both report Missouri birth. Not a complete transcription.";
+e.sourceReference="1930 U.S. census, Excelsior Springs, North Ward, Clay County, Missouri, ED 24-1, sheet 15A, lines 35–36. Original JPG previously preserved and visually checked 25 November 2026; recorded SHA256 3eac2d0385c8687194854f249fa26cdae5b564641bb181e357621e3772419a2a.";
+for(const id of ["grace_hill","thomas_prather"]){
+ const e=get(id,"Thomas and Grace Prather — original 1940 census");
+ e.transcription="SELECTED HOUSEHOLD FIELDS (original visually checked 25 November 2026): Prather, Thomas E., head, 60; Grace, wife, 30 (line 63); Cecilia, daughter, 2 (line 64). Cecilia's recorded age conflicts with family chronology; Grace's indexed line number 64 conflicts with original. Not a complete transcription.";
+ e.sourceReference="1940 U.S. census, Navajo County, Arizona, ED 9-23, sheet 6B, lines 62–64. Original JPG previously preserved and visually checked 25 November 2026; recorded SHA256 491dfb43a42c243cfccd802e72544dc1f9f4f2b040d590e751a4ca8395621de1.";
+}
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
