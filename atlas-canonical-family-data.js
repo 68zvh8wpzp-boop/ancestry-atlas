@@ -476,6 +476,26 @@ o.sourceReference="Henry Ray Webb obituary, 1999, FamilySearch DGS 100743143 fra
 })();
 
 
+ // T55: reconcile prior colonial probate and citizenship-document readings, without new image claims.
+(function(){
+const get=(id,title)=>{const n=DATA.nodes.find(x=>x.id===id);const e=n&&n.evidence.find(x=>x.title===title);if(!e||e.transcription||e.original_text)throw Error("T55 preflight "+id+" "+title);return e;};
+for(const id of ["gideon_webb","john_webb_1667","ruth_graves"]){
+ const b=get(id,"John Webb of Saybrook — original 1712 administration bond");
+ b.transcription="SELECTED ORIGINAL FIELDS (T162/A331; not verbatim full bond): 11 November 1712; £160; Ruth Webb of Saybrook, administratrix of John Webb deceased; Jonathan Graves of Saybrook and Jonathan Daniell of New London, sureties; court officer John Plumb(e). No child or maiden surname named.";
+ b.sourceReference="New London probate packet 5590, film 1025056, DGS 7628900, viewer image 962 following cover image 961. Original PDF preserved T162; rechecked A331, SHA256 14b0b3c5cdbc3e9c7ae1b0fb29b3f3e3a606e7dfe233b896f6ed339acea0bdc4. Embedded JPEG preserved separately; no public binary transfer.";
+ const a=get(id,"John Webb estate — original November 1712 household account");
+ a.transcription="ORIGINAL SIX-NAME LIST (T163/A331): Hannah webb aged 11; mary aged 9; Ruth aged 7; Sarah aged 5; Gideon aged 3; John aged 1. Selected reading of oath in substance: Ruth Webb, administratrix of John Webb late of Saybrook deceased, swore on 11 November 1712 to a true account of her deceased husband's estate. List does not literally say children, sons or daughters. Remaining text not transcribed.";
+ a.sourceReference="New London probate packet 5590, DGS 7628900; T163/A331. Third Book of Wills, folio 129, recording notation apparently 14 November 1712 (uncertain). Preserved original PDF SHA256 696b0b17e0a70c6207ecb627eb813c63b8bc5c8c5c851dbb3cdf6ef507807a5c; embedded PNG preserved separately.";
+ a.summary+=" The list itself lacks an explicit relationship label; the parentage conclusion rests on correlation with the July 1709 town-record transcription, not the list alone.";
+}
+const d=get("charles_albert","Albert Brenay — original 1918 World War I draft");
+d.transcription="SELECTED ORIGINAL FIELDS (previous master audit): Albert Brenay (signature); registered 5 June 1918, Montmorency County, Michigan; born 29 March 1897; birthplace handwriting approximately Ansteen, Canada (interpreted as Arnstein); Canada entered as nation of citizenship/subject status; Charles Brenay, Hubbard Lake, Michigan, recorded as nearest relative in prior reading. Other columns not transcribed. Historical self-report, not a legal determination of present citizenship.";
+d.sourceReference="U.S. National Archives, World War I draft registration, FamilySearch DGS 005251418, image 2862/5659. Previously preserved PDF and PNG; existing Atlas JPG retained. Corroborative evidence alongside 1901 census and father's naturalization petition; not a civil birth registration.";
+const m=get("mary_ann","Mary Ann Gooley — 1919 Michigan death certificate (screen rendition)");
+m.transcription="SELECTED CERTIFICATE FIELDS FROM PREVIOUSLY EXAMINED SCREEN RENDITION (A368): Mary Ann Gooley; widow of Peter Gooley; died 24 January 1919, Alpena, Michigan; informant Benjamin Gooley; parental names appear unknown. Maiden surname Dennis not recorded here. Not a complete transcription; archival master outstanding.";
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
