@@ -633,6 +633,22 @@ function validate(){
  jamar.note+=" The previously inspected civil death certificate (state file 5) explicitly reports stillbirth at Springerville; the burial permit is separately sourced. The family's differing recollection is preserved.";
 })();
 
+
+/* T59 — Marion and Jay: previously reviewed graduation, ration books and anniversary evidence. Private originals stay private. */
+(()=>{
+ const m=DATA.nodes.find(p=>p.id==="marion_brenay"), j=DATA.nodes.find(p=>p.id==="james_wilford");
+ const provenance="Prior authenticated FamilySearch memory review, 26 November 2026; selected fields from previously inspected originals. Full originals and private source links retained outside the public Atlas. No fresh image reading or transfer in this tranche.";
+ const graduation={kind:"document",title:"Marion Brenay — eighth-grade graduation certificate",date:"18 May 1938",place:"Mesa, Maricopa County, Arizona",sourceLevel:"original",sourceReference:"Eighth Grade Graduation, five-page family memory, certificate on PDF page 5; prior 26 November 2026 review.",provenance,summary:"Marion completed the prescribed elementary-school course in School District No. 4 and was eligible for admission to an Arizona high school. Later high-school attendance is not established by this certificate.",transcription:"SELECTED PREVIOUSLY REVIEWED FIELDS: Marion Brenay; Mesa; School District No. 4; Maricopa County, Arizona; 18 May 1938. Certificate establishes completion of the elementary course and eligibility for high-school admission.",confidence:"original previously inspected; selected audit extract"};
+ const ration={kind:"document",title:"Marion and James Wilford Webb — wartime ration books",date:"6 May 1942 (Book One issue date)",place:"Vernon, Apache County, Arizona",sourceLevel:"original",sourceReference:"WWII Ration Books, six-page family memory; Book One pages 4–6, Book Two pages 2–3; page 6 repeats the Book One shown on page 5. Prior 26 November 2026 review.",provenance,summary:"Both spouses are recorded in Vernon under ration board 7-2 at St. Johns; Marion's Book One application was signed by her husband. Five distinct book serials appear across six PDF pages. Jay's recorded ages differ between books; these are not used as birth evidence.",transcription:"SELECTED PREVIOUSLY REVIEWED FIELDS: Book One — Webb, Marion, Beula; Webb, James, Wilford; Vernon, Apache, Arizona; stamps issued 6 May 1942; Marion's holder section: Husband, J. W. Webb. Book Two — James Wilford Webb; Marion Beula Webb; Vernon; Local Board 7-2, Apache, Arizona, St Johns. James's ages: 19 on Book One, 18 on Book Two, as recorded.",confidence:"originals previously inspected; selected audit extract"};
+ const anniversary={kind:"document",title:"Jay and Marion Webb — anniversary keepsake",date:"Undated retrospective keepsake",sourceLevel:"retrospective-family-record",sourceReference:"50th Anniversary family memory, PDF page 3; prior 26 November 2026 review.",provenance,summary:"Retrospective family keepsake independently recorded in the memory inventory; repeats the marriage date already established by the contemporary civil certificate. A separate 1993 comparison column is not a reliable print date.",transcription:"SELECTED PREVIOUSLY REVIEWED INSCRIPTION: JAY and MARION WEBB / Were married on Monday, May 5, 1941.",confidence:"previously inspected retrospective record; not a second contemporary marriage certificate"};
+ for(const [person,cards] of [[m,[graduation,ration,anniversary]],[j,[ration,anniversary]]]){
+  person.evidence=person.evidence||[];
+  for(const card of cards)if(!person.evidence.some(e=>e.title===card.title))person.evidence.push({...card});
+ }
+ m.note+=" Marion completed eighth grade in Mesa on 18 May 1938, qualifying for high-school admission. Wartime ration books record Marion and James Wilford Webb in Vernon, Arizona, under the Apache County ration board at St. Johns; their Book One stamps were issued on 6 May 1942.";
+ j.note+=" Wartime ration books record Jay and Marion in Vernon, Arizona, on 6 May 1942; the two Book One records share the issue date and local board.";
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
