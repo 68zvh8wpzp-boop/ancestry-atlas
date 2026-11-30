@@ -300,6 +300,29 @@ wife.summary=wife.summary+" The petitioner reports Ida born 4 July 1872 in Wilso
 })();
 
 
+ // T47: reuse previously published civil records on related direct ancestors; reconcile master rendition and stale naturalization status.
+(function(){
+const get=id=>{const n=DATA.nodes.find(n=>n.id===id);if(!n)throw Error("T47 missing "+id);return n;};
+const richard=get("richard_francis_skinner");
+const links=[
+["jessie_irene_aurin","clifford-skinner-1900-birth-child-original.jpg","Clifford Skinner — 1900 birth return (child page)","Child-side of the same birth return as the companion parent page; later affidavit annotation and overwritten parent names must be distinguished from original 1900 entries."],
+["jessie_irene_aurin","clifford-skinner-1900-birth-parents-original.jpg","Clifford Skinner — 1900 birth return (amended parents page)","The amended parent fields name Richard Francis Skinner and Jessie Aurin. This is evidence from a later correction to a contemporary return, not an independent contemporaneous statement of the amended names."],
+["jessie_irene_aurin","madelia-skinner-james-king-1923-marriage-original.jpg","Daughter Madelia Skinner — 1923 original marriage","Names bride Madelia's parents as Richard Skinner and Jessie Aurin. Corroborates their family; identity with Ellen Madellia King's separate NUMIDENT remains to be resolved."],
+["jessie_irene_aurin","amanda-skinner-walter-english-1936-marriage-original.jpg","Daughter Amanda Skinner — 1936 original marriage","Names Jessie Aurien, born Elbridge, Michigan, as Amanda's mother, and Richard F. Skinner as father. Marian B. Brenay appears as witness. Reported parental birthplaces are retrospective."],
+["marian_skinner","amanda-skinner-walter-english-1936-marriage-original.jpg","Amanda Skinner's 1936 marriage — Marian B. Brenay witness","The original names Amanda's parents as Richard F. Skinner and Jessie Aurien, and lists Marian B. Brenay as a witness. Corroborates the sisters' family identity in combination with Marian's own records, not by itself."],
+["jessie_irene_aurin","richard-skinner-1933-death-certificate-original.jpg","Husband Richard F. Skinner — 1933 original death certificate","The wife field names Jesse Skinner, while the mother's maiden-name field erroneously repeats Jessie Auron. Do not interpret the latter as Richard's mother's identity. Clifford Skinner is the informant."],
+["john_a_skinner_c1833","richard-skinner-1933-death-certificate-original.jpg","Son Richard F. Skinner — 1933 death certificate naming father John","The father field identifies John Skinner; the informant was Clifford Skinner. This corroborates Richard's 1899 marriage and census evidence but does not establish John's own birthplace or parents. The mother field Jessie Auron is inconsistent with stronger evidence and appears to name Richard's wife."]
+];
+for(const [id,basename,title,summary] of links){const n=get(id);const src=richard.evidence.find(e=>e.full==="assets/richard-skinner/"+basename);if(!src||n.evidence.some(e=>e.full===src.full||e.sourcePage===src.sourcePage))throw Error("T47 missing or duplicate "+id+" "+basename);n.evidence.push({...src,personId:id,title,summary,originalAsset:src.full});}
+const godfrey=get("charles_godfrey"), master=godfrey.evidence.find(e=>e.full==="assets/charles-godfrey/charles-ida-marriage-1893.jpg");
+if(!master||!master.originalAsset)throw Error("T47 master absent");
+for(const id of ["wilhelm_brunne","johanne_weller"]){const n=get(id),e=n.evidence.find(e=>e.sourcePage===master.sourcePage);if(!e||e.full!=="assets/wilhelm-brunne/charles-ida-marriage-1893.jpg")throw Error("T47 rendition mismatch "+id);e.full=master.full;e.originalAsset=master.originalAsset;e.thumb=e.thumb||master.thumb;e.summary+=" The marriage return names Charles and Hannah (Weller/Wheeler uncertain); the identification with the proposed German-born Brunne/Weller parents remains provisional. Full view now uses the already verified master."; }
+const old="Alpena naturalization index located; underlying declaration/petition remains open.";
+if(!godfrey.note.includes(old)||!godfrey.evidence.some(e=>e.full==="assets/charles-godfrey/godfrey-declaration-0491.jpg")||!godfrey.evidence.some(e=>e.full==="assets/charles-godfrey/godfrey-naturalization-0651.jpg"))throw Error("T47 outdated status preflight");
+godfrey.note=godfrey.note.replace(old,"Original Alpena naturalization declaration (11 April 1917), petition (2 June 1919), and oath/admission (13 June 1921) are already preserved and linked; no complete archival-packet claim is made.");
+})();
+
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
