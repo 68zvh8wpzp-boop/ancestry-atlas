@@ -24,8 +24,9 @@ test("entry screen exposes exactly Tree, People, Globe and Stories",async()=>{
  assert.match(script,/if\(window\.self!==window\.top\)return/);
  assert.match(css,/#aaSimpleHome/);
  assert.ok(!script.includes("aaPrimaryNav"));
- assert.match(index,/20261124-identity-guard-v2/);
- assert.match(JSON.parse(manifest).start_url,/20261124-identity-guard-v2/);
+ const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
+ assert.ok(release);
+ assert.equal(new URL(JSON.parse(manifest).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
 });
 
 test("Tree goes directly to portrait-enabled 2D; source pages stay intact",async()=>{
@@ -56,7 +57,7 @@ test("Tree goes directly to portrait-enabled 2D; source pages stay intact",async
 test("People reuses actual biography pages and Globe reuses evidence-bounded places",async()=>{
  const [script,main]=await Promise.all([read("atlas-four-doors-20261123.js"),read("atlas-v3.9.63.html")]);
  assert.match(script,/AtlasPersonSearch\.search\(atlas\.nodes,term,100\)/);
- assert.match(script,/selectPersonSearchResult/);
+ assert.match(script,/openProfile\(b\.dataset\.aaPerson,"people"\)/);
  assert.match(script,/iframe\.src="\.\/atlas-v3\.9\.63\.html\?from=four-door-person/);
  assert.match(script,/geo\.create\(globePanel/);
  assert.match(script,/document\.getElementById\("startStory"\)/);

@@ -13,14 +13,15 @@ test("four museum destinations keep the original views and an uncluttered landin
  assert.match(entry,/Ancestry <em>Atlas<\/em>/);
  for(const name of ['tree','people','globe','stories'])assert.match(entry,new RegExp('"'+name+'"'));
  for(const photo of ['jay_marion_mesa_1941.png','marion_webb_1945.png','James_Sheldon_Webb_TV_Presentation_poster.jpg'])assert.ok(entry.includes(photo));
- assert.match(entry,/aaHomeMiniGlobe/);
+ assert.match(entry,/aa-map-preview.*data:image\/svg\+xml/);
  assert.ok(!entry.includes('aa-simple-explain'),"Remove the duplicate vertical destination descriptions");
  assert.match(css,/#aaSimpleHome .aa-simple-doors/);
  assert.match(css,/Georgia/);
- assert.match(html,/atlas-museum-entry-20261123\.css\?v=20261124-globe-fit-v1/);
- assert.match(html,/atlas-four-doors-20261123\.js\?v=20261124-globe-link-v1/);
- assert.match(index,/20261124-identity-guard-v2/);
- assert.match(JSON.parse(manifest).start_url,/20261124-identity-guard-v2/);
+ assert.match(html,/atlas-museum-entry-20261123\.css\?v=20261124-reader-viewport-v1/);
+ assert.match(html,/atlas-four-doors-20261123\.js\?v=20261124-clean-render-v2/);
+ const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
+ assert.ok(release);
+ assert.equal(new URL(JSON.parse(manifest).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
 });
 test("every internal screen keeps top Home Back Forward controls, not the landing",async()=>{
  const [entry,route,routeCss,tree,globe]=await Promise.all([

@@ -234,7 +234,12 @@ test("A436 elder Skinner conflict stays evidence-qualified in shared records",as
  assert.match(marian.note,/1897/);
  assert.match(marian.note,/unresolved original-source contradiction/);
  assert.match(marian.note,/private Library/);
- assert.equal(marian.evidence.filter(e=>e.full).length,2,"unpublished originals must not appear as image files");
+ assert.deepEqual(Array.from(marian.evidence.filter(e=>e.full), e=>e.full).sort(), [
+   "assets/richard-skinner/richard-jessie-marriage-1899-original.jpg",
+   "assets/richard-skinner/richard-skinner-1870-denver-census-original.jpg",
+   "assets/richard-skinner/richard-skinner-1880-leavitt-census-original.jpg",
+   "assets/richard-skinner/richard-skinner-1920-briley-census-original.jpg"
+ ],"Only the four published originals may appear as images");
  assert.equal(data.edges.filter(e=>e.a==="richard_francis_skinner"&&
    ["john_a_skinner_c1833","marian_lewis_skinner_c1838"].includes(e.b)).length,2);
 });

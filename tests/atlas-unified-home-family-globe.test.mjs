@@ -10,7 +10,7 @@ test("home has four photographic choices, one caption each, and no redundant lis
  for(const slug of ["tree","people","globe","stories"])assert.ok(home.includes('["'+slug+'",')||home.includes(' '+slug+':'));
  for(const photo of ["jay_marion_mesa_1941.png","sheldon_inez_wedding_1965.jpeg","marion_webb_1945.png","James_Sheldon_Webb_TV_Presentation_poster.jpg"])
   assert.ok(home.includes(photo));
- assert.match(home,/renderMiniGlobe/);
+ assert.match(home,/aa-map-preview.*data:image\/svg\+xml/);
  assert.ok(!home.includes("aa-simple-explain"));
  assert.match(css,/grid-template-columns:repeat\(2,minmax\(0,1fr\)\)!important/);
  assert.match(css,/#aaSimpleHome \.aa-simple-explain\{display:none!important\}/);
@@ -64,9 +64,13 @@ test("PWA and main globe renderer have fresh installed-app cache tokens",async()
   read("index.html"),read("manifest.webmanifest"),read("atlas-v3.9.63.html"),
   read("atlas-2d-journey-preview.html"),read("atlas-four-doors-20261123.js")
  ]);
- for(const x of [index,JSON.parse(manifest).start_url,main,nav])assert.match(x,/20261124-identity-guard-v2/);
- assert.match(tree,/atlas-2d-map\.js\?v=20261124-identity-guard-v2/);
- assert.match(main,/atlas-geographic-globe-20261122\.js\?v=20261124-globe-fit-v1/);
+ const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
+ assert.ok(release);
+ assert.equal(new URL(JSON.parse(manifest).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
+ assert.ok(main.includes("atlas-four-doors-20261123.js?v="+release));
+ assert.ok(nav.includes('var release="'+release+'"'));
+ assert.match(tree,/atlas-2d-map\.js\?v=20261124-reader-viewport-v1/);
+ assert.match(main,/atlas-geographic-globe-20261122\.js\?v=20261124-clean-render-v1/);
 });
 
 test("origin and destination changes rotate the globe to a spherical midpoint without asserting migration",async()=>{
@@ -108,6 +112,6 @@ test("no-photo fallback is an identifiable archival cameo rather than a weak gen
  assert.match(personHTML,/function renderPortrait\(n\)/);
  assert.match(personHTML,/No verified portrait · anonymous archival illustration/);
  assert.ok(personHTML.includes("assets/atlas-anonymous-cameo-20261123.svg"));
- assert.match(treeHTML,/atlas-2d-map\.js\?v=20261124-identity-guard-v2/);
- assert.match(JSON.parse(mainManifest).start_url,/20261124-identity-guard-v2/);
+ assert.match(treeHTML,/atlas-2d-map\.js\?v=20261124-reader-viewport-v1/);
+ assert.match(JSON.parse(mainManifest).start_url,/atlas-v3\.9\.63\.html\?iphone-refresh=/);
 });

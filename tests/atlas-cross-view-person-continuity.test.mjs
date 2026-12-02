@@ -29,7 +29,7 @@ test("People and Globe biographies return to the originating destination",async(
  assert.match(shell,/profileOrigin=origin==="globe"\?"globe":"people"/);
  assert.match(shell,/history\.pushState/);
  assert.match(shell,/addEventListener\("popstate"/);
- assert.match(shell,/iframe\.contentWindow/);
- assert.match(shell,/selectPersonSearchResult/);
+ assert.match(shell,/event\.source!==profile\.querySelector\("#aaSimpleProfileFrame"\)\.contentWindow/);
+ assert.match(shell,/openProfile\(b\.dataset\.aaPerson,"people"\)/);
  assert.match(shell,/if\(window\.self!==window\.top\)return/);
 });
