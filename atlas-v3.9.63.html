@@ -33,6 +33,7 @@ html.aa-reader body>#card #close,html.aa-reader body>#card #navhint,html.aa-read
 html.aa-reader body>#card #personHeader{margin-right:0!important}
 html.aa-reader body>#card h3{font-size:20px!important}
 html.aa-reader body>#card .portrait-caption{font-size:10px!important;line-height:1.3!important}
+html.aa-reader body>#albumModal.open{z-index:546}
 html.aa-reader #mobileTreeDock,html.aa-reader #mobileTreeMenuSheet,html.aa-reader .family-toolbar,html.aa-reader #mobileTreeSearch,html.aa-reader #mobilePersonSearch,html.aa-reader #ppReturnToExplorer,html.aa-reader #navModeBadge{display:none!important}
 </style>
 
@@ -3313,8 +3314,8 @@ window.__EDWARD_JR_BIOGRAPHY={version:'20261017-jr-full-biography-1',wordCount:l
   var card=document.getElementById("card"),id=new URLSearchParams(location.search).get("person");
   if(!card||!id||typeof window.openNode!=="function")return;
   try{
-   // Reuse the exact original reader and evidence controls, but detach from the legacy map layout.
-   document.body.appendChild(card);
+   // Keep the reader and its media overlays visible while the legacy map is hidden.
+   document.body.append(card,document.getElementById("albumModal"),document.getElementById("docModal"));
    window.openNode(id,false,true);
    if(card.dataset.atlasPersonId!==id)throw Error("Person not found");
    document.documentElement.classList.remove("aa-startup");
