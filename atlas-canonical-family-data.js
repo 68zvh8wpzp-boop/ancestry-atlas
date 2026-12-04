@@ -711,57 +711,23 @@ function validate(){
   person.note=person.note.replace("1870 and 1880 records give Quebec, 1879 and 1886 birth returns Vermont", "Benjamin’s 1870 birth return and the 1880 census give Quebec, while the 1870 census and the 1879 and 1886 birth returns give Vermont");
 })();
 
-
-/* Emeline Carling: public genealogical abstract of the family-held Nauvoo manuscript. */
+/* Emeline Carling — maternal-line evidence for Isaac’s existing profile. */
 (()=>{
-  const id = "emeline_keaton_carling";
-  const child = DATA.nodes.find(person => person.id === "isaac_carling");
-  if (!child || DATA.nodes.some(person => person.id === id)) {
-    throw new Error("Emeline Carling profile already present or Isaac Carling missing");
+  const isaac = DATA.nodes.find(person => person.id === "isaac_carling");
+  const source = {
+    "kind": "document",
+    "title": "Emeline Keaton Carling — 1841 Nauvoo record",
+    "date": "22 October 1841",
+    "place": "Nauvoo, Illinois",
+    "sourceLevel": "manuscript-image-reviewed-private",
+    "sourceReference": "Hyrum Smith, patriarchal blessing of Emeline Carling, ending on manuscript page 100. The closing identifies James Sloan as clerk. Family-held image examined. Record-book title and archival call number remain unverified.",
+    "summary": "The manuscript records a birth on 1 November 1806 in the City of New York and names Jacob and Catharine Keaton as her parents. The name Paine appears in a later transcription and is absent from the photographed entry. The manuscript does not name Isaac. The BYU Carling household reconstruction separately identifies Emeline as his mother.",
+    "additionalSourcePage": "https://winterquartersbyu.earlylds.com/settlements/mills-county/residents-brownings-camp.html"
+  };
+  if (!isaac || isaac.evidence.some(item => item.title === source.title)) {
+    throw new Error("Isaac Carling evidence is missing or duplicated");
   }
-  DATA.nodes.push({
-    id,
-    name: "Emeline Keaton Carling",
-    years: "1806–",
-    place: "New York City → Nauvoo, Illinois",
-    branch: "Webb / Carling",
-    confidence: "provisional",
-    x: -3.2, y: 8.1, z: -6.1,
-    note: "A Nauvoo church record reports that Emeline Carling was born in New York City on 1 November 1806, daughter of Jacob and Catharine Keaton.",
-    biography: "A church record made for Emeline Carling in Nauvoo, Illinois, reports that she was born in New York City on November 1, 1806, to Jacob and Catharine Keaton. The entry dates her meeting with Hyrum Smith to October 22, 1841, and identifies James Sloan as clerk. It recalls her baptism and departure from her native city. In March 1842, the Nauvoo Relief Society listed her among its members. Its May minutes record her contribution of a gold pin. A reconstruction of the Carling household identifies Emeline as the mother of Isaac Van Wagoner Carling.",
-    evidence: [
-      {
-        kind: "document",
-        title: "Nauvoo church record naming Emeline and her parents",
-        date: "22 October 1841",
-        place: "Nauvoo, Illinois",
-        sourceLevel: "manuscript-image-reviewed-private",
-        sourceReference: "Hyrum Smith, patriarchal blessing of Emeline Carling, ending on manuscript page 100. The closing identifies James Sloan as clerk. Family-held image examined. Record-book title and archival call number remain unverified.",
-        summary: "The manuscript records a birth on 1 November 1806 in the City of New York and names Jacob and Catharine Keaton as her parents. The name Paine appears in a later transcription and is absent from the photographed entry."
-      },
-      {
-        title: "Nauvoo Relief Society minute book",
-        date: "24 March 1842",
-        sourcePage: "https://www.josephsmithpapers.org/paper-summary/nauvoo-relief-society-minute-book/39",
-        sourceReference: "Nauvoo Relief Society Minute Book, manuscript page 16, Joseph Smith Papers.",
-        summary: "The manuscript lists Emeline under the spelling Corlin."
-      },
-      {
-        title: "Nauvoo Relief Society donation entry",
-        date: "12 May 1842",
-        sourcePage: "https://www.josephsmithpapers.org/paper-summary/minutes-12-may-1842/4",
-        sourceReference: "Nauvoo Relief Society Minute Book, manuscript page 46, Joseph Smith Papers.",
-        summary: "The donation list attributes a gold pin to Emeline Carling."
-      },
-      {
-        title: "Carling household reconstruction",
-        sourcePage: "https://winterquartersbyu.earlylds.com/settlements/mills-county/residents-brownings-camp.html",
-        sourceReference: "BYU Winter Quarters Project, residents of Browning’s Camp, household 31.",
-        summary: "The reconstruction identifies Isaac as a son of Emeline Keaton. The 1841 manuscript does not give her children’s names."
-      }
-    ]
-  });
-  DATA.edges.push({a: child.id, b: id, confidence: "provisional"});
+  isaac.evidence.push(source);
 })();
 
 const stats=validate();
