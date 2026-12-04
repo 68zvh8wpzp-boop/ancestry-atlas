@@ -18,9 +18,10 @@ test("four museum destinations keep the original views and an uncluttered landin
  assert.match(css,/#aaSimpleHome .aa-simple-doors/);
  assert.match(css,/Georgia/);
  assert.match(html,/atlas-museum-entry-20261123\.css\?v=20261124-reader-viewport-v1/);
- assert.match(html,/atlas-four-doors-20261123\.js\?v=20261124-clean-render-v2/);
  const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
  assert.ok(release);
+ assert.ok(html.includes("atlas-four-doors-20261123.js?v="+release));
+ assert.ok(entry.includes('var release="'+release+'"'));
  assert.equal(new URL(JSON.parse(manifest).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
 });
 test("every internal screen keeps top Home Back Forward controls, not the landing",async()=>{
