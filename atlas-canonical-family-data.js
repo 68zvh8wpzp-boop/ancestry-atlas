@@ -688,6 +688,29 @@ function validate(){
  }
 })();
 
+
+/* John Peter Gooley: preserved 1870 original and contemporaneous birthplace conflict. */
+(()=>{
+  const person=DATA.nodes.find(node=>node.id==="john_peter");
+  const card={
+  "kind": "document",
+  "title": "John and Mary’s household — 1870 Alpena census",
+  "date": "1870",
+  "place": "Alpena, Alpena County, Michigan",
+  "thumb": "assets/john-peter/john-gooley-1870-alpena.jpg",
+  "full": "assets/john-peter/john-gooley-1870-alpena.jpg",
+  "originalAsset": "assets/john-peter/john-gooley-1870-alpena.jpg",
+  "sourceLevel": "original",
+  "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6719-541",
+  "sourceReference": "1870 U.S. census, Alpena, Michigan, Schedule 1, manuscript p. 61, stamped p. 463, dwelling 380, family 373, lines 11–14. NARA M593, roll 661. FamilySearch image 61 of 68.",
+  "summary": "The census lists John Goolay as born in Vermont, with both parents foreign-born. Mary, James and infant Benjamin share his household. Benjamin’s separate 1870 birth return reports Québec for John’s birthplace, leaving the two 1870 records in conflict.",
+  "transcription": "FULLTEXT_ORIGINAL:\n[Selected household fields, lines 11–14]\n11 | 380 | 373 | Goolay John | 25 | M | W | Farmer | 150 | Vermont | / | /\n12 | [ditto] Mary | 21 | F | W | Keeping house | Canada | / | /\n13 | [ditto] James | 3 | M | W | Michigan | [blank] | /\n14 | [ditto] Benjamin | 3/12 | M | W | Michigan | [blank] | / | Feb\n\nFULLTEXT_TRANSLATION:\nNot applicable, original in English."
+};
+  if (!person || person.evidence.some(item=>item.sourcePage===card.sourcePage)) throw Error("John Gooley 1870 census preflight failed");
+  person.evidence.push(card);
+  person.note=person.note.replace("1870 and 1880 records give Quebec, 1879 and 1886 birth returns Vermont", "Benjamin’s 1870 birth return and the 1880 census give Quebec, while the 1870 census and the 1879 and 1886 birth returns give Vermont");
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
