@@ -740,6 +740,19 @@ function validate(){
   (mary.evidence ||= []).push({...original[0],personId:"mary_ann",title:"Mary and John’s household — 1870 Alpena census",summary:"Mary Goolay, age 21, is recorded as born in Canada, keeping house, with John, James and infant Benjamin. This contemporary household record supports her Canadian birthplace but does not state her maiden surname, parents, precise birth date or province. The reported age differs from the later reported 1844 birth year."});
 })();
 
+
+/* Mary Ann Dennis: clarify the date explicitly recorded on the existing 1901 census master. */
+(()=>{
+  const mary=DATA.nodes.find(n=>n.id==="mary_ann");
+  const cards=mary?.evidence?.filter(e=>e.sourcePage==="https://data2.collectionscanada.gc.ca/1901/z/z002/pdf/z000084034.pdf");
+  if(cards?.length!==1||!mary.note.startsWith("Born 15 Aug 1844 in Ontario;"))throw Error("Mary Ann 1901 evidence preflight failed");
+  const card=cards[0];
+  if(card.full!=="assets/john-peter/peter-census-1901.jpg")throw Error("Mary Ann 1901 master mismatch");
+  card.summary="Line 33 records Mary A. Gooley, wife of Peter, born 15 August 1844 in Ontario, aged 56. This is an explicit reported birth date in the 1901 census, not a birth registration. Earlier census ages (21 in 1870 and 33 in 1880) imply later birth years. The schedule does not establish her maiden surname or parents.";
+  card.transcription="SELECTED RECORD FIELDS ONLY: 1901 Canada census, Mills Township, Muskoka and Parry Sound, manuscript p. 4, line 33: Mary A. [surname carried from Peter Gooley on line 32]; wife; married; 15 Aug; 1844; 56; Ont.; English origin; Canadian nationality. Birth date and birthplace are reported census information. No full-page transcription.";
+  mary.note=mary.note.replace("Born 15 Aug 1844 in Ontario;", "Reported born 15 Aug 1844 in Ontario in the 1901 census; earlier census ages differ and no birth registration is established;");
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
