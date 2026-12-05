@@ -738,6 +738,16 @@ function validate(){
   isaac.evidence.push(source);
 })();
 
+/* Cross-reference the existing 1920 marriage return on Ida's page; preserve name conflict. */
+(()=>{
+ const ida=DATA.nodes.find(n=>n.id==="ida_mae"), son=DATA.nodes.find(n=>n.id==="charles_albert");
+ const ark="https://www.familysearch.org/ark:/61903/3:1:S3HY-D1G3-8SD";
+ const cards=son?.evidence?.filter(e=>e.sourcePage===ark);
+ if(cards?.length!==1||cards[0].full!=="assets/richard-skinner/marion-skinner-albert-brenay-1920-marriage-original.jpg"||!ida||ida.evidence?.some(e=>e.sourcePage===ark||e.id==="ida-a1920-marriage-conflict")||!cards[0].transcription?.includes("Ida Goodman"))throw Error("Ida 1920 marriage conflict preflight");
+ ida.evidence.push({...cards[0],id:"ida-a1920-marriage-conflict",personId:"ida_mae",title:"Son Albert’s 1920 marriage return — conflicting maternal surname",summary:"Albert Brenay’s marriage return names his father Charles Brenay and his mother Ida Goodman, not Ida Gooley. His parents’ 1893 marriage and the 1901 Canadian household provide independent evidence for Ida Gooley/Brunne. This discrepancy remains unresolved; it is not proof of a second mother, another marriage, or the Goodman surname. The existing original is reused without alteration."});
+ ida.note+=" Albert’s 1920 marriage return records his mother as Ida Goodman, conflicting with Ida Gooley in other family records. The discrepancy is retained rather than silently corrected.";
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
