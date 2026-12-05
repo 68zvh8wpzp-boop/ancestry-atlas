@@ -730,6 +730,16 @@ function validate(){
   isaac.evidence.push(source);
 })();
 
+/* Mary Ann Dennis: cross-link the already published 1870 household census. */
+(()=>{
+  const john=DATA.nodes.find(n=>n.id==="john_peter");
+  const mary=DATA.nodes.find(n=>n.id==="mary_ann");
+  const ark="https://www.familysearch.org/ark:/61903/3:1:S3HT-6719-541";
+  const original=john?.evidence?.filter(e=>e.sourcePage===ark);
+  if(original?.length!==1||!mary||mary.evidence?.some(e=>e.sourcePage===ark))throw Error("Mary Ann 1870 census crosslink preflight failed");
+  (mary.evidence ||= []).push({...original[0],personId:"mary_ann",title:"Mary and John’s household — 1870 Alpena census",summary:"Mary Goolay, age 21, is recorded as born in Canada, keeping house, with John, James and infant Benjamin. This contemporary household record supports her Canadian birthplace but does not state her maiden surname, parents, precise birth date or province. The reported age differs from the later reported 1844 birth year."});
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
