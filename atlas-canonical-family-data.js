@@ -323,6 +323,14 @@ godfrey.note=godfrey.note.replace(old,"Original Alpena naturalization declaratio
 })();
 
 
+/* Reconcile previously captured A199 baptism index; no new original or parent edge. */
+(()=>{
+ const godfrey=DATA.nodes.find(n=>n.id==="charles_godfrey");
+ const card={"id":"godfrey-a199-grossoerner-baptism-index","kind":"document","title":"Gottfried Carl Brunne — 1874 Großörner baptism index (candidate identity)","date":"18 January 1874","place":"Großörner, Mansfelder Gebirgskreis, Prussia","sourceLevel":"index","sourcePage":"https://www.familysearch.org/ark:/61903/1:1:QP62-RLBZ","summary":"The church-book index names Gottfried Carl Brunne, born 5 January 1874 and baptized 18 January 1874, with parents Carl Brunne and Johanne Brunne. The dates and names support the proposed identification with Charles Godfrey Brenay, but the original handwriting and identity bridge remain unverified. The index does not establish the mother's maiden surname Weller, the father's full given names, or a new parent relationship. Preserve the 1873 draft and 1875 death-record dates as conflicting reports.","provenance":"FamilySearch, Deutschland, ausgewählte evangelische Kirchenbücher 1500–1971, Carl Brunne in entry for Gottfried Carl Brunne, 18 January 1874; affiliate Stadtarchiv Magdeburg. Previously captured index fields, audit A199, 18 November 2026. Original register locator: Großörner St. Andreas, baptisms 1862–1879, volume 1481/9, local signature 4580. Original image not inspected or acquired."};
+ if(!godfrey||godfrey.evidence?.some(e=>e.id===card.id||e.sourcePage===card.sourcePage))throw Error("A199 Brunne index preflight failed");
+ (godfrey.evidence ||= []).push({...card,personId:"charles_godfrey"});
+})();
+
  // T48: reconcile previously published originals and preserve explicitly qualified maternal evidence.
 (function(){
 const get=id=>{const n=DATA.nodes.find(n=>n.id===id);if(!n)throw Error("T48 missing "+id);return n;};
