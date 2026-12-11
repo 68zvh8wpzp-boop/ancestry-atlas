@@ -2564,6 +2564,51 @@
       "note": "Search relevant baptism and membership ranges around 1799–1800, one combined catalog to prevent duplicate browsing. No individual entry located.",
       "scope": "direct-ancestor-frontier; existing Atlas anchor only",
       "reconciliation": "Check latest Library and Atlas evidence first; no assumption that absent registry entry establishes novelty."
+    },
+    {
+      "id": "stalcup-swen-1820-will",
+      "event": "1820 Swen Stalcup deathbed will and recorded probate",
+      "sourceKeys": [
+        "tn:sumner:loose-will:112",
+        "tn:sumner:will-book-I:313-314:1820:stallcup"
+      ],
+      "status": "partial",
+      "note": "Published transcription examined; widow Barbary and children as a group named, no individual daughter identified. Original loose will and recorded copy coordinated in one task. FamilySearch 1909088 and 1909193; exact DGS unverified.",
+      "personId": "asenath_browning",
+      "evidence": "github:research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
+      "originalRefs": [],
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library, original evidence and Atlas before acquisition; missing registry entry is not novelty."
+    },
+    {
+      "id": "stalcup-miller-1794-marriage",
+      "event": "1794 Swain Stalcup–Barbara Miller marriage",
+      "sourceKeys": [
+        "fs:index:QP9K-H6TS",
+        "nc:orange:marriage:1794-11-13:stalcup-miller"
+      ],
+      "status": "indexed",
+      "note": "Marriage index cited by WikiTree; original not opened. Confirms couple if verified, not Elizabeth's parentage.",
+      "personId": "asenath_browning",
+      "evidence": "github:research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
+      "originalRefs": [],
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library, original evidence and Atlas before acquisition; missing registry entry is not novelty."
+    },
+    {
+      "id": "stalcup-post-1852-estate-distribution-search",
+      "event": "Search for final Swen Stalcup estate distribution after Barbary's death",
+      "sourceKeys": [
+        "target:tn:sumner:stalcup-heirs-distribution:1851-1866"
+      ],
+      "status": "unexamined",
+      "locatorState": "not-yet-identified",
+      "note": "Specific search justified by 1820 will requiring equal division among children at widow's death. Search heirs' receipts, court partition and distribution for Elizabeth Browning/Jonathan Browning; no specific case established; younger Swen namesake possible.",
+      "personId": "asenath_browning",
+      "evidence": "github:research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
+      "originalRefs": [],
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library, original evidence and Atlas before acquisition; missing registry entry is not novelty."
     }
   ],
   "tasks": [
@@ -3111,6 +3156,33 @@
       "action": "audit-sources",
       "state": "queued",
       "novelty": "Distinct congregation register locator from research/owens-burr-parentage-reconciliation-tranche-05-20261210.md; check previous audit checkpoints before searching, use free access only."
+    },
+    {
+      "id": "stalcup-swen-1820-will-audit",
+      "recordId": "stalcup-swen-1820-will",
+      "owner": "work",
+      "state": "queued",
+      "action": "audit-sources",
+      "novelty": "Specific distinct source target in research/stalcup-miller-direct-ancestry-tranche-06-20261210.md; no original verified in this tranche. Reconcile existing evidence before acquisition.",
+      "priority": "normal"
+    },
+    {
+      "id": "stalcup-miller-1794-marriage-audit",
+      "recordId": "stalcup-miller-1794-marriage",
+      "owner": "work",
+      "state": "queued",
+      "action": "audit-sources",
+      "novelty": "Specific distinct source target in research/stalcup-miller-direct-ancestry-tranche-06-20261210.md; no original verified in this tranche. Reconcile existing evidence before acquisition.",
+      "priority": "normal"
+    },
+    {
+      "id": "stalcup-post-1852-estate-distribution-search-audit",
+      "recordId": "stalcup-post-1852-estate-distribution-search",
+      "owner": "work",
+      "state": "queued",
+      "action": "find-record",
+      "novelty": "Specific distinct source target in research/stalcup-miller-direct-ancestry-tranche-06-20261210.md; no original verified in this tranche. Reconcile existing evidence before acquisition.",
+      "priority": "high"
     }
   ],
   "coverage": {
@@ -3306,7 +3378,8 @@
         "research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
         "research/strong-probate-direct-ancestry-tranche-03-20261210.md",
         "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
-        "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md"
+        "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
+        "research/stalcup-miller-direct-ancestry-tranche-06-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3314,7 +3387,7 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Diminishing returns on Abigail gateway: do not repeat memoir, Todd, Merrell or blocked viewer. Work first on FHL 183404, then specific church registers. Other branch public research only with prior Library reconciliation and distinct record target.",
+      "chatNext": "Stalcup will transcription read; do not repeat. Pursue only distinct free documentary sources after prior Library reconciliation; original 1820 probate and later heir division assigned to Work. Prefer proof of near-generation links over extension.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
       "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged.",
       "priorLibraryCheckpoints": [
