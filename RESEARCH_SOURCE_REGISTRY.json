@@ -2353,7 +2353,7 @@
       "status": "unexamined",
       "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
       "originalRefs": [],
-      "note": "Historian's Press cites entry identifying Horace Burr and Concurance Hungerford; inspect actual record and precise relationship.",
+      "note": "Historian's Press cites entry identifying Horace Burr and Concurance Hungerford; inspect actual record and precise relationship. Priority proof target. A420 and Nov 24 reports already examined family memoir and Merrell excerpt; no duplication. Public LKKM-KBN attachment title Horatio Burr in entry for Abigal Cordelia Owens may be cemetery data; provenance not verified; inspect during existing Abigail person audit, not as independent proof.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -2534,6 +2534,36 @@
       "note": "Jacobus names Stephen Burritt and Sarah Nichols; obtain original birth and corroborate maiden-name link.",
       "scope": "direct-ancestor-frontier; existing Atlas anchor only",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; absence is not novelty."
+    },
+    {
+      "id": "owens-johnstown-presbyterian-register-search",
+      "personId": "caroline_owens",
+      "event": "Search Johnstown Presbyterian baptism/marriage register for Abigail Burr and Owens",
+      "sourceKeys": [
+        "fs:catalog:140750:johnstown-presbyterian",
+        "nygb:vosburgh:reel6:item6:MS-J1"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
+      "originalRefs": [],
+      "note": "Search baptism 1798–1802 and marriage 1815–1817; NYG&B PDF viewer did not render. Collection located, no individual entry located.",
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library and Atlas evidence first; no assumption that absent registry entry establishes novelty."
+    },
+    {
+      "id": "owens-mayfield-broadalbin-register-search",
+      "personId": "caroline_owens",
+      "event": "Search Mayfield and Broadalbin church register for Abigail Burr parentage",
+      "sourceKeys": [
+        "fs:catalog:407669:mayfield-broadalbin",
+        "nygb:vosburgh:reel8:item2:MS-M8:1-88"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
+      "originalRefs": [],
+      "note": "Search relevant baptism and membership ranges around 1799–1800, one combined catalog to prevent duplicate browsing. No individual entry located.",
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library and Atlas evidence first; no assumption that absent registry entry establishes novelty."
     }
   ],
   "tasks": [
@@ -3065,6 +3095,22 @@
       "action": "audit-sources",
       "state": "queued",
       "novelty": "Distinct town record target in research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md; check latest saved evidence before retrieval."
+    },
+    {
+      "id": "owens-johnstown-presbyterian-register-search-audit",
+      "recordId": "owens-johnstown-presbyterian-register-search",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Distinct congregation register locator from research/owens-burr-parentage-reconciliation-tranche-05-20261210.md; check previous audit checkpoints before searching, use free access only."
+    },
+    {
+      "id": "owens-mayfield-broadalbin-register-search-audit",
+      "recordId": "owens-mayfield-broadalbin-register-search",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Distinct congregation register locator from research/owens-burr-parentage-reconciliation-tranche-05-20261210.md; check previous audit checkpoints before searching, use free access only."
     }
   ],
   "coverage": {
@@ -3259,7 +3305,8 @@
         "research/browning-allen-direct-ancestry-tranche-01-20261210.md",
         "research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
         "research/strong-probate-direct-ancestry-tranche-03-20261210.md",
-        "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md"
+        "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
+        "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3267,9 +3314,15 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Resolve upper Owens–Burr link: 1830 Orwell census age comparison or distinct free original/corroborating evidence; first reconcile task ownership. Do not repeat Jacobus OCR search.",
+      "chatNext": "Diminishing returns on Abigail gateway: do not repeat memoir, Todd, Merrell or blocked viewer. Work first on FHL 183404, then specific church registers. Other branch public research only with prior Library reconciliation and distinct record target.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
-      "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged."
+      "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged.",
+      "priorLibraryCheckpoints": [
+        "A419 (Caroline 1895 obituary)",
+        "A420_Abigail_Owens_1843_Original_Membership_And_1933_Medora_Family_Proof_2026-11-22.md",
+        "ABIGAIL_BURR_HARTFORD_LINE_2026-11-24.md",
+        "ABIGAIL_OWENS_PARENTAGE_RESEARCH_2026-11-24.md"
+      ]
     }
   }
 }
