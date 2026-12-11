@@ -2624,6 +2624,24 @@
       "originalRefs": [],
       "scope": "direct-ancestor proof gateway; existing Atlas anchor",
       "reconciliation": "Check prior Library and Atlas evidence before acquisition; no assumption of novelty."
+    },
+    {
+      "id": "hannah-griswold-webb-1790-competing-parentage-contemporary-original",
+      "personId": "hannah_griswold",
+      "event": "Resolve competing Hannah Griswold parentage using contemporary records",
+      "sourceKeys": [
+        "fhl:183376:nauvoo-baptisms:p64:hannah-webb",
+        "target:fhl:1378382:killingworth:griswold:1785-1791",
+        "target:fhl:1378453:killingworth:griswold:1785-1791",
+        "target:fhl:0004637:killingworth:griswold:1785-1791",
+        "target:fhl:0004639:pierson-notebooks:griswold:1787-1791"
+      ],
+      "status": "unexamined",
+      "note": "Existing Library master Work queue item of same ID (A447/A096/A098), not a newly independent investigation. Verify Nauvoo p64 film 183376 first; original register and Pierson notebook search as needed. Do not count existing T80 derivative as new. Killingworth a candidate locality, no named birth hit established.",
+      "evidence": "github:research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md",
+      "originalRefs": [],
+      "scope": "existing direct ancestor parentage proof",
+      "reconciliation": "Check existing original captures and master queue before retrieving; same task ID across registers."
     }
   ],
   "tasks": [
@@ -3207,6 +3225,15 @@
       "action": "find-record",
       "novelty": "Distinct probate index/estate search target documented in research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md; no specific case located. Free access only; reconcile historical evidence first.",
       "priority": "normal"
+    },
+    {
+      "id": "hannah-griswold-webb-1790-competing-parentage-contemporary-original-audit",
+      "recordId": "hannah-griswold-webb-1790-competing-parentage-contemporary-original",
+      "owner": "work",
+      "state": "queued",
+      "action": "audit-sources",
+      "novelty": "Cross-reference existing Library master Work queue, not additional independent workload; exact folio and film locators refined in research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md.",
+      "priority": "high"
     }
   ],
   "coverage": {
@@ -3404,7 +3431,8 @@
         "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
         "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
         "research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
-        "research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md"
+        "research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md",
+        "research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3412,7 +3440,7 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Browning–Stalcup public name searches at diminishing returns. Defer to queued original-record tasks; only proceed with a distinct, material source and registered ownership. Prioritize near-generation proof and avoid repeated generic searches.",
+      "chatNext": "Hannah Griswold conflict already in master Work queue; exact original locators added. Avoid repeating broad searches. Prefer authenticated original review; Chat only for distinct material evidence.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
       "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged.",
       "priorLibraryCheckpoints": [
