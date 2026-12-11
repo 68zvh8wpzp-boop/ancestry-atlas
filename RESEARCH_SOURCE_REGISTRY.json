@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-10",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -2241,6 +2241,267 @@
       "evidence": "library:file_00000000a01481f6bd23aa732c616def",
       "originalRefs": [],
       "note": "Library of Virginia reel 71; manuscript not acquired; distinct from Wingo derivative abstract."
+    },
+    {
+      "id": "browning-asenath-1850-household",
+      "personId": "asenath_browning",
+      "event": "1850 census parentage corroboration",
+      "sourceKeys": [
+        "us-census:1850:iowa:browning-camp:household23"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Household no. 23 in BYU reconstruction; original not established as held. No relationship column; verify names/ages and locality.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "browning-allen-1790-marriage",
+      "personId": "asenath_browning",
+      "event": "1790 Edmund Browning–Sarah Allen marriage bond",
+      "sourceKeys": [
+        "dgs:102199445:0564",
+        "caswell:marriage-bond:1790-02-13:browning-allen"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Caswell County; inspect original bond and signatures; exact image number reported by Woodruff Papers, not directly checked.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "browning-jacob-1785-estate",
+      "personId": "asenath_browning",
+      "event": "1785 Jacob Browning estate",
+      "sourceKeys": [
+        "nc:caswell:estate:1785:jacob-browning",
+        "fs:collection:1911121:caswell:jacob-browning:1785"
+      ],
+      "status": "indexed",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "NCGS index confirms packet exists. Read all material pages, widow/heirs, identity conflict and estate chronology.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "browning-1870-1872-notebook",
+      "personId": "asenath_browning",
+      "event": "Jonathan Browning notebook and family evidence",
+      "sourceKeys": [
+        "chl:MS40:1870-1872:image93",
+        "fs:book:IE3185983"
+      ],
+      "status": "blocked",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Image 93/103 and 16 Jan 1872 diary entry, verify whether same volume and actual kinship language.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "browning-stalcup-1826-bond",
+      "personId": "asenath_browning",
+      "event": "1826 Jonathan Browning–Elizabeth Stalcup marriage",
+      "sourceKeys": [
+        "tn:sumner:marriage-bond:1826-11-07:browning-stalcup"
+      ],
+      "status": "indexed",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Index lists Clifton G Browning as bondsman; distinguish date of bond from ceremony.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "stalcup-elizabeth-1884-obituary",
+      "personId": "asenath_browning",
+      "event": "1884 Elizabeth Stalcup obituary",
+      "sourceKeys": [
+        "utah:ogden-herald:1884-05-26:p1:elizabeth-browning"
+      ],
+      "status": "blocked",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Archive item 7194679; confirm identity, death and possible parentage; avoid unrelated Elizabeth.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "allen-jones-1774-parish",
+      "personId": "asenath_browning",
+      "event": "1774 Clifton Allen–Susannah Jones parish entry",
+      "sourceKeys": [
+        "va:douglas-register:ms-p96:1774-04-10:james-allen"
+      ],
+      "status": "partial",
+      "evidence": "github:research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+      "originalRefs": [],
+      "note": "Printed register p150; original entry for their son James corroborates couple but not daughter Sarah.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "owens-burr-1855-endowment",
+      "personId": "caroline_owens",
+      "event": "1855 Abigail Owens parental identification",
+      "sourceKeys": [
+        "fhl:183404:endowment-house:volB:1855-10-25:abigail-owens"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
+      "originalRefs": [],
+      "note": "Historian's Press cites entry identifying Horace Burr and Concurance Hungerford; inspect actual record and precise relationship.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "burr-wintonbury-1740-1767-register",
+      "personId": "caroline_owens",
+      "event": "Wintonbury register three generations",
+      "sourceKeys": [
+        "fs:catalog:202342:wintonbury:burr:1740-1767",
+        "wintonbury:marriage:1740-07-08:burr-loomis",
+        "wintonbury:baptism:1743-06-19:nathaniel-burr",
+        "wintonbury:baptism:1767-03-29:harris-burr"
+      ],
+      "status": "partial",
+      "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
+      "originalRefs": [],
+      "note": "Original register for three entries; Harris/Horace identity; published marriage scan already examined, not original.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "burr-strong-1766-marriage",
+      "personId": "caroline_owens",
+      "event": "1766 Nathaniel Burr Jr–Abigail Strong marriage",
+      "sourceKeys": [
+        "windsor:marriage:1766-04-03:burr-strong"
+      ],
+      "status": "partial",
+      "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
+      "originalRefs": [],
+      "note": "Published town/church abstract supports marriage; verify original and both residences.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "burr-horace-1830-orwell-census",
+      "personId": "caroline_owens",
+      "event": "1830 Orwell census, competing Horace Burr identities",
+      "sourceKeys": [
+        "nara:M19:126:orwell:p147:burr"
+      ],
+      "status": "indexed",
+      "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
+      "originalRefs": [],
+      "note": "Compare both Horace and H H Burr entries and ages; distinguish father/son before settling death dates.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-return-jr-1708-1713-probate",
+      "personId": "caroline_owens",
+      "event": "Return Strong Jr estate and 1713 guardianship",
+      "sourceKeys": [
+        "ct:hartford:probate:return-strong-jr:1708-1713"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Hinman p211 scan seen, not manuscript; identify John Warham, Elizabeth widow, guardianship and parentage conflict. FS catalog 247486 and statewide loose packets catalog 141959.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-return-sr-1726-will",
+      "personId": "caroline_owens",
+      "event": "Return Strong Sr will and probate",
+      "sourceKeys": [
+        "ct:hartford:probate:return-strong-sr:1726",
+        "manwaring:II:586:return-strong"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Will dated 10 Apr 1719, proved 5 May 1726; grandson John Warham and other relationship clues; original not reviewed.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-john-warham-vital-records",
+      "personId": "caroline_owens",
+      "event": "John Warham Strong Windsor birth and death",
+      "sourceKeys": [
+        "windsor:vital:bookII:p34:john-warham-strong",
+        "windsor:vital:bookII:p111:john-warham-strong"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Derivative transcription gives 30 Sep 1706, 25 Apr 1752; original resolves conflicting dates and father name.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-abigail-1741-birth",
+      "personId": "caroline_owens",
+      "event": "Abigail Strong birth and maternal identity",
+      "sourceKeys": [
+        "windsor:vital:1741-11-11:abigail-strong"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Locate original birth/parentage and ensure mother Azubah, not father's prior spouse Abigail Thrall.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "griswold-benjamin-1747-estate",
+      "personId": "caroline_owens",
+      "event": "1747 Benjamin Griswold estate",
+      "sourceKeys": [
+        "ct:hartford:probate:XV:77:benjamin-griswold",
+        "manwaring:III:560:benjamin-griswold"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Published genealogy cites distribution naming Azuba wife of John Warham Strong; original needed.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-hinman-1852-printed-probate",
+      "personId": "caroline_owens",
+      "event": "Printed probate abstracts on Strong family",
+      "sourceKeys": [
+        "loc:catalogueofnames04hinm:printed211"
+      ],
+      "status": "examined",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Printed page screenshot visually examined, derivative only. Do not repeat or treat as original.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-jacobus-1959-article",
+      "personId": "caroline_owens",
+      "event": "1959 scholarly correction to Strong pedigree",
+      "sourceKeys": [
+        "tag:35:1959:5-6:jacobus:early-strongs"
+      ],
+      "status": "unexamined",
+      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "originalRefs": [],
+      "note": "Article itself not reviewed; free access only. Verify cited evidence and Elizabeth Burritt/Burrell identity.",
+      "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     }
   ],
   "tasks": [
@@ -2603,6 +2864,159 @@
       "state": "queued",
       "action": "audit-sources",
       "novelty": "Complete original/repository follow-up for this specifically inventoried attached source; index or citation alone has not been treated as original inspection."
+    },
+    {
+      "id": "browning-asenath-1850-household-reconcile-original",
+      "recordId": "browning-asenath-1850-household",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "browning-allen-1790-marriage-reconcile-original",
+      "recordId": "browning-allen-1790-marriage",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "browning-jacob-1785-estate-reconcile-original",
+      "recordId": "browning-jacob-1785-estate",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "high"
+    },
+    {
+      "id": "browning-1870-1872-notebook-reconcile-original",
+      "recordId": "browning-1870-1872-notebook",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "browning-stalcup-1826-bond-reconcile-original",
+      "recordId": "browning-stalcup-1826-bond",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "stalcup-elizabeth-1884-obituary-reconcile-original",
+      "recordId": "stalcup-elizabeth-1884-obituary",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "allen-jones-1774-parish-reconcile-original",
+      "recordId": "allen-jones-1774-parish",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/browning-allen-direct-ancestry-tranche-01-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "owens-burr-1855-endowment-reconcile-original",
+      "recordId": "owens-burr-1855-endowment",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "high"
+    },
+    {
+      "id": "burr-wintonbury-1740-1767-register-reconcile-original",
+      "recordId": "burr-wintonbury-1740-1767-register",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "burr-strong-1766-marriage-reconcile-original",
+      "recordId": "burr-strong-1766-marriage",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "burr-horace-1830-orwell-census-reconcile-original",
+      "recordId": "burr-horace-1830-orwell-census",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "strong-return-jr-1708-1713-probate-reconcile-original",
+      "recordId": "strong-return-jr-1708-1713-probate",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "high"
+    },
+    {
+      "id": "strong-return-sr-1726-will-reconcile-original",
+      "recordId": "strong-return-sr-1726-will",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "strong-john-warham-vital-records-reconcile-original",
+      "recordId": "strong-john-warham-vital-records",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "strong-abigail-1741-birth-reconcile-original",
+      "recordId": "strong-abigail-1741-birth",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "griswold-benjamin-1747-estate-reconcile-original",
+      "recordId": "griswold-benjamin-1747-estate",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
+    },
+    {
+      "id": "strong-jacobus-1959-article-reconcile-original",
+      "recordId": "strong-jacobus-1959-article",
+      "owner": "chat",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "priority": "normal"
     }
   ],
   "coverage": {
@@ -2784,6 +3198,29 @@
         "familysearch_id": null
       },
       "status": "paused-by-user-2026-10-18-return-to-webb"
+    },
+    "direct_ancestor_new_frontiers_20261210": {
+      "status": "open-research-only",
+      "existingAtlasAnchors": [
+        "asenath_browning",
+        "caroline_owens",
+        "hannah_griswold"
+      ],
+      "reports": [
+        "research/wikipedia-notable-ancestors-audit-work-handoff-20261210.md",
+        "research/browning-allen-direct-ancestry-tranche-01-20261210.md",
+        "research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
+        "research/strong-probate-direct-ancestry-tranche-03-20261210.md"
+      ],
+      "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
+      "mediaHandoffs": [
+        "research/wikipedia-direct-ancestors-media-acquisition-tranche-04-20261210.md",
+        "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
+      ],
+      "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
+      "chatNext": "Review free Jacobus article if available; focus on new direct proof or distinct public records. No repeat of blocked original scans.",
+      "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
+      "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged."
     }
   }
 }
