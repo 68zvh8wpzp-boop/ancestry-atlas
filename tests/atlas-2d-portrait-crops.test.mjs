@@ -70,9 +70,21 @@ test("group positions are explicitly caption-identifiable; distinct Isaiahs not 
 test("Canvas draws proportional real crops and retains silhouettes when photo fails",async()=>{
  const {map}=await images();
  assert.doesNotThrow(()=>new vm.Script(map));
- assert.match(map,/var crop=meta\.crop/);
- assert.match(map,/sourceRatio=sw\/sh,targetRatio=width\/height/);
- assert.match(map,/ctx\.drawImage\(img,sx,sy,sw,sh,x,y,width,height\)/);
+ // Both cards and Canvas now use the shared, read-only crop/contain implementation.
+ const helper=await read("atlas-family-portrait-ui-20261123.js");
+ const sandbox={window:{},document:{readyState:"loading",addEventListener(){}}};
+ vm.runInNewContext(helper,sandbox);
+ const ui=sandbox.window.AtlasFamilyPortraitUI;
+ const bounds=ui.portraitBounds({crop:[0.25,0.125,0.5,0.75]},800,400);
+ assert.deepEqual({...bounds},{sx:200,sy:50,sw:400,sh:300});
+ const fit=ui.fitPortrait(bounds.sw,bounds.sh,100,100);
+ assert.deepEqual({...fit},{w:100,h:75,x:0,y:12.5});
+ const tall=ui.fitPortrait(100,400,120,120);
+ assert.deepEqual({...tall},{w:30,h:120,x:45,y:0});
+ assert.deepEqual({...ui.portraitBounds({crop:[0.9,0,0.5,1]},800,400)},{sx:0,sy:0,sw:800,sh:400});
+ assert.match(map,/lib\?\.portraitBounds\(meta,iw,ih\)/);
+ assert.match(map,/lib\?\.fitPortrait\(b\.sw,b\.sh,width,height\)/);
+ assert.match(map,/ctx\.drawImage\(img,b\.sx,b\.sy,b\.sw,b\.sh,x\+f\.x,y\+f\.y,f\.w,f\.h\)/);
  assert.match(map,/img\.onerror=function\(\)\{/);
  assert.match(map,/state\.index\+1<state\.choices\.length/);
  assert.match(map,/photo\.activeEntry\|\|portraits\[id\]/);
@@ -87,12 +99,19 @@ test("installed app and 2D Tree load fresh crop revision",async()=>{
   read("atlas-v3.9.63.html"),read("atlas-2d-journey-preview.html"),
   read("index.html"),read("manifest.webmanifest"),read("atlas-four-doors-20261123.js")
  ]);
- for(const value of [main,tree])assert.match(value,/20261123-portrait-crops-v3/);
- for(const value of [index,JSON.parse(pwa).start_url,shell])
-  assert.match(value,/20261124-identity-guard-v2/);
- assert.match(tree,/atlas-2d-portrait-index-20261123\.js\?v=20261123-portrait-crops-v3/);
- assert.match(tree,/atlas-2d-map\.js\?v=20261124-identity-guard-v2/);
- assert.ok(tree.indexOf("atlas-2d-portrait-index-20261123.js")<tree.indexOf("atlas-2d-map.js"));
+ const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
+ assert.ok(release);
+ assert.equal(new URL(JSON.parse(pwa).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
+ assert.ok(shell.includes('var release="'+release+'"'));
+ assert.ok(main.includes("atlas-four-doors-20261123.js?v="+release));
+ for(const page of [main,tree]){
+  assert.match(page,/atlas-2d-portrait-index-20261123\.js\?v=20261124-portrait-contain-v1/);
+  assert.match(page,/atlas-family-portrait-ui-20261123\.js\?v=20261124-portrait-contain-v1/);
+  assert.ok(page.includes("atlas-canonical-family-data.js?v="+release));
+ }
+ assert.match(tree,/atlas-2d-map\.js\?v=20261124-reader-viewport-v1/);
+ assert.ok(tree.indexOf("atlas-2d-portrait-index-20261123.js")<tree.indexOf("atlas-family-portrait-ui-20261123.js"));
+ assert.ok(tree.indexOf("atlas-family-portrait-ui-20261123.js")<tree.indexOf("atlas-2d-map.js"));
 });
 
 test("primary and fallback portraits have immutable image hashes and are person-specific",async()=>{

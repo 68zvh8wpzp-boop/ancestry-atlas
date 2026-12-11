@@ -83,10 +83,11 @@ test("PWA has refreshed cache and no nonpublic file access",async()=>{
  read("atlas-v3.9.63.html"),read("atlas-four-doors-20261123.js"),
  read("atlas-geographic-globe-20261122.js")
  ]);
- const release="20261124-identity-guard-v2";
- assert.match(index,new RegExp(release));
- assert.match(JSON.parse(manifest).start_url,new RegExp(release));
- assert.match(main,new RegExp(release));
- assert.match(nav,new RegExp(release));
+ const release=index.match(/iphone-refresh=([A-Za-z0-9-]+)/)?.[1];
+ assert.ok(release);
+ assert.equal(new URL(JSON.parse(manifest).start_url,"https://example.test").searchParams.get("iphone-refresh"),release);
+ assert.ok(main.includes("atlas-four-doors-20261123.js?v="+release));
+ assert.ok(main.includes("atlas-canonical-family-data.js?v="+release));
+ assert.ok(nav.includes('var release="'+release+'"'));
  assert.ok(!/fetch\(|XMLHttpRequest|sendBeacon|localStorage\.setItem/.test(renderer),"Map does not send person data to third parties or persist it");
 });

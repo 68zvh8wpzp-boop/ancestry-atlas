@@ -730,6 +730,86 @@ function validate(){
   isaac.evidence.push(source);
 })();
 
+/* 2026-12-11 — existing direct-ancestor research synchronization; evidence links only. */
+(()=>{
+ const identity=()=>JSON.stringify({...DATA,nodes:DATA.nodes.map(({evidence,...node})=>node)});
+ const before=identity();
+ const additions=[
+  {
+    "id": "asenath_browning",
+    "card": {
+      "kind": "record",
+      "title": "Isaac Carling and Asenath Browning — published family history (1913)",
+      "date": "1913",
+      "sourceLevel": "derivative",
+      "sourcePage": "https://ldsgenealogy.com/UT/books/Pioneers-and-prominent-men-of-Utah-comprising-photographs-genealogies-biographies-part-74.htm",
+      "summary": "Frank Esshom’s compilation identifies Asenath as the daughter of Jonathan Browning and Elizabeth Stalcup, and Sarah as the daughter of Isaac and Asenath. This is a retrospective published genealogy, not a contemporary birth record or proof of more distant parentage.",
+      "sourceReference": "Frank Esshom, Pioneers and Prominent Men of Utah (1913), Isaac Vanwagoner Carling entry; reviewed in Browning–Allen documentary tranche 01, 10 December 2026.",
+      "confidence": "Derivative support; no ancestor or relationship promotion."
+    }
+  },
+  {
+    "id": "asenath_browning",
+    "card": {
+      "kind": "record",
+      "title": "1850 Browning household — published census reconstruction",
+      "date": "1850",
+      "sourceLevel": "index",
+      "sourcePage": "https://winterquartersbyu.earlylds.com/settlements/mills-county/residents-brownings-camp.html",
+      "summary": "The BYU reconstruction lists Jonathan, Elizabeth and Asenith together in household 23. The 1850 census lacks a relationship column. The original census image remains to be checked; the household is corroboration rather than independent proof of maternity or paternity.",
+      "sourceReference": "BYU Winter Quarters project, Browning’s Camp, Mills County, Iowa, household 23. Browning–Allen tranche 01.",
+      "confidence": "Published reconstruction only; original census pending."
+    }
+  },
+  {
+    "id": "caroline_owens",
+    "card": {
+      "kind": "record",
+      "title": "Caroline’s 1895 obituary naming both parents",
+      "date": "1895",
+      "sourceLevel": "original-image-reviewed",
+      "sourcePage": "https://contentdm.lib.byu.edu/digital/api/collection/desnews5/id/3206/download",
+      "summary": "The period newspaper identifies Caroline as a daughter of James Clark Owens and Abigail Cordelia Burr. This supports her parentage; it does not identify Abigail’s parents. The original newspaper page was visually examined in the private A419 audit; unchanged PDF bytes have not been archived.",
+      "sourceReference": "The Deseret Weekly, 1895, printed p. 448; A419 and A420, November 2026. Public archival facsimile; no local original asset claimed.",
+      "confidence": "Period retrospective identification; no new graph relationship."
+    }
+  },
+  {
+    "id": "caroline_owens",
+    "card": {
+      "kind": "record",
+      "title": "Medora Owens Gardner Trueblood — family memoir (1933)",
+      "date": "1933; typed 2001",
+      "sourceLevel": "derivative",
+      "sourcePage": "https://www.familysearch.org/patron/v2/TH-303-41876-382-19/dist.pdf?ctx=ArtCtxPublic",
+      "summary": "Abigail’s granddaughter names Caroline Amelia among the children of James Clark Owens and Abigail Burr. She also reports earlier Burr and Hungerford parentage, relying partly on family memories and a published genealogy. Those older links remain unproved.",
+      "sourceReference": "A Sketch of the Life of Abigail Cordelia Burr Owens, July 1933, computer transcription August 2001; page 1 reviewed in A420. Not an autograph or independently verified earlier birth record.",
+      "confidence": "Retrospective family testimony; older ancestry provisional."
+    }
+  },
+  {
+    "id": "hannah_griswold",
+    "card": {
+      "kind": "record",
+      "title": "Hannah Griswold — conflicting parental identifications",
+      "sourceLevel": "index",
+      "sourcePage": "https://www.churchhistorianspress.org/person/hannah-griswold-webb-1790?lang=eng",
+      "summary": "The Church Historian’s Press entry identifies Abigail Griswold as Hannah’s mother and Daniel Griswold as her brother. A different published account identifies John Griswold and Hannah Peck as parents. These reports conflict. The original Nauvoo register page 64 (FHL 183376) and contemporary vital records remain unresolved; neither parentage theory is accepted.",
+      "sourceReference": "Church Historian’s Press, Hannah Griswold Webb; Maurine Carr Ward, Mormon Historical Studies 3:2 (2002), p. 192; prior A096/A098 conflict review and December 10 research tranches 08–09.",
+      "confidence": "Conflicting derivative sources; no parentage upgrade."
+    }
+  }
+];
+ for(const {id,card} of additions){
+   const p=DATA.nodes.find(n=>n.id===id);
+   if(!p)throw Error("Research sync missing person "+id);
+   const e=p.evidence||(p.evidence=[]);
+   if(e.some(x=>x.title===card.title||x.sourcePage===card.sourcePage))throw Error("Research sync duplicate source "+id+" "+card.title);
+   e.push(card);
+ }
+ if(identity()!==before)throw Error("Research sync altered canonical identity or relationships");
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
