@@ -2609,6 +2609,21 @@
       "originalRefs": [],
       "scope": "direct-ancestor-frontier; existing Atlas anchor only",
       "reconciliation": "Check latest Library, original evidence and Atlas before acquisition; missing registry entry is not novelty."
+    },
+    {
+      "id": "browning-weber-1879-1884-estate-search",
+      "personId": "asenath_browning",
+      "event": "Search Weber probate index for Jonathan and Elizabeth Browning estates",
+      "sourceKeys": [
+        "target:utah:weber:series21023:browning-jonathan-elizabeth-1879-1884"
+      ],
+      "status": "unexamined",
+      "locatorState": "not-yet-identified",
+      "note": "Utah State Archives Series 21023 index 1851–1899; if matching entry found examine Series 6874 case files, 6405 record books and 9635 minutes. No individual case found, exact free remote access not established. Check prior originals first; search only for direct kinship evidence.",
+      "evidence": "github:research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md",
+      "originalRefs": [],
+      "scope": "direct-ancestor proof gateway; existing Atlas anchor",
+      "reconciliation": "Check prior Library and Atlas evidence before acquisition; no assumption of novelty."
     }
   ],
   "tasks": [
@@ -3183,6 +3198,15 @@
       "action": "find-record",
       "novelty": "Specific distinct source target in research/stalcup-miller-direct-ancestry-tranche-06-20261210.md; no original verified in this tranche. Reconcile existing evidence before acquisition.",
       "priority": "high"
+    },
+    {
+      "id": "browning-weber-1879-1884-estate-search-audit",
+      "recordId": "browning-weber-1879-1884-estate-search",
+      "owner": "work",
+      "state": "queued",
+      "action": "find-record",
+      "novelty": "Distinct probate index/estate search target documented in research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md; no specific case located. Free access only; reconcile historical evidence first.",
+      "priority": "normal"
     }
   ],
   "coverage": {
@@ -3379,7 +3403,8 @@
         "research/strong-probate-direct-ancestry-tranche-03-20261210.md",
         "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
         "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
-        "research/stalcup-miller-direct-ancestry-tranche-06-20261210.md"
+        "research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
+        "research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3387,7 +3412,7 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Stalcup will transcription read; do not repeat. Pursue only distinct free documentary sources after prior Library reconciliation; original 1820 probate and later heir division assigned to Work. Prefer proof of near-generation links over extension.",
+      "chatNext": "Browning–Stalcup public name searches at diminishing returns. Defer to queued original-record tasks; only proceed with a distinct, material source and registered ownership. Prioritize near-generation proof and avoid repeated generic searches.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
       "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged.",
       "priorLibraryCheckpoints": [
