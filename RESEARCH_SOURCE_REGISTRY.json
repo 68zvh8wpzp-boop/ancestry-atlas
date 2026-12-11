@@ -2494,14 +2494,46 @@
       "personId": "caroline_owens",
       "event": "1959 scholarly correction to Strong pedigree",
       "sourceKeys": [
-        "tag:35:1959:5-6:jacobus:early-strongs"
+        "tag:35:1959:5-6:jacobus:early-strongs",
+        "archive:sim_american-genealogist_1959-01_35_1",
+        "tag:35:1959:151:strong-clark",
+        "tag:35:1959:180:apology",
+        "tag:39:1963:85:strong-additions"
       ],
-      "status": "unexamined",
-      "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+      "status": "partial",
+      "evidence": "github:research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
       "originalRefs": [],
-      "note": "Article itself not reviewed; free access only. Verify cited evidence and Elizabeth Burritt/Burrell identity.",
+      "note": "1959 article and 35:151 correction / 35:180 apology actual OCR text read free; Return branch stands in those texts. OCR defective, scans inaccessible and 39:85 addition not examined. No original page file.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
+    },
+    {
+      "id": "strong-return-jr-1700-marriage",
+      "personId": "caroline_owens",
+      "event": "Windsor marriage of Return Strong Jr and Elizabeth Burrel",
+      "sourceKeys": [
+        "windsor:vital:bookI:p62:1700-06-19:strong-burrel"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
+      "originalRefs": [],
+      "note": "Published transcription locates original at book I p62; compare Hartford vs Stratford residence and Burrel/Burritt identity.",
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; absence is not novelty."
+    },
+    {
+      "id": "burritt-elizabeth-1675-birth",
+      "personId": "caroline_owens",
+      "event": "Stratford Elizabeth Burritt birth and parental identity",
+      "sourceKeys": [
+        "stratford:vital:1675-07-07:elizabeth-burritt"
+      ],
+      "status": "partial",
+      "evidence": "github:research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md",
+      "originalRefs": [],
+      "note": "Jacobus names Stephen Burritt and Sarah Nichols; obtain original birth and corroborate maiden-name link.",
+      "scope": "direct-ancestor-frontier; existing Atlas anchor only",
+      "reconciliation": "Check latest Library and Atlas evidence before acquisition; absence is not novelty."
     }
   ],
   "tasks": [
@@ -3012,11 +3044,27 @@
     {
       "id": "strong-jacobus-1959-article-reconcile-original",
       "recordId": "strong-jacobus-1959-article",
-      "owner": "chat",
+      "owner": "work",
       "action": "audit-sources",
       "state": "queued",
-      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "novelty": "Chat text pass completed; only page image verification and distinct unread 1963 addition remain, avoid repeating article text review. Free access only.",
       "priority": "normal"
+    },
+    {
+      "id": "strong-return-jr-1700-marriage-reconcile-original",
+      "recordId": "strong-return-jr-1700-marriage",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Distinct town record target in research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md; check latest saved evidence before retrieval."
+    },
+    {
+      "id": "burritt-elizabeth-1675-birth-reconcile-original",
+      "recordId": "burritt-elizabeth-1675-birth",
+      "owner": "work",
+      "action": "audit-sources",
+      "state": "queued",
+      "novelty": "Distinct town record target in research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md; check latest saved evidence before retrieval."
     }
   ],
   "coverage": {
@@ -3210,7 +3258,8 @@
         "research/wikipedia-notable-ancestors-audit-work-handoff-20261210.md",
         "research/browning-allen-direct-ancestry-tranche-01-20261210.md",
         "research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
-        "research/strong-probate-direct-ancestry-tranche-03-20261210.md"
+        "research/strong-probate-direct-ancestry-tranche-03-20261210.md",
+        "research/strong-jacobus-1959-direct-ancestry-tranche-04-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3218,7 +3267,7 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Review free Jacobus article if available; focus on new direct proof or distinct public records. No repeat of blocked original scans.",
+      "chatNext": "Resolve upper Owens–Burr link: 1830 Orwell census age comparison or distinct free original/corroborating evidence; first reconcile task ownership. Do not repeat Jacobus OCR search.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
       "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged."
     }
