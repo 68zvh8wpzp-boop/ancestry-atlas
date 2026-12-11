@@ -2634,10 +2634,11 @@
         "target:fhl:1378382:killingworth:griswold:1785-1791",
         "target:fhl:1378453:killingworth:griswold:1785-1791",
         "target:fhl:0004637:killingworth:griswold:1785-1791",
-        "target:fhl:0004639:pierson-notebooks:griswold:1787-1791"
+        "target:fhl:0004639:pierson-notebooks:griswold:1787-1791",
+        "transcript:killingworth:second-congregational:marriages:1739-1799"
       ],
       "status": "unexamined",
-      "note": "Existing Library master Work queue item of same ID (A447/A096/A098), not a newly independent investigation. Verify Nauvoo p64 film 183376 first; original register and Pierson notebook search as needed. Do not count existing T80 derivative as new. Killingworth a candidate locality, no named birth hit established.",
+      "note": "Existing Library master Work queue item of same ID (A447/A096/A098), not a newly independent investigation. Verify Nauvoo p64 film 183376 first; original register and Pierson notebook search as needed. Do not count existing T80 derivative as new. Killingworth a candidate locality, no named birth hit established. Tranche 09: Second Congregational marriage transcription 1739–1799 examined for both candidate couples; neither listed; bounded negative only, original birth and baptism search pending. Do not repeat. See research/hannah-griswold-killingworth-marriage-negative-tranche-09-20261210.md.",
       "evidence": "github:research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md",
       "originalRefs": [],
       "scope": "existing direct ancestor parentage proof",
@@ -3432,7 +3433,8 @@
         "research/owens-burr-parentage-reconciliation-tranche-05-20261210.md",
         "research/stalcup-miller-direct-ancestry-tranche-06-20261210.md",
         "research/browning-weber-probate-direct-ancestry-tranche-07-20261210.md",
-        "research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md"
+        "research/hannah-griswold-parentage-reconciliation-tranche-08-20261210.md",
+        "research/hannah-griswold-killingworth-marriage-negative-tranche-09-20261210.md"
       ],
       "wikipediaTranches": "research/wikipedia-direct-ancestors-audit-tranche-10-20261210.md (and linked tranches 01–09)",
       "mediaHandoffs": [
@@ -3440,7 +3442,7 @@
         "research/wikipedia-direct-ancestors-media-tranche-05-20261210.md"
       ],
       "rule": "Check canonical graph, Library checkpoints and existing original media before acquisition. Candidate parents not added to published graph. Existing priority order and other active workstreams remain intact. No spending; image transfer blocked. Promote evidence only with documented proof and governance release checks.",
-      "chatNext": "Hannah Griswold conflict already in master Work queue; exact original locators added. Avoid repeating broad searches. Prefer authenticated original review; Chat only for distinct material evidence.",
+      "chatNext": "Pause general public searches on these four newly opened proof gateways pending authenticated originals or a genuinely distinct accessible source. No duplicate or speculative expansion. Other existing Ancestry workstreams unchanged.",
       "workQueue": "Use the per-source queued tasks in this registry; do not initiate parallel duplicate tasks. Preserve media queue until relationships/rights qualify.",
       "atlasImpact": "No live graph/gallery changes authorized by evidence obtained in these tranches. Research source registry is the shared integration point; person audit and Atlas release status unchanged.",
       "priorLibraryCheckpoints": [
