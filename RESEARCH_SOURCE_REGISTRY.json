@@ -3270,6 +3270,83 @@
         "us-census:1850:kentucky:estill:nara-m432:roll198:p112a:lines17-24"
       ],
       "note": "A376 privately preserved user scan, original previously examined per canonical Atlas. NARA M432 roll198 stamped p112 A leaf lines17–24. John M. Prather, Eliza J., boy John age five. Candidate for later John S.; no relationship column and no proof of identity, paternity, maternity or Eliza maiden name. Exact census day provisional. Reuse existing scan; public redistribution not established."
+    },
+    {
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "prather-thomas-grace-1950-census",
+      "personId": "thomas_prather",
+      "relatedPersonIds": [
+        "grace_hill",
+        "inez_karen"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "us-census:1950:arizona:navajo:ed9-47:sheet30:dwelling336"
+      ],
+      "status": "examined",
+      "note": "A137 previously inspected and privately preserved two partial original census screenshots, lines 6–8, ED9-47 sheet30 dwelling336. Tom E. age72, Grace age40, Inez Karen age4; separate dwelling335 Ben L. kinship unstated. Ages are not exact birth proof. One shared source; no repeated retrieval or private image publication."
+    },
+    {
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "prather-roberts-1871-marriage-derivative",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "ellsberry:clay-mo:marriages:vol2:1871:lines51-55"
+      ],
+      "status": "examined",
+      "note": "Ellsberry derivative register transcription, 1871 list lines51–55, previously reviewed 24 Nov 2026. John S. Prather and Lou E. Roberts, ceremony 17 Jan 1871, recorded 28 Feb 1871. Not original manuscript; conflicts with 1872 in 1885 history. Do not repeat same derivative search."
+    },
+    {
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "prather-roberts-1871-marriage-original-target",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "target:missouri:clay:marriage:volC:reelC1793:1871-02-28:prather-roberts"
+      ],
+      "status": "unexamined",
+      "locatorState": "not-yet-identified",
+      "note": "Original Clay County marriage register volume C (1864–1877), Missouri State Archives reel C1793, target return 28 Feb 1871; exact folio/frame not located. Prior 24 Nov access audit documents offline state reel and blocked unauthenticated FamilySearch routes; authenticated free original review remains open. Existing research handoff owns this target; no parallel new task. Evidence pointer is research context, not original."
+    },
+    {
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "john-s-prather-1885-county-history-text",
+      "personId": "john_s_prather",
+      "relatedPersonIds": [
+        "louella_roberts_prather"
+      ],
+      "event": "biographical-history",
+      "sourceKeys": [
+        "national-historical-company:clay-platte-mo:1885:p411:john-s-prather"
+      ],
+      "status": "examined",
+      "note": "Previously checked derivative text 24 Nov 2026, History of Clay and Platte Counties p411. Reports 1872 marriage, Dennis Roberts as Louella's father, six children. Original printed page image not acquired; no repeat identical blocked routes. Does not independently prove parentage or civil marriage date."
+    },
+    {
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "prather-roberts-1920-county-history-text",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "biographical-history",
+      "sourceKeys": [
+        "history-of-clay-county-mo:1920:p370:charles-henry-coppinger"
+      ],
+      "status": "examined",
+      "note": "Previously checked derivative text 24 Nov 2026, Coppinger sketch p370, identifies Reba J. as daughter of John S. and Lulu Roberts, both deceased at publication. Website warns AI-generated text; original page not acquired. No exact death date or new parentage proof."
     }
   ],
   "tasks": [
@@ -4166,6 +4243,17 @@
         "prather-john-m-candidate-household-1850-census"
       ],
       "rule": "Reuse existing privately preserved originals and prior selected transcriptions. Do not duplicate across related profiles. The 1850 household remains candidate evidence; no parentage or birth-year promotion, publication of private images or audit closure."
+    },
+    "prather_marriage_and_census_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "prather-thomas-grace-1950-census",
+        "prather-roberts-1871-marriage-derivative",
+        "prather-roberts-1871-marriage-original-target",
+        "john-s-prather-1885-county-history-text",
+        "prather-roberts-1920-county-history-text"
+      ],
+      "rule": "Preserve distinct derivative accounts, original target, and prior census inspection; no repeat acquisition, no conflicting date resolution without manuscript, no private media publication or parentage/audit promotion."
     }
   }
 }
