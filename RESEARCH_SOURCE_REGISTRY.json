@@ -3347,6 +3347,102 @@
       ],
       "status": "examined",
       "note": "Previously checked derivative text 24 Nov 2026, Coppinger sketch p370, identifies Reba J. as daughter of John S. and Lulu Roberts, both deceased at publication. Website warns AI-generated text; original page not acquired. No exact death date or new parentage proof."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "thomas-dunbar-eliza-edwards-1847-marriage",
+      "personId": "thomas_d",
+      "relatedPersonIds": [
+        "elizabeth_edwards"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "familysearch:index:QKZ7-8CT7",
+        "familysearch:film:7424335:image220:p350"
+      ],
+      "originalRefs": [
+        "github:assets/thomas-dunbar/thomas-dunbar-1847-marriage.jpg"
+      ],
+      "note": "Existing published original spread, Boone County p350, film7424335 image220/553. Married 2 Dec 1847, recorded 18 Jan 1848. One shared source; no repeat acquisition. Marriage does not establish either spouse's parents."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "weedon-fanny-1811-marriage-register",
+      "personId": "william_weedon",
+      "relatedPersonIds": [
+        "franny_weldon"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "familysearch:index:FW19-Q2K"
+      ],
+      "originalRefs": [
+        "github:assets/william-dunbar/william-dunbar-1811-marriage.jpg"
+      ],
+      "note": "Existing original register spread records Weedon Dunbar and Fanny Welldon, 5 Dec 1811. Distinct original marriage bond or parental consent remains unlocated; do not repeat register capture."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "weedon-fanny-1860-census",
+      "personId": "william_weedon",
+      "relatedPersonIds": [
+        "franny_weldon"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "familysearch:index:MHCY-RTZ"
+      ],
+      "originalRefs": [
+        "github:assets/william-dunbar/william-dunbar-1860-census.jpg"
+      ],
+      "note": "Existing original, p42 household292 lines26–28, 20 June 1860. Weiden 73 Virginia, Fanny 67 Virginia, Susan 30 Kentucky. Frances alive that day; age suggests circa 1793. No relationship column, no exact birth or death proof."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "rev-thomas-dunbar-1932-pension-office-letter",
+      "personId": "rev_thomas",
+      "event": "pension correspondence",
+      "sourceKeys": [
+        "nara:pension:S30998:1932-05-04:letter"
+      ],
+      "originalRefs": [
+        "github:assets/rev-thomas/rev-thomas-1932-pension-letter.jpg"
+      ],
+      "note": "Existing original 1932 administrative letter, not the original pension application. Reports November 1760 Loudoun birth, death 1 Sep 1855 and sister Elizabeth Webb; explicitly no reference to wife or children. Does not prove William Weedon parentage."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "rev-thomas-dunbar-1855-obituary",
+      "personId": "rev_thomas",
+      "event": "obituary",
+      "sourceKeys": [
+        "familysearch:memory:23778515"
+      ],
+      "originalRefs": [
+        "github:assets/rev-thomas/rev-thomas-1855-obituary.jpg"
+      ],
+      "note": "Existing published clipping attributed to Kentucky Register 7 Sep 1855; says died 31 August at son John's residence, born 1752. Conflicts with pension office letter (1 Sep death; 1760 birth). Keep conflicts explicit; clipping attribution as previously documented."
+    },
+    {
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "id": "rev-thomas-dunbar-1849-john-deposition",
+      "personId": "rev_thomas",
+      "event": "court deposition",
+      "sourceKeys": [
+        "madison-ky:circuit-court:20542:1849-02-10:john-deposition",
+        "familysearch:ark:3:1:3QHV-V38J-RR94"
+      ],
+      "originalRefs": [
+        "github:assets/rev-thomas/rev-thomas-1849-john-deposition-original.jpg",
+        "github:assets/rev-thomas/rev-thomas-1849-john-deposition-continuation-original.jpg"
+      ],
+      "note": "One two-page original deposition, case20542 images1081–1082. John explicitly identifies Thomas as father and Daniel as brother. Age testimony favors circa 1758–1760; testimony not adjudication, no proof of William Weedon as son. Existing provisional transcription and unchanged JPEGs; no repeat acquisition."
     }
   ],
   "tasks": [
@@ -4254,6 +4350,18 @@
         "prather-roberts-1920-county-history-text"
       ],
       "rule": "Preserve distinct derivative accounts, original target, and prior census inspection; no repeat acquisition, no conflicting date resolution without manuscript, no private media publication or parentage/audit promotion."
+    },
+    "dunbar_existing_originals_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "thomas-dunbar-eliza-edwards-1847-marriage",
+        "weedon-fanny-1811-marriage-register",
+        "weedon-fanny-1860-census",
+        "rev-thomas-dunbar-1932-pension-office-letter",
+        "rev-thomas-dunbar-1855-obituary",
+        "rev-thomas-dunbar-1849-john-deposition"
+      ],
+      "rule": "Reuse existing published records; distinguish 1932 pension office summary from underlying original pension file, 1811 register from unlocated bond, and deposition testimony from adjudication. No new relationship proof or audit closure."
     }
   }
 }
