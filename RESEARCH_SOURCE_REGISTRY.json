@@ -3158,6 +3158,71 @@
       "researchDetailStatus": "existing-work-queue-original-unexamined",
       "evidence": "github:atlas-canonical-family-data.js",
       "locatorState": "not-yet-identified"
+    },
+    {
+      "id": "russell-davia-hill-1880-census",
+      "personId": "russell_hill",
+      "relatedPersonIds": [
+        "davia_dunbar"
+      ],
+      "event": "1880 census",
+      "sourceKeys": [
+        "familysearch:ark:3:1:33SQ-GYB2-9CBT",
+        "familysearch:index:M66N-KHZ",
+        "familysearch:index:M66N-KH8"
+      ],
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [
+        "github:assets/davia/davia-1880-census.jpg"
+      ],
+      "note": "Rocky Fork Township, Boone County, Missouri, June 1880, image 729/799, lines 12–15, dwelling 228 family 254. C. R. Hill, Davia Ann (wife), Charles H. (son) and Mary E. are recorded; neighboring Dunbar households are not proof of parentage. Prior original inspection and target household transcription already published on both profiles; reuse the single existing asset."
+    },
+    {
+      "id": "davia-annie-hill-duffy-1896-marriage",
+      "personId": "davia_dunbar",
+      "event": "1896 marriage",
+      "sourceKeys": [
+        "familysearch:ark:3:1:3QS7-L989-S7FR",
+        "familysearch:index:WP3R-6BN2"
+      ],
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [
+        "github:assets/davia/davia-lawrence-duffy-1896-marriage.jpg"
+      ],
+      "note": "Ray County, Missouri, p232, image 296/439. Lower license names Annie Hill and Larence Duffy, issued 4 April 1896 at Richmond; return records marriage 5 April. Existing original and prior review; no new identity or relationship inference from name variation."
+    },
+    {
+      "id": "zay-hill-1963-death-certificate",
+      "personId": "isaiah_hill",
+      "relatedPersonIds": [
+        "russell_hill",
+        "davia_dunbar"
+      ],
+      "event": "1963 death certificate",
+      "sourceKeys": [
+        "missouri:death-certificate:1963:005708"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Official Missouri State Archives facsimile 1963_00005708.PDF, front page visually examined 18 November 2026; original PDF binary not saved according to prior audit. Father named Russell Hill; mother literally typed David N. Dunbar, an informant-era discrepancy, not affirmative proof of Davia's identity. Reuse prior reading; preservation gap remains distinct from examination."
+    },
+    {
+      "id": "zay-hill-household-1920-census",
+      "personId": "isaiah_hill",
+      "relatedPersonIds": [
+        "grace_hill"
+      ],
+      "event": "1920 census",
+      "sourceKeys": [
+        "familysearch:ark:3:1:33S7-9R65-75M"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Richmond, Ray County, Missouri, ED 148, sheet 11A, lines 16–22. Prior November 25 reconciliation records Zay, wife indexed Mannie (faint handwriting), daughter Grace aged 11, and siblings. Shared household original preserved once per prior Atlas evidence; no public binary asserted. Do not repeat acquisition merely because two profiles cite it."
     }
   ],
   "tasks": [
@@ -4035,6 +4100,16 @@
         "toreby-knud-bodil-1834-marriage-target"
       ],
       "rule": "One previously reviewed original registered; three distinct open manuscript targets cross-referenced to existing Work queue, not new tasks. Reuse existing private scans. No relationship changes, no audit closures."
+    },
+    "hill_dunbar_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "russell-davia-hill-1880-census",
+        "davia-annie-hill-duffy-1896-marriage",
+        "zay-hill-1963-death-certificate",
+        "zay-hill-household-1920-census"
+      ],
+      "rule": "Reuse previously examined evidence and shared published assets. Preserve maternal-name conflict on 1963 certificate and uncertainty of faint census handwriting. No new relationship inference, private media publication or person-audit closure."
     }
   }
 }
