@@ -3223,6 +3223,53 @@
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": [],
       "note": "Richmond, Ray County, Missouri, ED 148, sheet 11A, lines 16–22. Prior November 25 reconciliation records Zay, wife indexed Mannie (faint handwriting), daughter Grace aged 11, and siblings. Shared household original preserved once per prior Atlas evidence; no public binary asserted. Do not repeat acquisition merely because two profiles cite it."
+    },
+    {
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "id": "prather-john-louella-thomas-1880-census",
+      "personId": "john_s_prather",
+      "relatedPersonIds": [
+        "louella_roberts_prather",
+        "thomas_prather"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "us-census:1880:missouri:clay:sd7:ed121:p28:lines8-13"
+      ],
+      "note": "A126 original privately preserved, re-examined 24 November 2026 per canonical Atlas. Gallatin Township, Clay County, Missouri, 18 June 1880, SD7 ED121 p28 stamped 365 lines 8–13. John S. age 33, wife Louella age 24, Thomas age two recorded as son of head. Relationship column does not establish maternity of every child. Reuse prior original and target transcription; public binary not asserted."
+    },
+    {
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "id": "thomas-prather-1950-arizona-death-certificate",
+      "personId": "thomas_prather",
+      "relatedPersonIds": [
+        "john_s_prather",
+        "louella_roberts_prather"
+      ],
+      "event": "death",
+      "sourceKeys": [
+        "arizona:death-certificate:1950:3360"
+      ],
+      "note": "A196 original privately preserved, re-examined 24 November 2026 per canonical Atlas. State file 3360, death 18 July 1950, names Thomas Estes Prather, reports birth 28 March 1877, father John S. Prather born Kentucky, mother Lue Roberts born Missouri. Parent details retrospective informant reports; correlated with 1880 household. Birth-year discrepancy remains; no repeat acquisition or public binary assertion."
+    },
+    {
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-candidate-identity-unresolved",
+      "id": "prather-john-m-candidate-household-1850-census",
+      "personId": "john_s_prather",
+      "event": "census",
+      "sourceKeys": [
+        "us-census:1850:kentucky:estill:nara-m432:roll198:p112a:lines17-24"
+      ],
+      "note": "A376 privately preserved user scan, original previously examined per canonical Atlas. NARA M432 roll198 stamped p112 A leaf lines17–24. John M. Prather, Eliza J., boy John age five. Candidate for later John S.; no relationship column and no proof of identity, paternity, maternity or Eliza maiden name. Exact census day provisional. Reuse existing scan; public redistribution not established."
     }
   ],
   "tasks": [
@@ -4110,6 +4157,15 @@
         "zay-hill-household-1920-census"
       ],
       "rule": "Reuse previously examined evidence and shared published assets. Preserve maternal-name conflict on 1963 certificate and uncertainty of faint census handwriting. No new relationship inference, private media publication or person-audit closure."
+    },
+    "prather_existing_originals_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "prather-john-louella-thomas-1880-census",
+        "thomas-prather-1950-arizona-death-certificate",
+        "prather-john-m-candidate-household-1850-census"
+      ],
+      "rule": "Reuse existing privately preserved originals and prior selected transcriptions. Do not duplicate across related profiles. The 1850 household remains candidate evidence; no parentage or birth-year promotion, publication of private images or audit closure."
     }
   }
 }
