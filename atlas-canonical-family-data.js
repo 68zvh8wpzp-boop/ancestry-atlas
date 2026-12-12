@@ -880,6 +880,49 @@ function validate(){
  }
 })();
 
+/* 2026-12-12 — second shared-evidence pass; retain conflicting source statements. */
+(()=>{
+ const rows=[
+  [
+    "charles_albert",
+    "charles_godfrey",
+    "Charles Albert Brenay and Marian Skinner — 1920 original marriage return",
+    "Son Albert Brenay — original 1920 marriage return",
+    "Albert, aged 23 and born in Canada, named his father Charles Brenay. His mother is entered as Ida Goodman, in conflict with independent Gooley records. The marriage occurred at Alpena on 13 September 1920."
+  ],
+  [
+    "charles_albert",
+    "ida_mae",
+    "Charles Albert Brenay and Marian Skinner — 1920 original marriage return",
+    "Son Albert Brenay — 1920 marriage and conflicting maternal surname",
+    "Albert’s mother is entered as Ida Goodman, not Gooley. Independent records identify Ida Gooley; preserve the discrepancy as recorded rather than treating Goodman as her established maiden name. Albert’s birthplace is recorded as Canada."
+  ],
+  [
+    "edward_milo_jr",
+    "caroline_owens",
+    "1880 census — Edward, Ellen and their children",
+    "Son Edward’s 1880 census — conflicting maternal birthplace",
+    "Edward M. Webb, 33, born Missouri, reports both parents born in New York. The maternal birthplace conflicts with Caroline’s own 1850 and 1860 census entries and Edward’s 1921 death certificate, which report Ohio. This is indirect evidence and does not resolve the conflict."
+  ],
+  [
+    "sarah_carling",
+    "asenath_browning",
+    "1870 U.S. census — Sarah Carling in Fillmore",
+    "Carling household — 1870 census first sheet",
+    "This existing first-page facsimile shows Sarah, aged 14, in Isaac Carling’s household. The separately documented continuation describes the preceding sheet as containing Isaac, Elizabeth and the older children. The existing transcription covers Sarah’s row only; no new reading of Elizabeth’s row or biological maternity is asserted."
+  ]
+];
+ for(const [from,to,title,newTitle,summary] of rows){
+  const source=DATA.nodes.find(n=>n.id===from),target=DATA.nodes.find(n=>n.id===to);
+  const hits=source.evidence.filter(e=>e.title===title);
+  if(hits.length!==1||hits[0].sourceLevel!=="original"||!hits[0].full)throw Error("Shared source preflight "+from+" "+title);
+  const e=hits[0],keys=[e.sourcePage,e.originalAsset,e.full,e.additionalSourcePage].filter(Boolean);
+  if(target.evidence.some(x=>x.title===newTitle||[x.sourcePage,x.originalAsset,x.full,x.additionalSourcePage].some(k=>k&&keys.includes(k))))throw Error("Shared evidence duplicate "+to+" "+title);
+  const card=JSON.parse(JSON.stringify(e));card.title=newTitle;card.summary=summary;if(card.personId)card.personId=to;
+  target.evidence.push(card);
+ }
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
