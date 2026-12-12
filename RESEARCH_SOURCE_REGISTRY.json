@@ -3011,6 +3011,89 @@
       "originalRefs": [],
       "note": "A223/A264 original case pages 556–558 preserved; A359/A360 verified custody. Widow Mette and son Morten aged 12. Proceedings 21 July 1784, not necessarily death date. No repeat acquisition.",
       "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-zander-madsen-1787-census",
+      "personId": "peder_sandersen",
+      "relatedPersonIds": [
+        "levin_madsen",
+        "margrethe_anders"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "familysearch-ark:3Q9M-CS21-P9MT-D",
+        "dgs:103918407:117"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A141 original viewed, manuscript p334, DGS 103918407 image117; earlier source preserved privately. Son Peder age 8 conflicts with reported 1777 baptism. Reuse existing source, retain discrepancy.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-peder-sandersen-1777-baptism",
+      "personId": "peder_sandersen",
+      "relatedPersonIds": [
+        "levin_madsen",
+        "margrethe_anders"
+      ],
+      "event": "baptism",
+      "sourceKeys": [
+        "rigsarkivet:fanefjord:24690457:entry12",
+        "familysearch-index:H2H9-C6W2"
+      ],
+      "status": "partial",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A142 original preserved privately; faint entry, indexed christening 11 May 1777. Indexed parents' names and witnesses not securely read in manuscript. Reuse existing image; do not treat index as a certified literal reading.",
+      "researchDetailStatus": "private-original-preserved-reading-incomplete"
+    },
+    {
+      "id": "fanefjord-peder-parental-household-1801-census",
+      "personId": "peder_sandersen",
+      "relatedPersonIds": [
+        "levin_madsen",
+        "margrethe_anders"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "denmark:census:1801:fanefjord:tostenaes-bredemad:p128:household3:image29"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A151 private original PDF, A318/A356 custody reconciliation. Selected original reading identifies Peder age 24 under their children; exact head's given-name glyphs uncertain. Full diplomatic transcription incomplete; reuse existing original. Retain age conflict with 1787.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-ane-kirstine-1801-census",
+      "personId": "ane_kirstine",
+      "relatedPersonIds": [],
+      "event": "census",
+      "sourceKeys": [
+        "denmark:census:1801:fanefjord:tostenaes-bredemad:p129:household11:image30"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A147 private original preserved, A163 reopened. Ane Kirstine Jorgensdatter age 23 is a servant, distinct from Ane Kirstine Christensdatter age 13. No biological or foster parentage established. Reuse original; same census collection as p128 but separate household and page.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-peder-ane-kirstine-1802-marriage",
+      "personId": "peder_sandersen",
+      "relatedPersonIds": [
+        "ane_kirstine"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "rigsarkivet:fanefjord:fkvd:24690196:entry8"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A145 original previously examined; A318/A356/A370 verified private JPEG. Betrothal 22 May, marriage 9 July 1802. Guarantor spelling qualified; role does not prove parentage. No repeat acquisition.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
     }
   ],
   "tasks": [
@@ -3867,6 +3950,17 @@
         "mon-peder-mortensen-1784-probate"
       ],
       "rule": "Reuse already preserved private originals and viewer captures. Do not repeat existing entry retrieval. The 1806 damaged baptism remains unresolved and the distinct alternative register is not examined. No private bytes or file pointers added. No relationship changes or audit closure."
+    },
+    "denmark_sandersen_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "fanefjord-zander-madsen-1787-census",
+        "fanefjord-peder-sandersen-1777-baptism",
+        "fanefjord-peder-parental-household-1801-census",
+        "fanefjord-ane-kirstine-1801-census",
+        "fanefjord-peder-ane-kirstine-1802-marriage"
+      ],
+      "rule": "Reuse previously preserved originals. Distinguish 1801 census pages and households. Preserve faint baptism and age conflict; no new parentage inference, private original transfer, or audit closure."
     }
   }
 }
