@@ -823,6 +823,63 @@ function validate(){
  mary.evidence.push(card);
 })();
 
+/* 2026-12-12 — cross-profile shared original evidence, no new binaries or relationship changes. */
+(()=>{
+ const rows=[
+  [
+    "ida_mae",
+    "mary_ann",
+    "Ida Mae Gooley Brenay — original Michigan death certificate",
+    "Ida Mae’s 1932 death certificate — mother’s birthplace",
+    "The certificate reports Ida’s mother was born in Canada but gives her maiden name as unknown. Charles Brenay supplied the information. This is retrospective birthplace evidence, not independent identification of Mary Ann or proof of her maiden name."
+  ],
+  [
+    "ida_mae",
+    "charles_godfrey",
+    "Ida Mae Gooley Brenay — original Michigan death certificate",
+    "Wife Ida Brenay — 1932 Michigan death certificate",
+    "The certificate identifies Charles Brenay as Ida’s husband and informant, with a Pinconning address. Ida died June 4, 1932 in Garfield Township. Her reported birth date differs from Charles’s 1919 petition."
+  ],
+  [
+    "edward_milo_jr",
+    "caroline_owens",
+    "Edward Milo Webb Jr. — original death certificate",
+    "Son Edward Milo Webb Jr. — 1921 death certificate",
+    "Hattie Webb supplied the parental information, identifying Edward’s mother as Caroline A. Owens, born Ohio. This is retrospective evidence of maternity and birthplace, not evidence of Caroline’s own parents."
+  ],
+  [
+    "edward_milo_jr",
+    "edward_milo_sr",
+    "Edward Milo Webb Jr. — original death certificate",
+    "Son Edward Milo Webb Jr. — 1921 death certificate",
+    "The father field reads Edward Webb with an unclear middle initial and birthplace New York. Hattie Webb supplied the personal information; this is retrospective corroboration, not independent contemporary proof."
+  ],
+  [
+    "edward_milo_jr",
+    "caroline_owens",
+    "1860 census — Edward in Caroline’s household",
+    "Caroline A. McRae household — 1860 Fillmore census",
+    "Caroline A. McRae, 39, born Ohio, appears with Edward M., 13, born Missouri, and other household members including Deloss Webb. The census does not specify household relationships. Edward’s entry may duplicate an enumeration four days earlier."
+  ],
+  [
+    "sarah_carling",
+    "isaac_carling",
+    "1870 U.S. census — Sarah Carling in Fillmore",
+    "Isaac Carling household — 1870 census first sheet",
+    "The published first sheet records Sarah, 14, in Isaac Carling’s household, beginning on line 33. Read alongside the separately documented continuation on page 7. The selected transcription covers Sarah’s row only; the schedule does not state formal relationships."
+  ]
+];
+ for(const [from,to,title,newTitle,summary] of rows){
+  const source=DATA.nodes.find(n=>n.id===from),target=DATA.nodes.find(n=>n.id===to);
+  const hits=source.evidence.filter(e=>e.title===title);
+  if(hits.length!==1||hits[0].sourceLevel!=="original"||!hits[0].full)throw Error("Shared evidence source "+from+" "+title);
+  const e=hits[0], keys=[e.sourcePage,e.originalAsset,e.full,e.additionalSourcePage].filter(Boolean);
+  if(target.evidence.some(x=>x.title===newTitle||[x.sourcePage,x.originalAsset,x.full,x.additionalSourcePage].some(k=>k&&keys.includes(k))))throw Error("Shared evidence duplicate "+to+" "+title);
+  const card=JSON.parse(JSON.stringify(e));card.title=newTitle;card.summary=summary;if(card.personId)card.personId=to;
+  target.evidence.push(card);
+ }
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
