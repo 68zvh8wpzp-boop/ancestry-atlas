@@ -3094,6 +3094,65 @@
       "originalRefs": [],
       "note": "A145 original previously examined; A318/A356/A370 verified private JPEG. Betrothal 22 May, marriage 9 July 1802. Guarantor spelling qualified; role does not prove parentage. No repeat acquisition.",
       "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-morten-pedersen-1824-death-burial",
+      "personId": "morten_pedersen_1771",
+      "relatedPersonIds": [
+        "karen_hansdatter_1766"
+      ],
+      "event": "death-burial",
+      "sourceKeys": [
+        "fanefjord:parish:1824:death-burial:morten-pedersen"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A228 original preserved in private library and A264 previously reviewed; A358 resolved conflicting 1823/1824 secondary years in favor of original-supported 1824. Exact death and burial days not certified; do not assume May 13 is the death date. No repeat acquisition.",
+      "researchDetailStatus": "private-original-preserved-exact-day-qa-open"
+    },
+    {
+      "id": "fanefjord-peder-1806-alternate-book-baptism-target",
+      "personId": "peder_mortensen_1806",
+      "event": "birth-baptism",
+      "sourceKeys": [
+        "target:fanefjord:1-539-1:p142:entry19:peder-mortensen"
+      ],
+      "status": "unexamined",
+      "originalRefs": [],
+      "note": "Distinct alternate register 1-539-1 FKVD 1788–1815, FHL film 50565, reported book 1 p142 entry19. Specific entry unexamined and image number unknown. Do not confuse with existing damaged frame 88560306. Existing Work master queue owns original inspection; no duplicate task.",
+      "researchDetailStatus": "existing-work-queue-distinct-original-target"
+    },
+    {
+      "id": "toreby-dorthea-knudsdatter-1840-baptism-target",
+      "personId": "dorthea_jensen",
+      "relatedPersonIds": [
+        "knud_jensen_brygger",
+        "bodil_olesdatter"
+      ],
+      "event": "birth-baptism",
+      "sourceKeys": [
+        "target:toreby:3-621-5:1840:dorthea-knudsdatter"
+      ],
+      "status": "unexamined",
+      "originalRefs": [],
+      "note": "Toreby parish KM female births 1814–1845, archival inventory 3-621-5; reported birth 26 April and baptism 24 June 1840 are derivative claims. Exact original folio/image not identified. Existing Work master queue target dorthea-knudsdatter-1840-toreby-original-birth-baptism; no duplicate task or relationship promotion.",
+      "researchDetailStatus": "existing-work-queue-original-unexamined"
+    },
+    {
+      "id": "toreby-knud-bodil-1834-marriage-target",
+      "personId": "knud_jensen_brygger",
+      "relatedPersonIds": [
+        "bodil_olesdatter"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "target:toreby:1834:knud-jensen:bodil-olesdatter:marriage"
+      ],
+      "status": "unexamined",
+      "originalRefs": [],
+      "note": "Reported 28 April 1834 Toreby marriage is derivative; original entry not yet verified, child chronology conflicts require review. Existing Work master queue target knud-jensen-bodil-olesdatter-1834-toreby-original-marriage; no duplicate task. No date or parentage promotion.",
+      "researchDetailStatus": "existing-work-queue-original-unexamined"
     }
   ],
   "tasks": [
@@ -3961,6 +4020,16 @@
         "fanefjord-peder-ane-kirstine-1802-marriage"
       ],
       "rule": "Reuse previously preserved originals. Distinguish 1801 census pages and households. Preserve faint baptism and age conflict; no new parentage inference, private original transfer, or audit closure."
+    },
+    "denmark_remaining_targets_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "fanefjord-morten-pedersen-1824-death-burial",
+        "fanefjord-peder-1806-alternate-book-baptism-target",
+        "toreby-dorthea-knudsdatter-1840-baptism-target",
+        "toreby-knud-bodil-1834-marriage-target"
+      ],
+      "rule": "One previously reviewed original registered; three distinct open manuscript targets cross-referenced to existing Work queue, not new tasks. Reuse existing private scans. No relationship changes, no audit closures."
     }
   }
 }
