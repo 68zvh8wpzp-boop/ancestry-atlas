@@ -810,6 +810,19 @@ function validate(){
  if(identity()!==before)throw Error("Research sync altered canonical identity or relationships");
 })();
 
+/* 2026-12-12 — reuse the existing published 1870 household original on Mary Ann's profile. */
+(()=>{
+ const john=DATA.nodes.find(n=>n.id==="john_peter");
+ const mary=DATA.nodes.find(n=>n.id==="mary_ann");
+ const sourcePage="https://www.familysearch.org/ark:/61903/3:1:S3HT-6719-541";
+ const matches=john.evidence.filter(e=>e.sourcePage===sourcePage);
+ if(matches.length!==1||mary.evidence.some(e=>e.sourcePage===sourcePage||e.originalAsset===matches[0].originalAsset))throw Error("1870 shared census preflight failed");
+ const card=JSON.parse(JSON.stringify(matches[0]));
+ card.title="Mary Ann and John’s household — 1870 Alpena census";
+ card.summary="Mary Goolay, age 21, born in Canada, appears with John Goolay and children James and infant Benjamin. This is household and residence evidence, not proof of Mary’s maiden name or exact Canadian birthplace. The same original is linked to John’s profile; John’s reported Vermont birthplace conflicts with Benjamin’s separate 1870 birth return."; 
+ mary.evidence.push(card);
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
