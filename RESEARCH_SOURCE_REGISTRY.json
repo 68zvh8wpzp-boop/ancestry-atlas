@@ -3443,6 +3443,70 @@
         "github:assets/rev-thomas/rev-thomas-1849-john-deposition-continuation-original.jpg"
       ],
       "note": "One two-page original deposition, case20542 images1081–1082. John explicitly identifies Thomas as father and Daniel as brother. Age testimony favors circa 1758–1760; testimony not adjudication, no proof of William Weedon as son. Existing provisional transcription and unchanged JPEGs; no repeat acquisition."
+    },
+    {
+      "personId": "franny_weldon",
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "weldon-abram-1838-will-probate",
+      "relatedPersonIds": [
+        "abram_weldon_1838",
+        "margaret_weldon_1852"
+      ],
+      "event": "1838 will and probate certification",
+      "sourceKeys": [
+        "missouri:boone:probate:324:reel-c9422"
+      ],
+      "note": "Prior A455 inspection, PDF pp4–6, will 13 June 1838, probate 22 Dec 1838. Explicitly names daughter Fanny Dunbar and wife Margaret. 1839 estate indexing is not death date. Public original scan linked in canonical page; public JPEG is a reader, not original PDF. Prior private scan custody recorded; current bytes not reverified and earlier digest discrepancy unresolved. Do not reacquire examined pages."
+    },
+    {
+      "personId": "franny_weldon",
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "weldon-margaret-1852-heir-application",
+      "relatedPersonIds": [
+        "margaret_weldon_1852"
+      ],
+      "event": "1852 heir application",
+      "sourceKeys": [
+        "missouri:boone:probate:1069:reel-c9462",
+        "missouri:boone:probate:1169:online-scan-alias"
+      ],
+      "note": "Prior original inspection PDF pp5–6; year from bond p7. Filmed cover 1069, online filename/catalog 1169, same packet, not two acquisitions. Names Fanny, wife of Weeden Dunbar, as heir; strongly supports maternity in correlation but not explicit daughter or maiden name. Canonical public reader and official scan link; prior private scan not byte-reverified; digest discrepancy unresolved."
+    },
+    {
+      "personId": "franny_weldon",
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "weldon-dunbar-1853-partition-petition",
+      "relatedPersonIds": [
+        "abram_weldon_1838",
+        "margaret_weldon_1852",
+        "william_weedon"
+      ],
+      "event": "1853 inheritance partition petition",
+      "sourceKeys": [
+        "missouri:boone:circuit:2963:reel-c19721"
+      ],
+      "note": "Prior original inspection PDF pp12–14, August term 1853, archive indexes 1854. Petitioner Abram B. Weldon distinct from deceased elder Abram. Identifies Fanny as Weedon's wife, claims 1/7 interest under elder Abram's 1838 will, identifies Margaret as widow. Petition allegations not final decree. Prior custody and digest match recorded; current original bytes not reverified. Public reader is derivative; official scan linked."
+    },
+    {
+      "personId": "franny_weldon",
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "id": "weldon-wilkins-1838-will-probate",
+      "relatedPersonIds": [
+        "abram_weldon_1838"
+      ],
+      "event": "1838 collateral will and certification",
+      "sourceKeys": [
+        "missouri:boone:probate:309:reel-c9422"
+      ],
+      "note": "Prior original inspection PDF pp4–5, Probate Book B p147. Wilkins A. names wife Susan B., son William D., daughter Margaret Elizabeth; elder Abram names those children as grandchildren. Wilkins does not name Fanny. Public reader and official scan linked; prior private original custody recorded, bytes not currently reverified, digest discrepancy unresolved. No repeat capture of examined pages."
     }
   ],
   "tasks": [
@@ -4362,6 +4426,16 @@
         "rev-thomas-dunbar-1849-john-deposition"
       ],
       "rule": "Reuse existing published records; distinguish 1932 pension office summary from underlying original pension file, 1811 register from unlocated bond, and deposition testimony from adjudication. No new relationship proof or audit closure."
+    },
+    "weldon_probate_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "weldon-abram-1838-will-probate",
+        "weldon-margaret-1852-heir-application",
+        "weldon-dunbar-1853-partition-petition",
+        "weldon-wilkins-1838-will-probate"
+      ],
+      "rule": "Prior original examination; not new acquisition. Margaret 1069 filmed cover/1169 online alias is one source. Canonical readers are not original PDFs. Prior scan custody documented, current bytes not verified; reconcile digest discrepancies rather than repeat research. Distinct unread packet portions remain open; no whole-person closure."
     }
   }
 }
