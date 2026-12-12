@@ -630,9 +630,10 @@
       "status": "published",
       "evidence": "github:research/edward-milo-webb-jr-death-conflict-20261016.md",
       "originalRefs": [
-        "library:file_000000004da481f6b9e411c9d60c30fc"
+        "library:file_000000004da481f6b9e411c9d60c30fc",
+        "github:assets/edward-webb-jr/edward-milo-webb-jr-1921-death-original.jpg"
       ],
-      "note": "17October original civil certificate inspected and saved unchanged; Statefile1361,local51. Death11September1921,Murray,age74; spouseEllen,birth8March1847Missouri,motherCarolineA.Owens. Resolves anomalous1924date for this ancestor. Full target transcription preserves handwriting uncertainties. v3.9.44 packaging; live/iPhone verification pending. Final v3.9.45/source18fc1c37830ac5fe9b2bc93eba4c4ffb0dc4fdb7 actual web original/transcript/close and resolved-date context verified. Physical iPhone check pending.",
+      "note": "17October original civil certificate inspected and saved unchanged; Statefile1361,local51. Death11September1921,Murray,age74; spouseEllen,birth8March1847Missouri,motherCarolineA.Owens. Resolves anomalous1924date for this ancestor. Full target transcription preserves handwriting uncertainties. v3.9.44 packaging; live/iPhone verification pending. Final v3.9.45/source18fc1c37830ac5fe9b2bc93eba4c4ffb0dc4fdb7 actual web original/transcript/close and resolved-date context verified. Physical iPhone check pending. 12 Dec reconciliation: existing full 592622-byte repository original and canonical source card verified, as distinct from earlier viewer screenshot; no reacquisition.",
       "publicPreviewRefs": [
         "github:assets/edward-webb-jr/edward-milo-webb-jr-1921-death-original.jpg"
       ]
@@ -2800,6 +2801,42 @@
       "originalRefs": [],
       "note": "Original child death certificate previously examined and preserved privately. Reported parental birthplaces; not a parental birth registration. Do not reacquire.",
       "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "saybrook-john-webb-1712-administration-bond",
+      "personId": "john_webb_1667",
+      "relatedPersonIds": [
+        "ruth_graves",
+        "gideon_webb"
+      ],
+      "event": "probate",
+      "sourceKeys": [
+        "new-london:probate:packet5590:1712:administration-bond",
+        "dgs:7628900:962"
+      ],
+      "status": "examined",
+      "note": "Original privately preserved and reexamined in A331, previously T162. Canonical public evidence already contains selected fields and source citation. Ruth is administratrix; sureties Jonathan Graves and Jonathan Daniell. Bond alone does not identify Gideon or Ruth's maiden name. Do not reacquire.",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "saybrook-john-webb-1712-sworn-estate-account",
+      "personId": "john_webb_1667",
+      "relatedPersonIds": [
+        "ruth_graves",
+        "gideon_webb"
+      ],
+      "event": "probate",
+      "sourceKeys": [
+        "new-london:probate:packet5590:1712:sworn-account",
+        "new-london:third-book-wills:folio129:john-webb"
+      ],
+      "status": "examined",
+      "note": "Original privately preserved and reexamined in A331, previously T163. Six names and ages including Gideon age 3; Ruth identifies John as deceased husband. List lacks explicit relationship labels. Correlation with published 1709 town birth transcription supports Gideon's parentage; does not prove downstream James Webb links or Ruth's maiden surname. Do not reacquire.",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat"
     }
   ],
   "tasks": [
@@ -3625,6 +3662,14 @@
         "brenay-david-1937-death-parental-birthplaces"
       ],
       "scope": "Source reconciliation only; no relationship or person-audit closure changes."
+    },
+    "webb_1712_probate_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "saybrook-john-webb-1712-administration-bond",
+        "saybrook-john-webb-1712-sworn-estate-account"
+      ],
+      "rule": "Reuse prior privately preserved originals; no general repeat acquisition. John and Ruth as Gideon's parents supported by correlation with 1709 town birth transcription; not proof of Gideon-to-elder James or elder James-to-James born 1777. No new relationship grade or person-page closure. Private scans and private pointers not transferred."
     }
   }
 }
