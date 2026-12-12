@@ -237,7 +237,8 @@
       "personId": "KWC1-XFX",
       "relatedPersonIds": [
         "jessie_aurin",
-        "charles_albert"
+        "charles_albert",
+        "marion_brenay"
       ],
       "event": "census",
       "sourceKeys": [
@@ -246,7 +247,8 @@
       "status": "examined",
       "evidence": "github:MARIAN_B_S_SKINNER_PERSON_AUDIT_2026-10-10.md",
       "originalRefs": [],
-      "note": "Entire original was visually viewed previously; full original page NOT packaged. Parallel Work owns Marian person audit; consult existing originals before any new capture."
+      "note": "Original visually examined and native full page already preserved privately under exact ARK in prior authenticated audit. Existing canonical public citations shared across Charles Albert, Marian Skinner and daughter Marion. Do not reacquire; no public original bytes or private custody pointers added. Person-page extraction previously closed, distinct from independent birth-registration research.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
     },
     {
       "id": "jonas-aurien-1875-homestead",
@@ -287,7 +289,8 @@
       "locatorState": "not-yet-identified",
       "evidence": "library:file_0000000051e8822f8c71ce5b831341ec",
       "originalRefs": [],
-      "note": "Exact Ontario original civil/parish birth registration NOT located. Date/place established independently by inspected 1919/1920 naturalization original; request to Ontario already in process; do not duplicate."
+      "note": "Exact Ontario civil birth registration remains unlocated. Active free birth-record pursuit closed at owner's direction under Condition A on 11 Dec 2026; no further acquisition task unless a genuinely new accessible lead or actionable reply arrives. Existing Ontario inquiry and Mills Township reply pending; do not duplicate outreach. Naturalization and other documents corroborate reported date and place; do not equate closure of search with discovery of the original.",
+      "researchDetailStatus": "active-free-search-closed-20261211-original-unlocated-reopen-only-on-new-lead-or-reply"
     },
     {
       "id": "jessie-skinner-1899-marriage-original",
@@ -2683,6 +2686,120 @@
         "github:assets/john-peter/john-gooley-1870-alpena.jpg"
       ],
       "note": "Existing canonical original linked to both John and Mary Ann; manuscript p.61 stamped p.463 dwelling 380 family 373 lines 11–14. John reports Vermont, Mary Canada; separate Benjamin 1870 birth return reports Quebec for John. Do not reacquire; conflict unresolved."
+    },
+    {
+      "id": "webb-brenay-1941-marriage",
+      "personId": "marion_brenay",
+      "relatedPersonIds": [
+        "james_wilford"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "familysearch-ark:3QS7-9981-S9W4-W"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original license and marriage certificate previously examined and preserved privately; existing public canonical citations for both spouses. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "webb-household-1950-census",
+      "personId": "marion_brenay",
+      "relatedPersonIds": [
+        "james_wilford",
+        "james_sheldon"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "familysearch-ark:3QHN-LQH7-TGLJ"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original household schedule previously examined and preserved privately. Existing public viewer capture is not the native original. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "brenay-household-1940-census",
+      "personId": "marion_brenay",
+      "relatedPersonIds": [
+        "charles_albert",
+        "marian_skinner"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "familysearch-ark:3QS7-L9M1-GWVJ"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original full frame previously examined and preserved privately. Existing public canonical citations for household members. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "brenay-henry-1926-birth-parental-birthplaces",
+      "personId": "charles_albert",
+      "relatedPersonIds": [
+        "marian_skinner"
+      ],
+      "event": "child-birth-corroboration",
+      "sourceKeys": [
+        "familysearch-ark:3Q9M-CSZL-MSNT-8"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original child birth certificate previously examined and preserved privately. Reports parental birthplaces; not either parent's own birth registration. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "brenay-henry-1928-death-parental-birthplaces",
+      "personId": "charles_albert",
+      "relatedPersonIds": [
+        "marian_skinner"
+      ],
+      "event": "child-death-corroboration",
+      "sourceKeys": [
+        "familysearch-ark:S3HY-6SFS-44K"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original child death certificate previously examined and preserved privately. Reported parental birthplaces; handwriting uncertainty retained. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "brenay-maroni-1931-death-parental-birthplaces",
+      "personId": "charles_albert",
+      "relatedPersonIds": [
+        "marian_skinner"
+      ],
+      "event": "child-death-corroboration",
+      "sourceKeys": [
+        "familysearch-ark:S3HY-DZJS-YNX"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original child death certificate previously examined and preserved privately. Reported parental birthplaces; handwriting uncertainty retained. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "brenay-david-1937-death-parental-birthplaces",
+      "personId": "charles_albert",
+      "relatedPersonIds": [
+        "marian_skinner"
+      ],
+      "event": "child-death-corroboration",
+      "sourceKeys": [
+        "familysearch-ark:S3HT-6789-TXK"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "Original child death certificate previously examined and preserved privately. Reported parental birthplaces; not a parental birth registration. Do not reacquire.",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
     }
   ],
   "tasks": [
@@ -3491,6 +3608,23 @@
         "ABIGAIL_BURR_HARTFORD_LINE_2026-11-24.md",
         "ABIGAIL_OWENS_PARENTAGE_RESEARCH_2026-11-24.md"
       ]
+    },
+    "brenay_citizenship_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "rule": "No new capture, inspection, transcription or general search for the listed privately preserved originals merely to duplicate prior work. Use existing private custody register before allocating work. No private file references or original images transferred into this public registry. The examined status describes prior original review; it does not imply public binary availability.",
+      "closedSearchRecordId": "charles-albert-1897-arnstein-birth-certificate",
+      "closedSearchRule": "Do not restart the active Ontario birth-record pursuit unless a genuinely new accessible lead or actionable reply arrives. Original registration remains unlocated.",
+      "privateOriginalRecordIds": [
+        "marian-skinner-1930-mesa-census",
+        "webb-brenay-1941-marriage",
+        "webb-household-1950-census",
+        "brenay-household-1940-census",
+        "brenay-henry-1926-birth-parental-birthplaces",
+        "brenay-henry-1928-death-parental-birthplaces",
+        "brenay-maroni-1931-death-parental-birthplaces",
+        "brenay-david-1937-death-parental-birthplaces"
+      ],
+      "scope": "Source reconciliation only; no relationship or person-audit closure changes."
     }
   }
 }
