@@ -3120,8 +3120,9 @@
       ],
       "status": "unexamined",
       "originalRefs": [],
-      "note": "Distinct alternate register 1-539-1 FKVD 1788–1815, FHL film 50565, reported book 1 p142 entry19. Specific entry unexamined and image number unknown. Do not confuse with existing damaged frame 88560306. Existing Work master queue owns original inspection; no duplicate task.",
-      "researchDetailStatus": "existing-work-queue-distinct-original-target"
+      "note": "Distinct alternate register 1-539-1 FKVD 1788–1815, FHL film 50565, reported book 1 p142 entry19. Specific entry unexamined and image number unknown. Do not confuse with existing damaged frame 88560306. Existing Work master queue owns original inspection; no duplicate task. Evidence pointer refers to existing Atlas research context only, not to the unexamined original.",
+      "researchDetailStatus": "existing-work-queue-distinct-original-target",
+      "evidence": "github:atlas-canonical-family-data.js"
     },
     {
       "id": "toreby-dorthea-knudsdatter-1840-baptism-target",
@@ -3136,8 +3137,10 @@
       ],
       "status": "unexamined",
       "originalRefs": [],
-      "note": "Toreby parish KM female births 1814–1845, archival inventory 3-621-5; reported birth 26 April and baptism 24 June 1840 are derivative claims. Exact original folio/image not identified. Existing Work master queue target dorthea-knudsdatter-1840-toreby-original-birth-baptism; no duplicate task or relationship promotion.",
-      "researchDetailStatus": "existing-work-queue-original-unexamined"
+      "note": "Toreby parish KM female births 1814–1845, archival inventory 3-621-5; reported birth 26 April and baptism 24 June 1840 are derivative claims. Exact original folio/image not identified. Existing Work master queue target dorthea-knudsdatter-1840-toreby-original-birth-baptism; no duplicate task or relationship promotion. Evidence pointer refers to existing Atlas research context only, not to the unexamined original.",
+      "researchDetailStatus": "existing-work-queue-original-unexamined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "locatorState": "not-yet-identified"
     },
     {
       "id": "toreby-knud-bodil-1834-marriage-target",
@@ -3151,8 +3154,10 @@
       ],
       "status": "unexamined",
       "originalRefs": [],
-      "note": "Reported 28 April 1834 Toreby marriage is derivative; original entry not yet verified, child chronology conflicts require review. Existing Work master queue target knud-jensen-bodil-olesdatter-1834-toreby-original-marriage; no duplicate task. No date or parentage promotion.",
-      "researchDetailStatus": "existing-work-queue-original-unexamined"
+      "note": "Reported 28 April 1834 Toreby marriage is derivative; original entry not yet verified, child chronology conflicts require review. Existing Work master queue target knud-jensen-bodil-olesdatter-1834-toreby-original-marriage; no duplicate task. No date or parentage promotion. Evidence pointer refers to existing Atlas research context only, not to the unexamined original.",
+      "researchDetailStatus": "existing-work-queue-original-unexamined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "locatorState": "not-yet-identified"
     }
   ],
   "tasks": [
