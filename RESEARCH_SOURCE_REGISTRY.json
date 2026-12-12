@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -121,9 +121,10 @@
       ],
       "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "note": "Parents explicitly unknown on certificate.",
+      "note": "Parents explicitly unknown on certificate. Existing canonical original-image link verified; do not reacquire. Parents remain unknown on certificate.",
       "originalRefs": [
-        "library:file_00000000677881f6bc4b7cccb2e83eab"
+        "library:file_00000000677881f6bc4b7cccb2e83eab",
+        "github:assets/john-peter/peter-death-1910.jpg"
       ]
     },
     {
@@ -179,9 +180,10 @@
       "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
       "originalRefs": [
-        "library:file_000000002a5081f6b6a1f323c3071388"
+        "library:file_000000002a5081f6b6a1f323c3071388",
+        "github:assets/ida-mae/ida-census-1880.jpg"
       ],
-      "note": "Original Wilson MI household: Peter, Mary Ann, James, Benjamin, Ida, Hattie, Arthur, Daisy."
+      "note": "Original Wilson MI household: Peter, Mary Ann, James, Benjamin, Ida, Hattie, Arthur, Daisy. Existing canonical household image shared with Ida and Mary Ann; do not reacquire."
     },
     {
       "id": "godfrey-ida-1893-marriage",
@@ -316,10 +318,12 @@
       "sourceKeys": [
         "census:1901:mills-ontario:peter-gooley"
       ],
-      "status": "examined",
+      "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "originalRefs": [],
-      "note": "Original examined; Peter b 2 May 1842 listed United States, immigration 1896; Mary Ann b 15 Aug 1844 Canada. Birthplace conflicts with other censuses. Do not assume full original scan archived."
+      "originalRefs": [
+        "github:assets/john-peter/peter-census-1901.jpg"
+      ],
+      "note": "Original examined; Peter b 2 May 1842 listed United States, immigration 1896; Mary Ann b 15 Aug 1844 Canada. Birthplace conflicts with other censuses. Repository original-image asset and canonical gallery link verified 2026-12-12; use existing file, do not reacquire. Peter's reported birthplace remains conflicting."
     },
     {
       "id": "john-peter-gooley-1910-census",
@@ -328,10 +332,12 @@
       "sourceKeys": [
         "census:1910:ossineke-alpena:peter-gooley"
       ],
-      "status": "examined",
+      "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "originalRefs": [],
-      "note": "Original inspected, Can.French birthplace, parents Fr.French, immigrant 1860, Na; 9 children 7 surviving. Full scan status unverified."
+      "originalRefs": [
+        "github:assets/john-peter/peter-census-1910.jpg"
+      ],
+      "note": "Original inspected, Can.French birthplace, parents Fr.French, immigrant 1860, Na; 9 children 7 surviving. Repository image and existing biography-module link verified 2026-12-12; do not reacquire. Live rendering not independently checked."
     },
     {
       "id": "john-peter-mary-ann-1908-deeds",
@@ -343,10 +349,12 @@
       "sourceKeys": [
         "alpena:deeds:1908:gooley-benjamin-and-gray"
       ],
-      "status": "examined",
+      "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "originalRefs": [],
-      "note": "1908 land conveyances 80 acres to Benjamin and 40 acres to William H Gray in section 26. Do not imply original full-page scan saved."
+      "originalRefs": [
+        "github:assets/mary-ann/mary-ann-deeds-original.pdf"
+      ],
+      "note": "1908 land conveyances 80 acres to Benjamin and 40 acres to William H Gray in section 26. Existing two-page PDF is identified as authoritative in Mary Ann's biography module; do not reacquire. PDF contents not newly inspected."
     },
     {
       "id": "mary-ann-dennis-1901-canada-census",
@@ -355,10 +363,12 @@
       "sourceKeys": [
         "census:1901:mills-ontario:mary-ann-gooley"
       ],
-      "status": "examined",
+      "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "originalRefs": [],
-      "note": "Same original household as Peter 1901; evidence of birth 15 Aug 1844 Canada, not proof of parents."
+      "originalRefs": [
+        "github:assets/john-peter/peter-census-1901.jpg"
+      ],
+      "note": "Same original household as Peter 1901; evidence of birth 15 Aug 1844 Canada, not proof of parents. Same archived household image as Peter and Ida; do not reacquire. Not proof of Mary Ann's parents."
     },
     {
       "id": "mary-ann-dennis-1910-census",
@@ -367,10 +377,12 @@
       "sourceKeys": [
         "census:1910:ossineke-alpena:mary-gooley"
       ],
-      "status": "examined",
+      "status": "saved",
       "evidence": "library:file_00000000494c81f7b3c9e8aa389f8569",
-      "originalRefs": [],
-      "note": "Same original household as Peter 1910; Can.English birthplace, 9 born 7 surviving; not parental proof."
+      "originalRefs": [
+        "github:assets/john-peter/peter-census-1910.jpg"
+      ],
+      "note": "Same original household as Peter 1910; Can.English birthplace, 9 born 7 surviving; not parental proof. Same archived household image as Peter, linked in existing biography module; do not reacquire."
     },
     {
       "id": "charles-albert-1901-canada-census",
@@ -436,10 +448,11 @@
         "familysearch:KF4R-3T5",
         "michigan:death-index:1932-06-04:ida-brenay"
       ],
-      "status": "indexed",
+      "status": "examined",
       "evidence": "library:file_0000000030f482109b3fa2ce50680654",
       "originalRefs": [],
-      "note": "Index inspected, death 4 Jun 1932 Garfield Bay County, father Peter Gooly, age59; original death certificate image unavailable. Cemetery index QV2X-BYPW corroborates 11 Jul 1872 birth; no original death scan claimed."
+      "note": "Index and original certificate previously examined; canonical Atlas links to Archives of Michigan asset 005363543_00935, state office no. 9 2182, through the official archive. Death 4 Jun 1932 Garfield Township, Bay County; father Peter Gooly, father's birthplace France, mother's maiden name unknown, mother's birthplace Canada; informant Charles Brenay. Existing external original link is not a locally archived binary. Do not reacquire merely to reread the original; independent live-link verification remains outstanding.",
+      "sourceUrl": "https://michigan.access.preservica.com/uncategorized/IO_1dc8047d-d4f5-4aed-8642-7294dd36908b/"
     },
     {
       "id": "ida-mae-gooley-burial-index",
@@ -2643,6 +2656,24 @@
       "originalRefs": [],
       "scope": "existing direct ancestor parentage proof",
       "reconciliation": "Check existing original captures and master queue before retrieving; same task ID across registers."
+    },
+    {
+      "id": "john-peter-mary-ann-1870-alpena-census",
+      "personId": "K856-QYW",
+      "relatedPersonIds": [
+        "mary_ann_dennis"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "familysearch:S3HT-6719-541",
+        "census:1870:alpena:john-goolay"
+      ],
+      "status": "saved",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [
+        "github:assets/john-peter/john-gooley-1870-alpena.jpg"
+      ],
+      "note": "Existing canonical original linked to both John and Mary Ann; manuscript p.61 stamped p.463 dwelling 380 family 373 lines 11–14. John reports Vermont, Mary Canada; separate Benjamin 1870 birth return reports Quebec for John. Do not reacquire; conflict unresolved."
     }
   ],
   "tasks": [
