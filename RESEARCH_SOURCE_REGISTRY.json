@@ -34,11 +34,12 @@
         "dgs:7790824:0691",
         "dgs:7790824:0694",
         "dgs:7790824:0696",
-        "alpena:admission:1920-06-07"
+        "alpena:admission:1920-06-07",
+        "dgs:7790824:0692"
       ],
       "status": "published",
       "evidence": "library:file_0000000051e8822f8c71ce5b831341ec",
-      "note": "Petition, oath and court order originally examined; verify saved-gallery state separately.",
+      "note": "Three existing gallery scans and target-person transcriptions verified in canonical source: DGS 7790824 images 0692 (facts sheet/examiner), 0694 (petition), 0696 (oath/admission), Archives of Michigan RG 2003-61, petition volume 4 no. 321. Existing 0691 registry locator retained as historical locator, not claimed to be an archived scan. Canadian birth reported in naturalization; not a substitute for civil birth registration. No reacquisition. Live rendering not independently verified.",
       "originalRefs": [
         "github:assets/charles-albert/charles-naturalization-0692.jpeg",
         "github:assets/charles-albert/charles-naturalization-0694.jpeg",
@@ -154,7 +155,10 @@
       "originalRefs": [
         "github:assets/richard-skinner/marion-skinner-albert-brenay-1920-marriage-original.jpg"
       ],
-      "note": "Reconciled 13 Oct 2026 against ORIGINAL IMAGE already archived in Richard Francis Skinner source gallery: Montmorency County marriage register, page 294 entry 22, DGS 004032471 image 614/618, FamilySearch ARK S3HY-D1G3-8SD. Original transcribed in RICHARD_SKINNER_SOURCE_REVIEW_2026-10-11.md; married 13 Sep 1920 at Alpena. Marian/Marion Skinner age 17 names father Richard Skinner, mother 'not known'; groom Albert Brenay parents Charles Brenay and Ida Goodman; witnesses Elizabeth Kuhlman and [Audin?] Kuhlman. The original is ALREADY CAPTURED (905,318-byte JPEG); not newly discovered; do not restart lookup. Does not establish Jessie as bride's mother on its own."
+      "note": "Reconciled 13 Oct 2026 against ORIGINAL IMAGE already archived in Richard Francis Skinner source gallery: Montmorency County marriage register, page 294 entry 22, DGS 004032471 image 614/618, FamilySearch ARK S3HY-D1G3-8SD. Original transcribed in RICHARD_SKINNER_SOURCE_REVIEW_2026-10-11.md; married 13 Sep 1920 at Alpena. Marian/Marion Skinner age 17 names father Richard Skinner, mother 'not known'; groom Albert Brenay parents Charles Brenay and Ida Goodman; witnesses Elizabeth Kuhlman and [Audin?] Kuhlman. The original is ALREADY CAPTURED (905,318-byte JPEG); not newly discovered; do not restart lookup. Does not establish Jessie as bride's mother on its own. Canonical Charles Albert gallery and recent cross-profile source links already reuse this existing original; groom reported Canadian birthplace; Ida Goodman versus Gooley discrepancy retained. No repeat retrieval.",
+      "relatedPersonIds": [
+        "charles_albert"
+      ]
     },
     {
       "id": "amelia-cotton-mcconnell-1888-marriage",
@@ -223,9 +227,10 @@
       "status": "published",
       "evidence": "library:file_000000008f2081f6a3ab2349a3962c76",
       "originalRefs": [
-        "github:assets/charles-godfrey/godfrey-census-1910.jpg"
+        "github:assets/charles-godfrey/godfrey-census-1910.jpg",
+        "github:assets/charles-albert/charles-census-1910.jpg"
       ],
-      "note": "Already published census image, not a fresh record."
+      "note": "Already published census image, not a fresh record. Charles Albert and Godfrey repository census paths have identical Git blob hashes; same household scan, not two independent sources. Reuse existing bytes."
     },
     {
       "id": "marian-skinner-1930-mesa-census",
@@ -394,9 +399,10 @@
       "status": "published",
       "evidence": "library:file_0000000051e8822f8c71ce5b831341ec",
       "originalRefs": [
-        "github:assets/charles_albert_brunne_1901_census_full.jpg"
+        "github:assets/charles_albert_brunne_1901_census_full.jpg",
+        "github:assets/john-peter/peter-census-1901.jpg"
       ],
-      "note": "Original 1901 Canadian household image preserved in Atlas. Check contextual reading before claiming entire person audit completed."
+      "note": "Original 1901 Canadian household image preserved in Atlas. Check contextual reading before claiming entire person audit completed. Canonical gallery uses the higher-resolution shared household master, already stored; retain legacy preview reference without another retrieval."
     },
     {
       "id": "ida-mae-gooley-1880-wilson-census",
@@ -471,12 +477,15 @@
       "personId": "charles_albert",
       "event": "military-registration",
       "sourceKeys": [
-        "target:charles-albert:1918-ww1-draft"
+        "target:charles-albert:1918-ww1-draft",
+        "familysearch-ark:33S7-L1ZT-9PM6"
       ],
-      "status": "indexed",
+      "status": "saved",
       "evidence": "library:file_00000000acb481fdb2207f88dd78df1a",
-      "originalRefs": [],
-      "note": "Ledger says contemporaneous WWI draft located, naming 29 Mar 1897 Arnstein Canada and father Charles; full original manuscript inspection/capture not independently established here. Do not call a new discovery."
+      "originalRefs": [
+        "github:assets/charles-albert/charles-draft-registration-1918.jpg"
+      ],
+      "note": "Original visually examined in prior source audit and repository image linked in canonical Charles Albert gallery, verified 12 Dec 2026. Signed Albert Brenay; birth 29 March 1897, place approximately Ansteen, Canada; Canada named as country of citizenship. Corroboration, not a civil birth record. Do not reacquire; original image completeness and live rendering not newly assessed."
     },
     {
       "id": "marion-brenay-1923-certified-birth-request",
