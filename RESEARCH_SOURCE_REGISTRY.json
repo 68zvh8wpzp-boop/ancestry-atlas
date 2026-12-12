@@ -2396,7 +2396,7 @@
       "status": "partial",
       "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
       "originalRefs": [],
-      "note": "Original register for three entries; Harris/Horace identity; published marriage scan already examined, not original.",
+      "note": "Original register for three entries; Harris/Horace identity; published marriage scan already examined, not original. December 12 Work handoff supersedes 1767 acquisition: film 3752 image 55 entry 688 original inspected, Horace child of Nathaniel Burr Jr baptized 29 Mar 1767. Keep only distinct 1740 marriage and 1743 baptism original checks open; do not repeat 1767.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -2407,10 +2407,10 @@
       "sourceKeys": [
         "windsor:marriage:1766-04-03:burr-strong"
       ],
-      "status": "partial",
+      "status": "examined",
       "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
       "originalRefs": [],
-      "note": "Published town/church abstract supports marriage; verify original and both residences.",
+      "note": "December 12 Work handoff: preserved Windsor original confirms 3 Apr 1766 Abigail Strong of Windsor and Nathaniel Burr Jr of Farmington. Acquisition completed; bride's identity with 1741 candidate remains provisional. Prior private evidence documented; no new image inspection or public media release in Chat.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -2465,10 +2465,10 @@
         "windsor:vital:bookII:p34:john-warham-strong",
         "windsor:vital:bookII:p111:john-warham-strong"
       ],
-      "status": "partial",
+      "status": "examined",
       "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
       "originalRefs": [],
-      "note": "Derivative transcription gives 30 Sep 1706, 25 Apr 1752; original resolves conflicting dates and father name.",
+      "note": "December 12 Work handoff: both Windsor town originals inspected, 30 Sep 1706 birth to Return Strong Jr and 25 Apr 1752 death. Supersedes conflicting derivative father and death claims. No proof of candidate Abigail's later marriage. Prior private evidence documented; no new image inspection or public media release in Chat.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -2479,10 +2479,10 @@
       "sourceKeys": [
         "windsor:vital:1741-11-11:abigail-strong"
       ],
-      "status": "partial",
+      "status": "examined",
       "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
       "originalRefs": [],
-      "note": "Locate original birth/parentage and ensure mother Azubah, not father's prior spouse Abigail Thrall.",
+      "note": "December 12 Work handoff: Windsor original records 11 Nov 1741 Abigail, daughter of John Warham and wife Azubah. This does not prove identity with 1766 bride. Prior private evidence documented; no new image inspection or public media release in Chat.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -3948,16 +3948,7 @@
       "owner": "work",
       "action": "audit-sources",
       "state": "queued",
-      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
-      "priority": "normal"
-    },
-    {
-      "id": "burr-strong-1766-marriage-reconcile-original",
-      "recordId": "burr-strong-1766-marriage",
-      "owner": "work",
-      "action": "audit-sources",
-      "state": "queued",
-      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+      "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held. December 12: only 1740 marriage and 1743 baptism original checks remain unless newer Work records resolve them. 1767 original already read; no repeat.",
       "priority": "normal"
     },
     {
@@ -3981,24 +3972,6 @@
     {
       "id": "strong-return-sr-1726-will-reconcile-original",
       "recordId": "strong-return-sr-1726-will",
-      "owner": "work",
-      "action": "audit-sources",
-      "state": "queued",
-      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
-      "priority": "normal"
-    },
-    {
-      "id": "strong-john-warham-vital-records-reconcile-original",
-      "recordId": "strong-john-warham-vital-records",
-      "owner": "work",
-      "action": "audit-sources",
-      "state": "queued",
-      "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
-      "priority": "normal"
-    },
-    {
-      "id": "strong-abigail-1741-birth-reconcile-original",
-      "recordId": "strong-abigail-1741-birth",
       "owner": "work",
       "action": "audit-sources",
       "state": "queued",
@@ -4243,6 +4216,42 @@
         "closure_date": "2026-10-18",
         "reopen_only_for": "Specific new evidence materially changing Edward Milo Webb Jr.'s own identity, family relationship, birth/death or another important conclusion; no generic full-page transcription.",
         "archiveReason": "completed before Tranche 15; excluded from open task queue while preserving full prior fields"
+      },
+      {
+        "id": "burr-strong-1766-marriage-reconcile-original",
+        "recordId": "burr-strong-1766-marriage",
+        "owner": "work",
+        "action": "audit-sources",
+        "state": "closed",
+        "novelty": "Specific original or corrected-source target identified in research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+        "priority": "normal",
+        "closure_date": "2026-12-12",
+        "closure_reason": "December 12 Work handoff: preserved Windsor original confirms 3 Apr 1766 Abigail Strong of Windsor and Nathaniel Burr Jr of Farmington. Acquisition completed; bride's identity with 1741 candidate remains provisional.",
+        "archiveReason": "Prior Work original acquisition completed; do not repeat. Relationship questions remain open."
+      },
+      {
+        "id": "strong-john-warham-vital-records-reconcile-original",
+        "recordId": "strong-john-warham-vital-records",
+        "owner": "work",
+        "action": "audit-sources",
+        "state": "closed",
+        "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+        "priority": "normal",
+        "closure_date": "2026-12-12",
+        "closure_reason": "December 12 Work handoff: both Windsor town originals inspected, 30 Sep 1706 birth to Return Strong Jr and 25 Apr 1752 death. Supersedes conflicting derivative father and death claims. No proof of candidate Abigail's later marriage.",
+        "archiveReason": "Prior Work original acquisition completed; do not repeat. Relationship questions remain open."
+      },
+      {
+        "id": "strong-abigail-1741-birth-reconcile-original",
+        "recordId": "strong-abigail-1741-birth",
+        "owner": "work",
+        "action": "audit-sources",
+        "state": "closed",
+        "novelty": "Specific original or corrected-source target identified in research/strong-probate-direct-ancestry-tranche-03-20261210.md; original not verified by this tranche. Reconcile latest Library/Atlas evidence before opening; close if already held.",
+        "priority": "normal",
+        "closure_date": "2026-12-12",
+        "closure_reason": "December 12 Work handoff: Windsor original records 11 Nov 1741 Abigail, daughter of John Warham and wife Azubah. This does not prove identity with 1766 bride.",
+        "archiveReason": "Prior Work original acquisition completed; do not repeat. Relationship questions remain open."
       }
     ],
     "resolvedDeployExceptions": [
@@ -4436,6 +4445,15 @@
         "weldon-wilkins-1838-will-probate"
       ],
       "rule": "Prior original examination; not new acquisition. Margaret 1069 filmed cover/1169 online alias is one source. Canonical readers are not original PDFs. Prior scan custody documented, current bytes not verified; reconcile digest discrepancies rather than repeat research. Distinct unread packet portions remain open; no whole-person closure."
+    },
+    "strong_burr_work_reconciliation_20261212": {
+      "date": "2026-12-12",
+      "archivedTaskIds": [
+        "burr-strong-1766-marriage-reconcile-original",
+        "strong-john-warham-vital-records-reconcile-original",
+        "strong-abigail-1741-birth-reconcile-original"
+      ],
+      "rule": "Prior Work original inspection; no new acquisition, publication or relationship promotion. Isaac Carling user-approved closure remains unchanged."
     }
   }
 }
