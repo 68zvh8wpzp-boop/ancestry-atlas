@@ -2837,6 +2837,65 @@
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": [],
       "researchDetailStatus": "private-original-preserved-no-repeat"
+    },
+    {
+      "id": "gideon-webb-1709-saybrook-birth-transcription",
+      "personId": "gideon_webb",
+      "relatedPersonIds": [
+        "john_webb_1667",
+        "ruth_graves"
+      ],
+      "event": "birth",
+      "sourceKeys": [
+        "saybrook:vital-records:1952:p28:1709-gideon-webb"
+      ],
+      "status": "partial",
+      "note": "Published 1952 town-register transcription p28 already reviewed (T43/T164/A331). July 1709, Gideon son of John and Ruth. Correlation with 1712 probate supports local parentage. Underlying manuscript remains unlocated; do not repeat review of the printed transcription or mistake it for an original.",
+      "researchDetailStatus": "derivative-reviewed-original-unlocated",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": []
+    },
+    {
+      "id": "samuel-webb-eunice-williams-1760-waterbury-marriage",
+      "personId": "gideon_webb",
+      "event": "collateral-marriage",
+      "sourceKeys": [
+        "dgs:7731229:733",
+        "waterbury:town-register:p653:1760-01-31:samuel-webb-eunice-williams"
+      ],
+      "status": "examined",
+      "note": "Original manuscript register capture preserved per T166 and canonical evidence, names Samuel son of Gideon Webb of Saybrook. Do not reacquire simply to repeat review. Identification of that Gideon with the 1709 individual is conditional; does not prove James's parentage.",
+      "researchDetailStatus": "private-original-capture-no-repeat",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": []
+    },
+    {
+      "id": "samuel-webb-mary-warner-1762-waterbury-marriage",
+      "personId": "gideon_webb",
+      "event": "collateral-marriage",
+      "sourceKeys": [
+        "dgs:7731229:491",
+        "waterbury:town-register:p170:1762-02-18:samuel-webb-mary-warner"
+      ],
+      "status": "examined",
+      "note": "Second original manuscript register capture preserved per T166 and canonical evidence. Names Samuel son of Gideon Webb of Saybrook. Separate marriage entry, not independent proof of James's parentage or identity of Gideon born 1709. Do not reacquire simply to repeat review.",
+      "researchDetailStatus": "private-original-capture-no-repeat",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": []
+    },
+    {
+      "id": "gideon-webb-temperance-huff-1755-east-haddam-marriage",
+      "personId": "gideon_webb",
+      "event": "marriage",
+      "sourceKeys": [
+        "ctsl:rg070:east-haddam:first-church:p136:1755-07-27",
+        "congregational-library:easthaddamct_rb01_131"
+      ],
+      "status": "examined",
+      "note": "T188 original register entry visually examined; A357 verified existing private viewer screenshot. Not a native archival master. Gideon Webb of Haddam and Temperance Huff of Chester in Saybrook married 27 July 1755. No repeat retrieval of this already-read entry; groom identity with 1709 Gideon, earlier wife sequence and proposed James child remain unproved.",
+      "researchDetailStatus": "private-original-viewer-capture-no-repeat",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": []
     }
   ],
   "tasks": [
@@ -3670,6 +3729,16 @@
         "saybrook-john-webb-1712-sworn-estate-account"
       ],
       "rule": "Reuse prior privately preserved originals; no general repeat acquisition. John and Ruth as Gideon's parents supported by correlation with 1709 town birth transcription; not proof of Gideon-to-elder James or elder James-to-James born 1777. No new relationship grade or person-page closure. Private scans and private pointers not transferred."
+    },
+    "webb_gideon_existing_sources_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "gideon-webb-1709-saybrook-birth-transcription",
+        "samuel-webb-eunice-williams-1760-waterbury-marriage",
+        "samuel-webb-mary-warner-1762-waterbury-marriage",
+        "gideon-webb-temperance-huff-1755-east-haddam-marriage"
+      ],
+      "rule": "Reuse previously reviewed entries and private captures. Printed birth transcription is not the manuscript. The two Waterbury marriage entries and East Haddam marriage do not establish the proposed downstream James links. No new capture, relationship promotion, or publication of private images."
     }
   }
 }
