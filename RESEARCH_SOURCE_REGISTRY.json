@@ -2896,6 +2896,121 @@
       "researchDetailStatus": "private-original-viewer-capture-no-repeat",
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": []
+    },
+    {
+      "id": "fanefjord-morten-pedersen-1828-birth-baptism",
+      "personId": "morten_peder",
+      "relatedPersonIds": [
+        "peder_mortensen_1806",
+        "helena_sandersen"
+      ],
+      "event": "birth-baptism",
+      "sourceKeys": [
+        "fanefjord:km:male-births:1825-1838:p28:entry19:image36"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A219 previously examined two private viewer captures of original entry 19, birth 24 May 1828, baptism 22 June, parents Peder Mortensen and Lene Pedersdatter. Captures do not cover entire folio. Do not repeat target-entry reading; full folio and sponsors not certified.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-peder-karen-1834-census",
+      "personId": "peder_mortensen_1806",
+      "relatedPersonIds": [
+        "karen_hansdatter_1766"
+      ],
+      "event": "census",
+      "sourceKeys": [
+        "denmark:census:1834:fanefjord:haarboelle:p175:household286"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A230 original preserved privately, A265 read and A349 rechecked. Karen explicitly Mandens Moder (the husband's mother), household 286 not 386. Does not identify Peder's father. No repeat acquisition.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-peder-1806-damaged-baptism",
+      "personId": "peder_mortensen_1806",
+      "relatedPersonIds": [],
+      "event": "birth-baptism",
+      "sourceKeys": [
+        "rigsarkivet:fanefjord:1801-1814:fvd:88560306"
+      ],
+      "status": "partial",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A227 damaged candidate and continuation preserved privately. Critical words unreadable; exact birth date and child-to-father identification not certified. Reuse existing pages; distinct alternate book 1-539-1 p142 entry19 remains unexamined; do not conflate.",
+      "researchDetailStatus": "private-damaged-original-preserved-distinct-alternate-open"
+    },
+    {
+      "id": "fanefjord-karen-hansdatter-1839-burial",
+      "personId": "karen_hansdatter_1766",
+      "relatedPersonIds": [
+        "peder_mortensen_1806"
+      ],
+      "event": "death-burial",
+      "sourceKeys": [
+        "fanefjord:burial:1839-08-28:karen-hansdatter"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A232 original previously examined and privately preserved. Widow of Morten Pedersen, died 22 August and buried 28 August 1839. Widow identity supports correlation, not independent proof of Peder's father. Do not reacquire.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-morten-karen-1804-marriage",
+      "personId": "morten_pedersen_1771",
+      "relatedPersonIds": [
+        "karen_hansdatter_1766"
+      ],
+      "event": "marriage",
+      "sourceKeys": [
+        "rigsarkivet:fanefjord:fvd:24690796"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A224 original preserved and reviewed A264, A359 verified saved JPEG. Wedding 22 June 1804, image 158/169, right page eighth couple. Separate 14 April banns unverified. Marriage alone does not prove Peder born 1806 was their son. No repeat acquisition.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "fanefjord-morten-1771-baptism",
+      "personId": "morten_pedersen_1771",
+      "relatedPersonIds": [
+        "peder_mortensen_1784",
+        "mette_jorg"
+      ],
+      "event": "baptism",
+      "sourceKeys": [
+        "rigsarkivet:fanefjord:24690394:entry6"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A221/A222 original preserved, previously read A263/A264. Dom Oculi, 3 March 1771 baptism, parents Peder Mortensen and Mette Jorgensdatter of Vollerup. Baptism date is not a birth date. No repeat acquisition.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
+    },
+    {
+      "id": "mon-peder-mortensen-1784-probate",
+      "personId": "peder_mortensen_1784",
+      "relatedPersonIds": [
+        "mette_jorg",
+        "morten_pedersen_1771"
+      ],
+      "event": "probate",
+      "sourceKeys": [
+        "rigsarkivet:mon:probate:86840001",
+        "rigsarkivet:mon:probate:86840002",
+        "rigsarkivet:mon:probate:86840003"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "note": "A223/A264 original case pages 556–558 preserved; A359/A360 verified custody. Widow Mette and son Morten aged 12. Proceedings 21 July 1784, not necessarily death date. No repeat acquisition.",
+      "researchDetailStatus": "private-original-or-viewer-capture-preserved-no-repeat"
     }
   ],
   "tasks": [
@@ -3739,6 +3854,19 @@
         "gideon-webb-temperance-huff-1755-east-haddam-marriage"
       ],
       "rule": "Reuse previously reviewed entries and private captures. Printed birth transcription is not the manuscript. The two Waterbury marriage entries and East Haddam marriage do not establish the proposed downstream James links. No new capture, relationship promotion, or publication of private images."
+    },
+    "denmark_fanefjord_no_repeat_20261212": {
+      "date": "2026-12-12",
+      "recordIds": [
+        "fanefjord-morten-pedersen-1828-birth-baptism",
+        "fanefjord-peder-karen-1834-census",
+        "fanefjord-peder-1806-damaged-baptism",
+        "fanefjord-karen-hansdatter-1839-burial",
+        "fanefjord-morten-karen-1804-marriage",
+        "fanefjord-morten-1771-baptism",
+        "mon-peder-mortensen-1784-probate"
+      ],
+      "rule": "Reuse already preserved private originals and viewer captures. Do not repeat existing entry retrieval. The 1806 damaged baptism remains unresolved and the distinct alternative register is not examined. No private bytes or file pointers added. No relationship changes or audit closure."
     }
   }
 }
