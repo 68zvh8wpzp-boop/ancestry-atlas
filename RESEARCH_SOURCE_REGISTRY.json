@@ -4454,6 +4454,27 @@
         "strong-abigail-1741-birth-reconcile-original"
       ],
       "rule": "Prior Work original inspection; no new acquisition, publication or relationship promotion. Isaac Carling user-approved closure remains unchanged."
+    },
+    "person_audit_closures_20261212": {
+      "date": "2026-12-12",
+      "closedDirectLineAudits": 13,
+      "workingDirectLinePeople": 82,
+      "people": [
+        {
+          "id": "M2XJ-ZXJ",
+          "name": "Abigail Strong",
+          "status": "closed-user-approved",
+          "condition": "B",
+          "note": "Remaining Windsor deed research requires in-person access. Identification with Nathaniel Burr’s bride remains provisional."
+        },
+        {
+          "id": "LZVC-KZB",
+          "name": "Mary Ann Dennis Gooley",
+          "status": "closed-user-approved",
+          "condition": "B",
+          "note": "Remaining priority parish originals require in-person access. Parents, exact birthplace, and marriage details remain unresolved."
+        }
+      ]
     }
   }
 }
