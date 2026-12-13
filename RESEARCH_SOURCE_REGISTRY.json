@@ -4676,16 +4676,17 @@
     },
     "person_audit_closures_20261213": {
       "date": "2026-12-13",
-      "closedDirectLineAudits": 14,
+      "closedDirectLineAudits": 13,
       "workingDirectLinePeople": 82,
       "people": [
         {
           "id": "L832-WN9",
           "atlas_id": "grace_hill",
           "name": "Grace Mildred Hill",
-          "status": "closed-user-approved",
+          "status": "pending-capture-and-atlas-verification",
           "condition": "B",
-          "note": "Actionable audit work completed. Remaining archival acquisition routes require physical access or fees. A submitted no-charge obituary lookup awaits a reply as a follow-up. Revisit if substantive evidence or a new actionable source arrives. Marriage originals remain unresolved."
+          "note": "Condition B applies to research only. Eleven FamilySearch Sources and two visually duplicate portrait attachment entries were reviewed at inventory level. Per-item original capture and retained-copy reconciliation, live Atlas review and installed iPhone verification remain pending. The submitted obituary lookup awaits a reply as a follow-up. Excluded from completed person-page tally.",
+          "research_status": "closed-user-approved"
         }
       ]
     }
