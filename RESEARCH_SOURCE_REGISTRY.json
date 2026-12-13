@@ -3297,7 +3297,7 @@
         "familysearch:ark:3:1:3QHK-9QH7-YQVQ"
       ],
       "status": "examined",
-      "note": "A137 previously inspected and privately preserved two partial original census screenshots, lines 6–8, ED9-47 sheet30 dwelling336. Tom E. age72, Grace age40, Inez Karen age4; separate dwelling335 Ben L. kinship unstated. Ages are not exact birth proof. One shared source; no repeated retrieval or private image publication. December 13 inspection recovered the complete original sheet in a FamilySearch PDF, including a citation page. The full sheet supersedes the earlier partial captures."
+      "note": "A137 previously inspected and privately preserved two partial original census screenshots, lines 6–8, ED9-47 sheet30 dwelling336. Tom E. age72, Grace age40, Inez Karen age4; separate dwelling335 Ben L. kinship unstated. Ages are not exact birth proof. One shared source; no repeated retrieval or private image publication. December 13 inspection recovered the complete original sheet in a FamilySearch PDF, including a citation page. The full sheet supersedes the earlier partial captures. Grace and Thomas’s Atlas citations link directly to the FamilySearch schedule ARK."
     },
     {
       "evidence": "github:atlas-canonical-family-data.js",
@@ -3751,7 +3751,7 @@
         "github:assets/inez-life-story/image2.jpeg"
       ],
       "evidence": "github:grace-mobile-memoir.js",
-      "note": "Both FamilySearch Memories are distinct JPEG encodings of the same 687 × 1030 portrait used in the existing Atlas memoir asset. No new portrait, date or person identification inferred from the untitled uploads. Keep one Atlas entry."
+      "note": "Both FamilySearch downloads (185739724 and 148636548) are 687 × 1030 and show the same sitting as the existing Atlas memoir asset. The downloads differ in JPEG encoding and were visually compared. Keep one Atlas entry. The memoir caption supplies the identification and date."
     }
   ],
   "tasks": [
