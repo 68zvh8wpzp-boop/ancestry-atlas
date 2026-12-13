@@ -9,7 +9,7 @@ var atlas=window.__ATLAS_DATA,geo=window.AtlasGeoGlobe,query=new URLSearchParams
 if(!atlas||!Array.isArray(atlas.nodes))return;
 document.body.classList.add("aa-four-door-shell");
 var release="20261212-gooley-records-v2";
-var readerRevision="20261213-grace-burial-v1";
+var readerRevision="20261213-marion-marriage-v1";
 var page=document.createElement("section");
 page.id="aaSimpleHome";page.setAttribute("aria-label","Ancestry Atlas: four ways to explore");
 var doorMedia={
