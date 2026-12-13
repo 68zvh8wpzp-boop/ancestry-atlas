@@ -3531,7 +3531,7 @@
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:FHY9-TY5",
-      "note": "Higher-resolution certificate scan (2096 × 2112) verified against the older screen rendition; both show the same record. Mary Ann Gooley, widow of Peter Gooley, died 24 January 1919 in the city of Alpena and was buried or removed to Hubbard Lake 27 January 1919. Benjamin Gooley supplied the particulars. Birth entered as December 1844, Canada; parental fields read unknown. The public Atlas has the certificate reading and links to the FamilySearch index. An item-level archive URL and public image reuse status remain unverified. Use the privately preserved scan; do not reacquire to repeat the death-place check."
+      "note": "Higher-resolution certificate scan (2096 × 2112) verified against the older screen rendition; both show the same record. Mary Ann Gooley, widow of Peter Gooley, died 24 January 1919 in the city of Alpena and was buried or removed to Hubbard Lake 27 January 1919. Benjamin Gooley supplied the particulars. Birth entered as December 1844, Canada; parental fields read unknown. The public Atlas has the certificate reading and links to the FamilySearch index. An item-level archive URL and public image reuse status remain unverified. Use the privately preserved scan; do not reacquire to repeat the death-place check. The linked index labels Green Township. The scanned certificate explicitly gives the city of Alpena."
     },
     {
       "id": "burr-horris-1766-birth",
@@ -3637,6 +3637,28 @@
       "originalRefs": [],
       "sourceUrl": "https://www.findagrave.com/memorial/119649017/abigail-burr#view-photo=184630780",
       "note": "Kingsborough Cemetery, Gloversville, Fulton County, New York. Inspected photographer's full-size image, which matches the FamilySearch Memory by scene and crop. The weathered marker reads Abigail and consort of Nathaniel Burr in part. The memorial reports death 14 September 1822 and plot A, row 9, grave 3. Memorial dates and family links are contributed metadata. The marker does not identify her parents. One photograph, preserved privately; do not duplicate or republish."
+    },
+    {
+      "id": "james-gooley-1898-arnstein-marriage",
+      "personId": "mary_ann",
+      "relatedPersonIds": [
+        "john_peter",
+        "ida_mae"
+      ],
+      "event": "1898 marriage return, Schedule B pages 543–544",
+      "sourceKeys": [
+        "familysearch:KZBQ-7ML",
+        "familysearch:KZBQ-7MP",
+        "familysearch-ark:9Q97-Y399-MV63",
+        "ontario:parry-sound:marriage:1898:011577"
+      ],
+      "status": "published",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [
+        "github:assets/john-peter/james-marriage-1898.jpg"
+      ],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y399-MV63?view=index&cc=1784216&lang=en",
+      "note": "Page 543 is the existing published scan, naming James Gooley’s parents John Gooley and Mary Dennis. Facing page 544, previously inspected and preserved privately, gives the ceremony on 12 July 1898 at Arnstein. 20 July is the date of registration. Dolly Gooley is one of the witnesses; the return does not state her relationship. The two index identities and facing pages describe one marriage. Keep the linked archive continuation with the existing card and reuse the preserved original."
     }
   ],
   "tasks": [
