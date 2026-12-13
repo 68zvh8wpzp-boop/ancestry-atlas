@@ -194,14 +194,21 @@
       "personId": "93VH-G6X",
       "event": "marriage",
       "sourceKeys": [
-        "alpena:marriage:1893:charles-godfrey-ida-gooley"
+        "alpena:marriage:1893:charles-godfrey-ida-gooley",
+        "familysearch:N3JL-1B9",
+        "familysearch:FCNT-38N",
+        "familysearch:FCWL-2QB",
+        "familysearch:FZ9D-7F1",
+        "familysearch:FCFZ-F79",
+        "familysearch-ark:S3HT-63T9-NRN"
       ],
       "status": "published",
       "evidence": "library:file_000000008f2081f6a3ab2349a3962c76",
       "originalRefs": [
         "github:assets/charles-godfrey/charles-ida-marriage-1893.jpg"
       ],
-      "note": "Previously examined, source image packaged in published Godfrey page."
+      "note": "Previously examined, source image packaged in published Godfrey page. Five FamilySearch citations refer to the Charles Brenay/Brenoy and Ida Gooley wedding. FCFZ-F79 gives 17 April 1893, with its image unavailable on the index page. The existing published original return, Alpena entry 820, records 17 March 1893 in both the license and marriage fields. Retain the April index discrepancy without creating a second wedding or acquisition task.",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HT-63T9-NRN"
     },
     {
       "id": "godfrey-1942-death",
@@ -460,7 +467,7 @@
       "status": "examined",
       "evidence": "library:file_0000000030f482109b3fa2ce50680654",
       "originalRefs": [],
-      "note": "Index and original certificate previously examined; canonical Atlas links to Archives of Michigan asset 005363543_00935, state office no. 9 2182, through the official archive. Death 4 Jun 1932 Garfield Township, Bay County; father Peter Gooly, father's birthplace France, mother's maiden name unknown, mother's birthplace Canada; informant Charles Brenay. Existing external original link is not a locally archived binary. Do not reacquire merely to reread the original; independent live-link verification remains outstanding.",
+      "note": "Index and original certificate previously examined; canonical Atlas links to Archives of Michigan asset 005363543_00935, state office no. 9 2182, through the official archive. Death 4 Jun 1932 Garfield Township, Bay County; father Peter Gooly, father's birthplace France, mother's maiden name unknown, mother's birthplace Canada; informant Charles Brenay. Existing external original link is not a locally archived binary. Do not reacquire merely to reread the original; independent live-link verification remains outstanding. December 12 live web check on the shared Mary Ann card displayed Image unavailable for the preview; the original is already preserved outside the public repository. Resolve preview delivery before marking the card verified.",
       "sourceUrl": "https://michigan.access.preservica.com/uncategorized/IO_1dc8047d-d4f5-4aed-8642-7294dd36908b/"
     },
     {
@@ -3507,6 +3514,20 @@
         "missouri:boone:probate:309:reel-c9422"
       ],
       "note": "Prior original inspection PDF pp4–5, Probate Book B p147. Wilkins A. names wife Susan B., son William D., daughter Margaret Elizabeth; elder Abram names those children as grandchildren. Wilkins does not name Fanny. Public reader and official scan linked; prior private original custody recorded, bytes not currently reverified, digest discrepancy unresolved. No repeat capture of examined pages."
+    },
+    {
+      "id": "mary-ann-dennis-gooley-1919-death",
+      "personId": "LZVC-KZB",
+      "event": "death",
+      "sourceKeys": [
+        "familysearch:FHY9-TY5",
+        "michigan:death-certificate:1919-01-24:mary-ann-gooley"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:FHY9-TY5",
+      "note": "Prior certificate examination, corroborated by the existing Atlas evidence summary. Died 24 January 1919 in Alpena, Michigan. Benjamin Gooley supplied the particulars. The certificate does not establish her parents. Live biography verified; the 1919 certificate is currently a citation without a public document preview. Preserve existing custody and verify rights before public media release. Do not reacquire to repeat the death-place check."
     }
   ],
   "tasks": [
