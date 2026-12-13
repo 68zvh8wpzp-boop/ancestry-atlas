@@ -2412,12 +2412,14 @@
       "personId": "caroline_owens",
       "event": "1766 Nathaniel Burr Jr–Abigail Strong marriage",
       "sourceKeys": [
-        "windsor:marriage:1766-04-03:burr-strong"
+        "windsor:marriage:1766-04-03:burr-strong",
+        "familysearch:QP7K-SGRQ",
+        "familysearch-ark:3Q9M-C9BT-8CLJ"
       ],
       "status": "examined",
       "evidence": "github:research/owens-burr-strong-direct-ancestry-tranche-02-20261210.md",
       "originalRefs": [],
-      "note": "December 12 Work handoff: preserved Windsor original confirms 3 Apr 1766 Abigail Strong of Windsor and Nathaniel Burr Jr of Farmington. Acquisition completed; bride's identity with 1741 candidate remains provisional. Prior private evidence documented; no new image inspection or public media release in Chat.",
+      "note": "December 12 Work handoff: preserved Windsor original confirms 3 Apr 1766 Abigail Strong of Windsor and Nathaniel Burr Jr of Farmington. Acquisition completed; bride's identity with 1741 candidate remains provisional. Prior private evidence documented; no new image inspection or public media release in Chat. FamilySearch attachment QP7K-SGRQ indexes this marriage; its linked image is a separate register rendering from the preserved Windsor town leaf. Treat these as the same event.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -2484,12 +2486,14 @@
       "personId": "caroline_owens",
       "event": "Abigail Strong birth and maternal identity",
       "sourceKeys": [
-        "windsor:vital:1741-11-11:abigail-strong"
+        "windsor:vital:1741-11-11:abigail-strong",
+        "familysearch:F77R-KWL",
+        "familysearch-ark:3Q9M-C9BT-8CDM"
       ],
       "status": "examined",
       "evidence": "github:research/strong-probate-direct-ancestry-tranche-03-20261210.md",
       "originalRefs": [],
-      "note": "December 12 Work handoff: Windsor original records 11 Nov 1741 Abigail, daughter of John Warham and wife Azubah. This does not prove identity with 1766 bride. Prior private evidence documented; no new image inspection or public media release in Chat.",
+      "note": "December 12 Work handoff: Windsor original records 11 Nov 1741 Abigail, daughter of John Warham and wife Azubah. This does not prove identity with 1766 bride. Prior private evidence documented; no new image inspection or public media release in Chat. FamilySearch attached index F77R-KWL corresponds to the previously read Windsor birth on manuscript page 160.",
       "scope": "direct-ancestor-frontier; anchor is existing Atlas person, not identity of candidate ancestor",
       "reconciliation": "Check latest Library and Atlas evidence before acquisition; registry absence does not prove novelty."
     },
@@ -3528,6 +3532,111 @@
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:FHY9-TY5",
       "note": "Prior certificate examination, corroborated by the existing Atlas evidence summary. Died 24 January 1919 in Alpena, Michigan. Benjamin Gooley supplied the particulars. The certificate does not establish her parents. Live biography verified; the 1919 certificate is currently a citation without a public document preview. Preserve existing custody and verify rights before public media release. Do not reacquire to repeat the death-place check."
+    },
+    {
+      "id": "burr-horris-1766-birth",
+      "personId": "caroline_owens",
+      "event": "Horris (Horace) Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NBR",
+        "familysearch:QG1M-6KKG",
+        "windsor:burr:birth:1766-12-16:horris"
+      ],
+      "status": "examined",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BT-8CDK",
+      "note": "Two FamilySearch index attachments are one birth event. The previously examined Windsor town leaf, manuscript p. 249, names Nathaniel and Abigail. This supports the married family, while the wife's identity with the 1741 daughter remains provisional."
+    },
+    {
+      "id": "burr-elijah-1768-birth",
+      "personId": "caroline_owens",
+      "event": "Elijah Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NLT",
+        "familysearch:QPS2-TQ13",
+        "windsor:burr:birth:1768-04-07:elijah"
+      ],
+      "status": "examined",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BT-8CDK",
+      "note": "Two FamilySearch index attachments are one birth event. The previously examined Windsor town leaf, manuscript p. 249, names Nathaniel and Abigail. This supports the married family, while the wife's identity with the 1741 daughter remains provisional."
+    },
+    {
+      "id": "burr-bissell-1771-birth",
+      "personId": "caroline_owens",
+      "event": "Bissell Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NGS",
+        "familysearch:78XG-S72M",
+        "windsor:burr:birth:1771-12-14:bissell"
+      ],
+      "status": "indexed",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:F7WB-NGS",
+      "note": "Two attached indexes are one birth event and identify Abigail as mother. The underlying leaf was not independently checked for this entry in this pass. The birth concerns the married family and does not bridge Abigail's parentage."
+    },
+    {
+      "id": "burr-nathan-1775-birth",
+      "personId": "caroline_owens",
+      "event": "Nathan Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NBG",
+        "familysearch:QP9X-DVNV",
+        "windsor:burr:birth:1775-10-13:nathan"
+      ],
+      "status": "indexed",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:F7WB-NBG",
+      "note": "Two attached indexes are one birth event and identify Abigail as mother. The underlying leaf was not independently checked for this entry in this pass. The birth concerns the married family and does not bridge Abigail's parentage."
+    },
+    {
+      "id": "burr-levi-1778-birth",
+      "personId": "caroline_owens",
+      "event": "Levi Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NLP",
+        "familysearch:QPQH-XR4B",
+        "windsor:burr:birth:1778-02-21:levi"
+      ],
+      "status": "indexed",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:F7WB-NLP",
+      "note": "Two attached indexes are one birth event and identify Abigail as mother. The underlying leaf was not independently checked for this entry in this pass. The birth concerns the married family and does not bridge Abigail's parentage."
+    },
+    {
+      "id": "burr-james-1779-birth",
+      "personId": "caroline_owens",
+      "event": "James Burr birth",
+      "sourceKeys": [
+        "familysearch:F7WB-NY6",
+        "familysearch:QPQH-RS9H",
+        "windsor:burr:birth:1779-12-12:james"
+      ],
+      "status": "indexed",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:F7WB-NY6",
+      "note": "Two attached indexes are one birth event and identify Abigail as mother. The underlying leaf was not independently checked for this entry in this pass. The birth concerns the married family and does not bridge Abigail's parentage."
+    },
+    {
+      "id": "burr-abigail-kingsborough-gravestone",
+      "personId": "caroline_owens",
+      "event": "Abigail Burr burial and gravestone",
+      "sourceKeys": [
+        "familysearch:QVG6-6BS6",
+        "findagrave:memorial:119649017",
+        "findagrave:photo:184630780"
+      ],
+      "status": "examined",
+      "evidence": "library:file_00000000934481f68fc9c89e725c7480",
+      "originalRefs": [],
+      "sourceUrl": "https://www.findagrave.com/memorial/119649017/abigail-burr#view-photo=184630780",
+      "note": "Kingsborough Cemetery, Gloversville, Fulton County, New York. Inspected photographer's full-size image, which matches the FamilySearch Memory by scene and crop. The weathered marker reads Abigail and consort of Nathaniel Burr in part. The memorial reports death 14 September 1822 and plot A, row 9, grave 3. Memorial dates and family links are contributed metadata. The marker does not identify her parents. One photograph, preserved privately; do not duplicate or republish."
     }
   ],
   "tasks": [
