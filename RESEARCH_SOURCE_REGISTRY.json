@@ -467,7 +467,7 @@
       "status": "examined",
       "evidence": "library:file_0000000030f482109b3fa2ce50680654",
       "originalRefs": [],
-      "note": "Index and original certificate previously examined; canonical Atlas links to Archives of Michigan asset 005363543_00935, state office no. 9 2182, through the official archive. Death 4 Jun 1932 Garfield Township, Bay County; father Peter Gooly, father's birthplace France, mother's maiden name unknown, mother's birthplace Canada; informant Charles Brenay. Existing external original link is not a locally archived binary. Do not reacquire merely to reread the original; independent live-link verification remains outstanding. December 12 live web check on the shared Mary Ann card displayed Image unavailable for the preview; the original is already preserved outside the public repository. Resolve preview delivery before marking the card verified.",
+      "note": "Original certificate previously examined and higher-resolution JPEG custody verified. Archive asset 005363543_00935, state office no. 9 2182. Died 4 June 1932 in Garfield Township, Bay County. Charles Brenay supplied the particulars. The father field reads Peter Gooly, born France, and the mother's maiden name is unknown and her birthplace Canada. The official archive page was checked. The public Atlas links to the archive record, and the private verified scan is available for reading. Do not reacquire or treat the external archive link as a locally hosted preview.",
       "sourceUrl": "https://michigan.access.preservica.com/uncategorized/IO_1dc8047d-d4f5-4aed-8642-7294dd36908b/"
     },
     {
@@ -3531,7 +3531,7 @@
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:FHY9-TY5",
-      "note": "Prior certificate examination, corroborated by the existing Atlas evidence summary. Died 24 January 1919 in Alpena, Michigan. Benjamin Gooley supplied the particulars. The certificate does not establish her parents. Live biography verified; the 1919 certificate is currently a citation without a public document preview. Preserve existing custody and verify rights before public media release. Do not reacquire to repeat the death-place check."
+      "note": "Higher-resolution certificate scan (2096 × 2112) verified against the older screen rendition; both show the same record. Mary Ann Gooley, widow of Peter Gooley, died 24 January 1919 in the city of Alpena and was buried or removed to Hubbard Lake 27 January 1919. Benjamin Gooley supplied the particulars. Birth entered as December 1844, Canada; parental fields read unknown. The public Atlas has the certificate reading and links to the FamilySearch index. An item-level archive URL and public image reuse status remain unverified. Use the privately preserved scan; do not reacquire to repeat the death-place check."
     },
     {
       "id": "burr-horris-1766-birth",
