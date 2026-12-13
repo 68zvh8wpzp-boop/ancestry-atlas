@@ -3659,6 +3659,22 @@
       ],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:9Q97-Y399-MV63?view=index&cc=1784216&lang=en",
       "note": "Page 543 is the existing published scan, naming James Gooley’s parents John Gooley and Mary Dennis. Facing page 544, previously inspected and preserved privately, gives the ceremony on 12 July 1898 at Arnstein. 20 July is the date of registration. Dolly Gooley is one of the witnesses; the return does not state her relationship. The two index identities and facing pages describe one marriage. Keep the linked archive continuation with the existing card and reuse the preserved original."
+    },
+    {
+      "id": "grace-hill-cecil-smith-1930-census",
+      "personId": "grace_hill",
+      "event": "1930 census, Cecil and Grace Smith household",
+      "sourceKeys": [
+        "familysearch:XHXJ-P1R",
+        "familysearch:XHXJ-P15",
+        "familysearch:ark:3:1:33S7-9RCS-HY5",
+        "us-census:1930:missouri:clay:ed24-1:sheet15a:35-36"
+      ],
+      "status": "examined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCS-HY5",
+      "note": "Excelsior Springs North Ward, Fishing River Township, Clay County, Missouri, ED 24-1, sheet 15A, lines 35–36, NARA T626 roll 1183. Cecil Smith, 24, coal-mine laborer, and Grace, 21, wife, married, recorded ages at first marriage 19 and 17 respectively. December recovery is byte-identical to the November 25 preserved original; reuse this sheet and its prior transcription. Marriage-age fields are not a civil marriage return."
     }
   ],
   "tasks": [
