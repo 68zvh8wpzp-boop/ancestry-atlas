@@ -3734,7 +3734,8 @@
       "status": "examined",
       "sourceUrl": "https://www.findagrave.com/memorial/24334829/grace-mildred-lahnert",
       "originalRefs": [],
-      "note": "Tom Todd photograph of the stone reads MOTHER / GRACE M. PRATHER / LAHNERT / DEC. 24, 1908 / APR. 27, 1983. Memorial identifies Lakeside Cemetery, Pinetop-Lakeside, Navajo County, Arizona, plot 25 grave 4. Marker records the inscribed dates; the family’s alternate 1909 birth year remains documented. Original-size photo preserved privately."
+      "note": "Tom Todd photograph of the stone reads MOTHER / GRACE M. PRATHER / LAHNERT / DEC. 24, 1908 / APR. 27, 1983. Memorial identifies Lakeside Cemetery, Pinetop-Lakeside, Navajo County, Arizona, plot 25 grave 4. Marker records the inscribed dates; the family’s alternate 1909 birth year remains documented. Original-size photo preserved privately.",
+      "evidence": "github:grace-mobile-memoir.js"
     },
     {
       "id": "grace-hill-portrait-familysearch-memories",
