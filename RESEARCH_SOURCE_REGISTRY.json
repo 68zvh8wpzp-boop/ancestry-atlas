@@ -3702,7 +3702,7 @@
       "evidence": "github:atlas-canonical-family-data.js",
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/en/search/collection/2185173",
-      "note": "FamilySearch includes Apache through 1964 and omits Navajo. The Apache image waypoint returned an error; the collection-level Lahnert search for 1953–1955 reached sign-in before results. BYU–Idaho all-states groom surname Lahnert returned no records; 1954 county-level index coverage not demonstrated. No civil original examined. Repeat only signed-in indexed search or a volume-specific original route."
+      "note": "FamilySearch includes Apache through 1964 and omits Navajo. The Apache image waypoint returned an error before and after sign-in. The authenticated collection-level search for surname Lahnert and marriage years 1953–1955 returned zero results. BYU–Idaho all-states groom surname Lahnert also returned no records; 1954 county-level index coverage is not demonstrated. No civil original examined. Seek a volume-specific original route before inferring a county-level negative."
     }
   ],
   "tasks": [
