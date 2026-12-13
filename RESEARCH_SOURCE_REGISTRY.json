@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -3675,6 +3675,34 @@
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RCS-HY5",
       "note": "Excelsior Springs North Ward, Fishing River Township, Clay County, Missouri, ED 24-1, sheet 15A, lines 35–36, NARA T626 roll 1183. Cecil Smith, 24, coal-mine laborer, and Grace, 21, wife, married, recorded ages at first marriage 19 and 17 respectively. December recovery is byte-identical to the November 25 preserved original; reuse this sheet and its prior transcription. Marriage-age fields are not a civil marriage return."
+    },
+    {
+      "id": "grace-hill-cecil-smith-c1926-newspaper-target",
+      "personId": "grace_hill",
+      "event": "Circa-1926 marriage coverage in Excelsior Springs newspapers",
+      "sourceKeys": [
+        "shsmo:newspaper:excelsior-springs-daily-standard:reel10440",
+        "shsmo:newspaper:excelsior-springs-daily-standard:reel10441"
+      ],
+      "status": "unexamined",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "sourceUrl": "https://shsmo.org/sites/default/files/pdfs/newspapers/counties/clay.pdf#page=14",
+      "note": "Cataloged for interlibrary loan, not listed online. The lender quotes $15 advance payment for up to two reels in the US; Saint Paul Public Library separately lists a $5 national-search charge. No request submitted, no wedding notice inspected. Excelsior Springs Museum & Archives reports on-site digitized holdings. The civil Ray County reel C30339, volumes 16–17, is a separate in-person route."
+    },
+    {
+      "id": "grace-prather-lahnert-1954-marriage-index-target",
+      "personId": "grace_hill",
+      "event": "Reported 1954 Grace Prather–Alexander Lahnert marriage",
+      "sourceKeys": [
+        "familysearch:collection2185173:apache:lahnert:1953-1955",
+        "byui:wsmri:groom:lahnert:all-states"
+      ],
+      "status": "partial",
+      "evidence": "github:atlas-canonical-family-data.js",
+      "originalRefs": [],
+      "sourceUrl": "https://www.familysearch.org/en/search/collection/2185173",
+      "note": "FamilySearch includes Apache through 1964 and omits Navajo. The Apache image waypoint returned an error; the collection-level Lahnert search for 1953–1955 reached sign-in before results. BYU–Idaho all-states groom surname Lahnert returned no records; 1954 county-level index coverage not demonstrated. No civil original examined. Repeat only signed-in indexed search or a volume-specific original route."
     }
   ],
   "tasks": [
