@@ -3722,6 +3722,35 @@
       "originalRefs": [],
       "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9M1-G4ZW",
       "note": "Full original visually inspected and preserved privately. Navajo County, Arizona, ED 9-23, sheet 6B, lines 62–64; Grace Prather, wife, age 30 and born Missouri. Existing Atlas source reference retained. No private media release."
+    },
+    {
+      "id": "grace-hill-lahnert-lakeside-grave-marker",
+      "personId": "grace_hill",
+      "event": "grave marker and burial",
+      "sourceKeys": [
+        "familysearch:ark:1:1:QVV5-29BH",
+        "findagrave:memorial:24334829"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.findagrave.com/memorial/24334829/grace-mildred-lahnert",
+      "originalRefs": [],
+      "note": "Tom Todd photograph of the stone reads MOTHER / GRACE M. PRATHER / LAHNERT / DEC. 24, 1908 / APR. 27, 1983. Memorial identifies Lakeside Cemetery, Pinetop-Lakeside, Navajo County, Arizona, plot 25 grave 4. Marker records the inscribed dates; the family’s alternate 1909 birth year remains documented. Original-size photo preserved privately."
+    },
+    {
+      "id": "grace-hill-portrait-familysearch-memories",
+      "personId": "grace_hill",
+      "event": "portrait",
+      "sourceKeys": [
+        "familysearch:memory:185739724",
+        "familysearch:memory:148636548"
+      ],
+      "status": "published",
+      "sourceUrl": "https://www.familysearch.org/memories/memory/185739724",
+      "originalRefs": [
+        "github:assets/inez-life-story/image2.jpeg"
+      ],
+      "evidence": "github:grace-mobile-memoir.js",
+      "note": "Both FamilySearch Memories are distinct JPEG encodings of the same 687 × 1030 portrait used in the existing Atlas memoir asset. No new portrait, date or person identification inferred from the untitled uploads. Keep one Atlas entry."
     }
   ],
   "tasks": [
