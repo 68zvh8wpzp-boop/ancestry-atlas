@@ -945,6 +945,21 @@ function validate(){
   });
 })();
 
+(() => {
+  const prather = DATA.nodes.find(node => node.id === "thomas_prather");
+  const census = prather.evidence.find(record => record.title === "Thomas Prather — 1880 census with parents");
+  Object.assign(census, {
+    "sourceReference": "1880 U.S. census, Gallatin Township (part), Clay County, Missouri, supervisor’s district 7, ED 121, manuscript page 23 (stamped 365), lines 8–14. NARA T9 roll 681, Internet Archive leaf n735.",
+    "sourcePage": "https://archive.org/details/10thcensus0681unit/page/n735/mode/1up",
+    "thumb": "https://archive.org/download/10thcensus0681unit/page/n735.jpg",
+    "full": "https://archive.org/download/10thcensus0681unit/page/n735.jpg",
+    "originalAsset": "https://archive.org/download/10thcensus0681unit/page/n735.jpg",
+    "previewStatus": "available",
+    "provenance": "National Archives microfilm publication T9, roll 681, public digitization hosted by the Internet Archive. The separately preserved reference copy remains on file.",
+    "transcription": "Original: Prather John S | 33 | Ken.\nTranslation: John S. Prather, 33, born Kentucky. His relationship field is blank.\nOriginal: Louella | 24 | Wife | Keeping house | Mo.\nTranslation: Louella, 24, wife, keeping house, born Missouri.\nOriginal: Clay | 7 | Son | Mo.\nTranslation: Clay, 7, son, born Missouri.\nOriginal: Rebecca | 6 | Daut | Mo.\nTranslation: Rebecca, 6, daughter, born Missouri.\nOriginal: Benjamin | 4 | Son | Mo.\nTranslation: Benjamin, 4, son, born Missouri.\nOriginal: Thomas | 2 | Son | Mo. | Ken. | Mo.\nTranslation: Thomas, 2, son, born Missouri, father born Kentucky, mother born Missouri.\nOriginal: Eliza J. [reading provisional] | Mother | Ken.\nTranslation: Eliza J. [provisional reading], recorded as the head’s mother, born Kentucky. Selected fields only."
+  });
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
