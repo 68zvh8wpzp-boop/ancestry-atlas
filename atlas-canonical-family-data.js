@@ -923,6 +923,28 @@ function validate(){
  }
 })();
 
+(() => {
+  const person = DATA.nodes.find(node => node.id === "thomas_prather");
+  (person.evidence ||= []).push({
+    "kind": "document",
+    "title": "Thomas E. Prather — original 1930 census",
+    "date": "9 April 1930",
+    "place": "Fishing River Township, Clay County, Missouri",
+    "sourceLevel": "original",
+    "sourcePage": "https://archive.org/details/missouricensus00reel1183/page/n132/mode/1up",
+    "additionalSourcePage": "https://www.familysearch.org/ark:/61903/1:1:XHXV-W8X",
+    "additionalSourceLabel": "View FamilySearch index",
+    "thumb": "https://archive.org/download/missouricensus00reel1183/page/n132.jpg",
+    "full": "https://archive.org/download/missouricensus00reel1183/page/n132.jpg",
+    "originalAsset": "https://archive.org/download/missouricensus00reel1183/page/n132.jpg",
+    "previewStatus": "available",
+    "sourceReference": "1930 U.S. census, Clay County, Missouri, Fishing River Township (part), ED 24-6, sheet 4B, line 90, dwelling 108, family 114. NARA T626 roll 1183, Internet Archive leaf n132.",
+    "summary": "Thomas was enumerated alone, aged 50 and widowed, and worked as a filling-station attendant. He was recorded as born in Missouri, with a Kentucky-born father and a Missouri-born mother.",
+    "transcription": "Original: Prather Thomas E / Head / R / 50 / Wd / 25 / Missouri / Kentucky / Missouri / Attendant / Filling Sta\nTranslation: Thomas E. Prather, head of a rented household, age 50, widowed, age 25 at first marriage. Born in Missouri, with father born in Kentucky and mother born in Missouri. Filling-station attendant.",
+    "provenance": "National Archives microfilm digitized by the Allen County Public Library Genealogy Center. The public original was visually matched to FamilySearch index XHXV-W8X."
+  });
+})();
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
