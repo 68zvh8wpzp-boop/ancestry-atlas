@@ -564,6 +564,20 @@ if(!d.sourceReference.includes("3360")||!jd.sourceReference.includes("3360"))thr
 })();
 
 
+/* John S. Prather — December 2026 civil and census reconciliation. */
+(()=>{
+ const person=DATA.nodes.find(p=>p.id==="john_s_prather");
+ if(!person||person.evidence.some(e=>e.title==="John S. Prather — 1914 Missouri death certificate")) throw Error("Unexpected John S. Prather baseline");
+ person.years="c. 1847–1914";
+ person.note="John S. Prather was born in Kentucky. The 1900 census gives June 1847, his death certificate reports June 3, 1846, and an 1885 county history gives 1848. John and Louella lived in Clay County, Missouri, with sons Clay, Benjamin and Thomas and daughter Rebecca in 1880. In 1900 he lived alone in Excelsior Springs and worked as a furniture salesman. By 1910 he was living with his wife Byrd. He died in Excelsior Springs on March 19, 1914, and was buried at Crown Hill Cemetery on March 21. His death certificate names John M. Prather and Eliza J. Smith as his parents.";
+ person.evidence.push(
+  {kind:"document",title:"John S. Prather — 1914 Missouri death certificate",date:"19 March 1914",place:"Excelsior Springs, Missouri",sourceLevel:"original",sourcePage:"https://www.sos.mo.gov/images/archives/deathcerts/1914/1914_00007829.PDF#page=1",sourceReference:"Missouri State Board of Health, Clay County death certificate 7876, registration district 198, page 1.",summary:"Death on 19 March 1914 and burial at Crown Hill Cemetery on 21 March. The certificate retrospectively reports birth on 3 June 1846 and names John M. Prather and Eliza J. Smith as parents.",transcription:"Selected original entries in form order (English):\nJohn S. Prather\nJune 3, 1846\nMerchant\nFurniture\nEstil Co Ky.\nJohn M. Prather\nEliza J Smith\n3 19 1914\nCrown Hill Cem\nMar 21 1914"},
+  {kind:"document",title:"John S. Prather — 1900 Excelsior Springs census",date:"5 June 1900",place:"Excelsior Springs, Missouri",sourceLevel:"original",sourceReference:"1900 U.S. census, Clay County, Fishing River Township, Excelsior Springs ward 2, ED 17, sheet 4B, line 64, dwelling 87, family 98; FamilySearch film 1240849, frame 90.",summary:"John was the sole member of his household, a widowed furniture salesman aged 52. The census records birth in Kentucky in June 1847. Thomas E. Prather appears separately on line 89.",transcription:"Selected original fields (English): Prather, John S. | Head | June | 1847 | 52 | Wd | Kentucky | Kentucky | Kentucky | Salesman (Furn)."},
+  {kind:"source",title:"John Prather and Lou E. Robarts — 1871 marriage register",date:"17 January 1871",sourceLevel:"original",sourcePage:"https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-5CHT",sourceReference:"Clay County, Missouri, marriage register, Gallatin Township.",summary:"John Prather and Lou E. Robarts married in Gallatin Township on 17 January 1871."},
+  {kind:"source",title:"John and Byrd Prather — 1910 census",sourceLevel:"original",sourcePage:"https://www.familysearch.org/ark:/61903/3:1:33S7-9RVM-ZNW",sourceReference:"1910 U.S. population census, original schedule.",summary:"The household includes John, wife Byrd and father-in-law George C. Milstead."}
+ );
+})();
+
 function validate(){
   const ids=new Set();
   const acceptable=new Set(["confirmed","strong","provisional","frontier"]);
