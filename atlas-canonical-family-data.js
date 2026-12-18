@@ -974,6 +974,13 @@ function validate(){
   });
 })();
 
+{
+ const john=DATA.nodes.find(person=>person.id==="john_s_prather");
+ const census=john.evidence.find(item=>item.title==="John S. Prather — 1900 Excelsior Springs census");
+ const certificate=john.evidence.find(item=>item.title==="John S. Prather — 1914 Missouri death certificate");
+ Object.assign(census,{thumb:"assets/john-s-prather/1900-census-original.jpg",full:"assets/john-s-prather/1900-census-original.jpg",originalAsset:"assets/john-s-prather/1900-census-original.jpg",previewStatus:"available"});
+ Object.assign(certificate,{thumb:"assets/john-s-prather/1914-death-certificate-preview.jpg",full:"assets/john-s-prather/1914-death-certificate-preview.jpg",originalAsset:certificate.sourcePage,previewStatus:"available"});
+}
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}
