@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-18",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -3324,11 +3324,14 @@
       ],
       "event": "marriage",
       "sourceKeys": [
-        "target:missouri:clay:marriage:volC:reelC1793:1871-02-28:prather-roberts"
+        "target:missouri:clay:marriage:volC:reelC1793:1871-02-28:prather-roberts",
+        "familysearch-ark:3QS7-L9CT-5CHT"
       ],
-      "status": "unexamined",
-      "locatorState": "not-yet-identified",
-      "note": "Original Clay County marriage register volume C (1864–1877), Missouri State Archives reel C1793, target return 28 Feb 1871; exact folio/frame not located. Prior 24 Nov access audit documents offline state reel and blocked unauthenticated FamilySearch routes; authenticated free original review remains open. Existing research handoff owns this target; no parallel new task. Evidence pointer is research context, not original."
+      "status": "examined",
+      "locatorState": "original-located",
+      "note": "Clay County marriage register original previously inspected and privately preserved, ceremony January 17 1871, recorded February 28 1871, John S. Prather and Lou E. Robarts. Supersedes prior original-access target; conflicts with 1872 in 1885 history. No public binary assertion.",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-5CHT",
+      "researchDetailStatus": "private-original-preserved-no-repeat"
     },
     {
       "evidence": "github:atlas-canonical-family-data.js",
@@ -3752,6 +3755,188 @@
       ],
       "evidence": "github:grace-mobile-memoir.js",
       "note": "Both FamilySearch downloads (185739724 and 148636548) are 687 × 1030 and show the same sitting as the existing Atlas memoir asset. The downloads differ in JPEG encoding and were visually compared. Keep one Atlas entry. The memoir caption supplies the identification and date."
+    },
+    {
+      "id": "louella-dennis-roberts-1855-sworn-heir-affidavit",
+      "personId": "louella_roberts_prather",
+      "event": "parentage",
+      "sourceKeys": [
+        "dgs:7632860:283",
+        "familysearch-ark:3QSQ-G9LS-L9ZW-6"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9ZW-6",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County, Missouri, probate CF7-28, box 45 file 2; Truman T. Pond sworn December 7, 1855: Dennis left widow Rebecca and one daughter Louisa Jane Roberts, both Clay County. Direct father evidence, Rebecca maternity strongly inferred, not explicitly stated. Original privately preserved and read December 18 2026."
+    },
+    {
+      "id": "louella-dennis-roberts-1860-sworn-heir-affidavit",
+      "personId": "louella_roberts_prather",
+      "event": "parentage",
+      "sourceKeys": [
+        "dgs:7632860:312",
+        "familysearch-ark:3QSQ-G9LS-L9ZC-9"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9ZC-9",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County probate CF7-28; William H. Arnold sworn July 2, 1860, names widow Rebecca now Arnold and one daughter Louisa Jane Roberts. Original manuscript of prior register copy, not independent second oath."
+    },
+    {
+      "id": "louella-dennis-roberts-1864-final-account",
+      "personId": "louella_roberts_prather",
+      "event": "parentage and estate settlement",
+      "sourceKeys": [
+        "dgs:7632860:321",
+        "dgs:7632860:322",
+        "familysearch-ark:3QSQ-G9LS-L9ZD-S",
+        "familysearch-ark:3QSQ-G9LS-L967-V"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L967-V",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County probate CF7-28, November 1864 first and final administrator account, two manuscript pages of one record. Explicitly identifies Luella Roberts minor child of deceased Dennis Roberts; education and clothing $50 Dec 1 1862–Dec 1 1863. Crucial contemporary name bridge from Louisa Jane to Luella. Do not double-count pages."
+    },
+    {
+      "id": "louella-dennis-roberts-1855-final-illness-funeral",
+      "personId": "louella_roberts_prather",
+      "event": "estate expenses and death boundary",
+      "sourceKeys": [
+        "dgs:7632860:298",
+        "dgs:7632860:324",
+        "dgs:7632860:328",
+        "familysearch-ark:3QSQ-G9LS-L9ZH-R",
+        "familysearch-ark:3QSQ-G9LS-L9Z8-8",
+        "familysearch-ark:3QSQ-G9LS-L9ZC-T"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9Z8-8",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "CF7-28 original doctors' bill includes visits through Oct 9 1855; Oct 10 funeral expense, April 3 1856 coffin payment order. Likely death Oct 9–10 1855, not certified exact date, place or cause."
+    },
+    {
+      "id": "louella-rebecca-roberts-widow-1855-1857",
+      "personId": "louella_roberts_prather",
+      "event": "estate receipts",
+      "sourceKeys": [
+        "dgs:7632860:287",
+        "dgs:7632860:326",
+        "dgs:7632860:331",
+        "familysearch-ark:3QSQ-G9LS-L9Z7-H",
+        "familysearch-ark:3QSQ-G9LS-L96W-Z",
+        "familysearch-ark:3QSQ-G9LS-L967-X"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9Z7-H",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "CF7-28; Rebecca's signed Dec 4 1855 renunciation of administration, not inheritance; 1855 $174.35 and 1857 $25.35 receipts support widow identity and estate administration."
+    },
+    {
+      "id": "louella-arnold-1862-guardian-court-receipt",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship",
+      "sourceKeys": [
+        "dgs:7632860:335",
+        "familysearch-ark:3QSQ-G9LS-L9ZZ-Q"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9ZZ-Q",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "CF7-28, September 1 1862, $7.50 probate judge fees concerning Luella Roberts and William H. Arnold as guardian; voucher 4 in 1864 final account. Does not establish appointment date or details of cause."
+    },
+    {
+      "id": "louella-arnold-1865-final-guardian-settlement",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship",
+      "sourceKeys": [
+        "dgs:7632318:21",
+        "familysearch-ark:3QS7-L9L9-YQ4T"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9L9-YQ4T",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County settlements item 1, pp.193–194, approved February 9 1865, Arnold accounting of Luella's person and estate, board/clothing from 1860 excluding time at grandmother's, $2.61 balance. Partly struck-through given name corroborated by 1862 receipt. Grandmother and origin of property unidentified."
+    },
+    {
+      "id": "louella-bennett-roberts-1867-guardian-bond",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship",
+      "sourceKeys": [
+        "dgs:7632327:747",
+        "familysearch-ark:3QSQ-G9L9-Y3QX"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9L9-Y3QX",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County Guardianship Records item 5, p137, group image 747/929, relative 70/252. Bennett Roberts guardian of Luella Roberts, Baruch Prather and Joseph Roberts sureties; $2,400 bond dated Aug 7 1867 approved Sept 2. Penalty is not inheritance value. Final account/discharge open."
+    },
+    {
+      "id": "louella-moses-roberts-1861-testament-copy",
+      "personId": "louella_roberts_prather",
+      "event": "paternal grandfather evidence",
+      "sourceKeys": [
+        "dgs:7632843:534",
+        "familysearch-ark:3QS7-99LS-G9DR-X"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DR-X",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County Moses Roberts probate case, box 81, fifth clause leaves $25 to granddaughter Luisa Roberts daughter of deceased son Dennis, conditional on guardian bond. Manuscript case copy of same testament, not separate testimony. Payment voucher not located in preliminary packet screen."
+    },
+    {
+      "id": "louella-truman-pond-1860-heir-affidavit",
+      "personId": "louella_roberts_prather",
+      "event": "maternal grandfather evidence",
+      "sourceKeys": [
+        "dgs:7632350:215",
+        "dgs:7632350:216"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/en/search/catalog/koha:1181848",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay County probate volume D pp.391–393, April 23 1860 sworn Benjamin Ricketts affidavit names Rebecca Roberts formerly Pond, widow of Dennis, as child of Truman T. Pond. Two pages, one oath. Grandfather relationship to Louella rests on inferred maternity."
+    },
+    {
+      "id": "louella-prather-headstone-photo",
+      "personId": "louella_roberts_prather",
+      "event": "burial and memorial dates",
+      "sourceKeys": [
+        "familysearch:person:L22G-VWL:memories:headstone-2018"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/en/tree/person/memories/L22G-VWL",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Memorial inscription reads Lou E. Prather born Jan 28 1855 died Mar 2 1894. 900×1600 photograph, BillionGraves 2015 watermark; retain attribution; private copy only, no republication rights established. Not a portrait or civil birth/death certificate."
+    },
+    {
+      "id": "louella-roberts-clay-guardian-docket-screen",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship research",
+      "sourceKeys": [
+        "dgs:7632327:530",
+        "dgs:7632327:545",
+        "dgs:7632327:546",
+        "dgs:7632327:553-555",
+        "dgs:7632327:574",
+        "dgs:7632327:625",
+        "dgs:7632327:745-746"
+      ],
+      "status": "partial",
+      "sourceUrl": "https://www.familysearch.org/en/search/catalog/koha:1181848",
+      "originalRefs": [],
+      "researchDetailStatus": "bounded-transcript-screen-no-original-level-exclusion",
+      "note": "Preliminary transcript screens only: item 3 R surname entries on 554–555 did not clearly identify Louella; title lists cases without final settlements. Item 4 samples 574 and 625 concern 1879–80 (not 1867–71); no whole-volume negative. Item 5 images 745–746 relate to other wards, completing preliminary 679–753 coverage. Next 754 onward as warranted and targeted county court orders/accounting."
     }
   ],
   "tasks": [
@@ -4736,6 +4921,16 @@
           "research_status": "closed-user-approved"
         }
       ]
+    },
+    "louella_roberts_prather_reconciliation_20261218": {
+      "date": "2026-12-18",
+      "personId": "L22G-VWL",
+      "atlas_id": "louella_roberts_prather",
+      "research_status": "open-neither-A-nor-B",
+      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open.",
+      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative.",
+      "next": "1862 court cause of Luella and Arnold, Bennett final guardian settlement or discharge, remaining person-page rows and Atlas reconciliation. No fees or tree mutation.",
+      "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
     }
   }
 }
