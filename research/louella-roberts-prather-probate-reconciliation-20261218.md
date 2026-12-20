@@ -99,3 +99,24 @@ Source: https://www.familysearch.org/en/search/catalog/koha:1181848
 Locators: dgs:7632327:530; dgs:7632327:545; dgs:7632327:546; dgs:7632327:553-555; dgs:7632327:574; dgs:7632327:625; dgs:7632327:745-746.
 
 The 1871 original marriage register identifies the ceremony on January 17, rather than the 1885 history's 1872. The marker records birth and death dates; it is not a civil certificate. The docket screens are bounded, not whole-collection negatives. No full audit closure or photo redistribution is asserted.
+
+
+## louella-roberts-1864-1867-original-guardianship-packet
+
+Missouri State Archives, Clay County Judicial Records, Dennis Roberts (deceased), guardianship of Luella Roberts, CF12-63, C41831, box 82 folder 13, catalog detail 88576. All 32 PDF pages visually reviewed and privately preserved December 20, 2026. Page 5: Jane Roberts petition to remove William H. Arnold as guardian, dated December 7, 1864, identifying Luella as the minor child of deceased Dennis Roberts. Pages 7–9: subpoena of plaintiff's witnesses including Baruch Prather and service December 20. Pages 10–11: February 9, 1865 appointment and $1,600 bond for Jane, with Joseph Roberts and Baruch Prather sureties; ward under fourteen. Pages 12–13: Arnold's final account approved February 9, 1865, corroborating the already reviewed recorded version; $200 for board and clothing excluding time at her unnamed grandmother's. Page 14: shoes, fabric, reading books and schooling by Miss Woods in September 1865. Pages 20–22: Jane's first annual settlement, February 1867, recorded settlement book C page 533, $27.07 balance due guardian. Pages 23–25: Bennett's original $2,400 bond dated August 7, 1867, approved September 2, with same sureties; recorded bond book A page 137 and order page 544, corroborates existing recorded bond. Page 27: Sarah A. Compton receipt for 37 days tuition, associated with Arnold's final settlement. Pages 28–29: medical receipts November 1865 and November 1866, no diagnosis. Page 30: schooling receipt N.M. Douglas, March 1, 1866. Page 32: settlement fee paid via B. Prather February 1867. The packet adds original evidence, not two additional appointments for the already registered Arnold settlement or Bennett bond. The unnamed grandmother and the mother's identity are not established by the packet. Page 16 refers to Arnold's wife's lifetime in past tense; her identity requires independent corroboration before assigning a death boundary to Rebecca. No public binary copied.
+
+Source: https://www.sos.mo.gov/Images/Archives/Judicial2/c41831_B0082F0013.pdf
+
+Catalog: https://s1.sos.mo.gov/Records/Archives/ArchivesMvc/JudicialRecords/Detail?id=88576
+
+Locators: msa:clay:cf12-63:c41831:box82:folder13.
+
+## louella-roberts-1859-1876-probate-order-index
+
+FamilySearch DGS 007632426 items 2 and 3, frames 110, 111, 112, 113, 200, five original index pages privately preserved and read. Seventeen entries across fourteen underlying page references; not seventeen independently verified events. Earlier guardian appointment page 408, authorization for $50 schooling and clothing page 512, Jane litigation and appointment, later appointments and orders. Item 3 book C page 257 indexes a dispute involving the guardian and E.D. Murray (details unknown); C332 indexes Luella's acknowledgment of satisfaction of guardian. Date, guardian and exact discharge terms not established by the index. The original page 544 confirmation is now tied to the Bennett bond packet. Catalog 1184575 and Missouri State Archives Clay reel inventory jump from 1859 to book C page 379, so A/B and C257/C332 are absent from these specific listings, not proof of destruction. Continue targeted loose-file and final-account research.
+
+Source: https://www.familysearch.org/ark:/61903/3:1:3QS7-99L9-1GNP
+
+Locators: dgs:7632426:110; dgs:7632426:111; dgs:7632426:112; dgs:7632426:113; dgs:7632426:200.
+
+Audit stays open; no new family graph edges, private images, or public tree edits.
