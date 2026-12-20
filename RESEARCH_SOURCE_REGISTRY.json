@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -3949,6 +3949,38 @@
       "researchDetailStatus": "bounded-transcript-screen-no-original-level-exclusion",
       "note": "Preliminary transcript screens only: item 3 R surname entries on 554–555 did not clearly identify Louella; title lists cases without final settlements. Item 4 samples 574 and 625 concern 1879–80 (not 1867–71); no whole-volume negative. Item 5 images 745–746 relate to other wards, completing preliminary 679–753 coverage. Next 754 onward as warranted and targeted county court orders/accounting.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-roberts-1864-1867-original-guardianship-packet",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship, parentage and childhood",
+      "sourceKeys": [
+        "msa:clay:cf12-63:c41831:box82:folder13"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/Images/Archives/Judicial2/c41831_B0082F0013.pdf",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "32-page original loose case, all pages visually reviewed December 20 2026. P5 Jane removal petition and parentage; pp10–11 February 9 1865 guardian bond $1,600, under 14; pp12–13 Arnold final settlement (same event as previously recorded source); p14 education/clothing; pp20–22 1867 Jane settlement; pp23–25 Bennett original bond (same event as prior recorded copy); pp27–32 schooling and medical vouchers. No inferred grandmother identity, maternity or named wife's death. No binary republished. See cited report for page-by-page scope.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-roberts-1859-1876-probate-order-index",
+      "personId": "louella_roberts_prather",
+      "event": "guardianship order index research",
+      "sourceKeys": [
+        "dgs:7632426:110",
+        "dgs:7632426:111",
+        "dgs:7632426:112",
+        "dgs:7632426:113",
+        "dgs:7632426:200"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99L9-1GNP",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Five original Clay probate index images examined and privately preserved. 17 entries across 14 distinct underlying page references, not 17 verified events. Earlier appointment and schooling; Jane litigation and appointment; book C257 dispute involving guardian and C332 acknowledgment of satisfaction. Actual early order books absent from specific catalog/reel listings, not proof of destruction. Discharge date and guardian not established; seek separate loose records.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
   "tasks": [
@@ -4935,13 +4967,13 @@
       ]
     },
     "louella_roberts_prather_reconciliation_20261218": {
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "personId": "L22G-VWL",
       "atlas_id": "louella_roberts_prather",
       "research_status": "open-neither-A-nor-B",
-      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open.",
-      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative.",
-      "next": "1862 court cause of Luella and Arnold, Bennett final guardian settlement or discharge, remaining person-page rows and Atlas reconciliation. No fees or tree mutation.",
+      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added.",
+      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations.",
+      "next": "Target actual C257 and C332 orders or loose files; confirm Rebecca/Arnold identity and wife-death clue; reconcile person page and live Atlas document/biography rendering. No fees or tree mutation.",
       "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
     }
   }
