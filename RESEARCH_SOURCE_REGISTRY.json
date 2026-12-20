@@ -3955,13 +3955,15 @@
       "personId": "louella_roberts_prather",
       "event": "guardianship, parentage and childhood",
       "sourceKeys": [
-        "msa:clay:cf12-63:c41831:box82:folder13"
+        "msa:clay:cf12-63:c41831:box82:folder13",
+        "dgs:7632318:191",
+        "familysearch-ark:3QS7-L9L9-Y3RB"
       ],
       "status": "examined",
       "sourceUrl": "https://www.sos.mo.gov/Images/Archives/Judicial2/c41831_B0082F0013.pdf",
       "originalRefs": [],
       "researchDetailStatus": "private-original-preserved-no-repeat",
-      "note": "32-page original loose case, all pages visually reviewed December 20 2026. P5 Jane removal petition and parentage; pp10–11 February 9 1865 guardian bond $1,600, under 14; pp12–13 Arnold final settlement (same event as previously recorded source); p14 education/clothing; pp20–22 1867 Jane settlement; pp23–25 Bennett original bond (same event as prior recorded copy); pp27–32 schooling and medical vouchers. No inferred grandmother identity, maternity or named wife's death. No binary republished. See cited report for page-by-page scope.",
+      "note": "32-page original loose case, all pages visually reviewed December 20 2026. P5 Jane removal petition and parentage; pp10–11 February 9 1865 guardian bond $1,600, under 14; pp12–13 Arnold final settlement (same event as previously recorded source); p14 education/clothing; pp20–22 1867 Jane settlement; pp23–25 Bennett original bond (same event as prior recorded copy); pp27–32 schooling and medical vouchers. No inferred grandmother identity, maternity or named wife's death. No binary republished. See cited report for page-by-page scope. Recorded companion copy of Jane's same 1867 account: Clay County settlement book C pp533–534, DGS 7632318 item 1 image191, filed February 6 1867; original privately preserved, exact filing date and $27.07 balance confirmed. Not an additional event.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     },
     {
