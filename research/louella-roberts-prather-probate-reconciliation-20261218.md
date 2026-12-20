@@ -120,3 +120,10 @@ Source: https://www.familysearch.org/ark:/61903/3:1:3QS7-99L9-1GNP
 Locators: dgs:7632426:110; dgs:7632426:111; dgs:7632426:112; dgs:7632426:113; dgs:7632426:200.
 
 Audit stays open; no new family graph edges, private images, or public tree edits.
+
+
+## Jane Roberts first annual settlement — recorded companion copy (December 20)
+
+Clay County probate settlement book C pp. 533–534, DGS 007632318 item 1 image 191/322. Filed February 6, 1867. The register explicitly calls Jane guardian of the person and estate of Luella Roberts. Total debits $75.75, credits $102.82, balance due guardian $27.07. Original full-resolution image privately preserved and relevant entry transcribed. This corroborates loose case CF12-63 pp20–22, not a second accounting event. The machine transcription misread both given names; page reference led to the manuscript. No additional parentage conclusion. Source: https://www.familysearch.org/ark:/61903/3:1:3QS7-L9L9-Y3RB
+
+Locators: dgs:7632318:191; familysearch-ark:3QS7-L9L9-Y3RB. Volume E (1872–74) index A/R leaves inspected, item 3 images 3 and 20; no clear Louella entry; Bennet p426 corresponds to his own estate. Bounded search only.
