@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -3325,11 +3325,14 @@
       "event": "marriage",
       "sourceKeys": [
         "target:missouri:clay:marriage:volC:reelC1793:1871-02-28:prather-roberts",
-        "familysearch-ark:3QS7-L9CT-5CHT"
+        "familysearch-ark:3QS7-L9CT-5CHT",
+        "dgs:7424485:577",
+        "dgs:7425241:123",
+        "familysearch-ark:3QS7-L9CT-5DV3"
       ],
       "status": "examined",
       "locatorState": "original-located",
-      "note": "Clay County marriage register original previously inspected and privately preserved, ceremony January 17 1871, recorded February 28 1871, John S. Prather and Lou E. Robarts. Supersedes prior original-access target; conflicts with 1872 in 1885 history. No public binary assertion.",
+      "note": "Clay County marriage register original previously inspected and privately preserved, ceremony January 17 1871, recorded February 28 1871, John S. Prather and Lou E. Robarts. Supersedes prior original-access target; conflicts with 1872 in 1885 history. No public binary assertion. Typed companion index book C p17 points p248 and gives certification date 27 February; same event. Both original scans preserved privately.",
       "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-5CHT",
       "researchDetailStatus": "private-original-preserved-no-repeat"
     },
@@ -3982,6 +3985,80 @@
       "originalRefs": [],
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "Five original Clay probate index images examined and privately preserved. 17 entries across 14 distinct underlying page references, not 17 verified events. Earlier appointment and schooling; Jane litigation and appointment; book C257 dispute involving guardian and C332 acknowledgment of satisfaction. Actual early order books absent from specific catalog/reel listings, not proof of destruction. Discharge date and guardian not established; seek separate loose records.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-clay-prather-1893-marriage",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "son's marriage and parental evidence",
+      "sourceKeys": [
+        "dgs:4674265:533",
+        "dgs:4207818:225",
+        "familysearch-ark:939V-KFS3-YK",
+        "familysearch-ark:S3HT-68NQ-BZ2"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:939V-KFS3-YK",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Two original representations, same record 1690, 20 Dec 1893 Hartford, Michigan. J. S. Prather and Lou Roberds named as parents, both originals examined and kept privately. No double-counting.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-clay-prather-1920-death",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "son's death and conflicting maternal name",
+      "sourceKeys": [
+        "dgs:4029842:2704",
+        "familysearch-ark:3Q9M-C9Y4-NWD4-S",
+        "familysearch-ark:FLTX-JG9"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y4-NWD4-S",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Death certificate names father John S. Prather and mother Lou Wilson, informant blank; age and marital status conflict with earlier sources. Original retained privately; do not rename mother.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-tom-prather-numident",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "son's application index",
+      "sourceKeys": [
+        "familysearch-ark:6KWV-9DW6"
+      ],
+      "status": "indexed",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:6KWV-9DW6",
+      "originalRefs": [],
+      "researchDetailStatus": "derivative-index-no-image",
+      "note": "Tom E Prather June 1949 application index names Louella Roberts mother; John S Prather spouse; 28 Mar 1879 birth date conflicting. No image available.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-prather-burial-indexes",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "burial derivative indexes",
+      "sourceKeys": [
+        "familysearch-ark:QL79-X61C",
+        "familysearch-ark:QV2W-1K2J"
+      ],
+      "status": "indexed",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:QL79-X61C",
+      "originalRefs": [],
+      "researchDetailStatus": "derivative-index-no-new-original",
+      "note": "Two derivative indexes of same memorial dates Crown Hill Cemetery 28 Jan 1855–2 Mar 1894. Existing marker photograph already retained; external photo comparison pending.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
@@ -4969,13 +5046,13 @@
       ]
     },
     "louella_roberts_prather_reconciliation_20261218": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "personId": "L22G-VWL",
       "atlas_id": "louella_roberts_prather",
       "research_status": "open-neither-A-nor-B",
-      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added.",
+      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added. December 21 all 12 attachments indexed, original 1871 index, 1893 county and 1920 death scans privately preserved, state marriage return re-examined. No new parentage or audit closure.",
       "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations.",
-      "next": "Target actual C257 and C332 orders or loose files; confirm Rebecca/Arnold identity and wife-death clue; reconcile person page and live Atlas document/biography rendering. No fees or tree mutation.",
+      "next": "Target C257/C332 or loose files; confirm Rebecca/Arnold identity and wife-death clue; external grave-photo comparison, readable gallery and iPhone verification. No fees or tree mutation.",
       "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
     }
   }
