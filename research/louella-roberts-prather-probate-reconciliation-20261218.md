@@ -141,3 +141,30 @@ The 12 FamilySearch source rows resolve to the 1871 register and typed derivativ
 - Details: FamilySearch tree claims seven children; four enumerated 1880, six listed in 1885 history. Do not promote all tree links without independent evidence. Change history includes both 1871 dates (ceremony versus certification), no specific additional record hint, no collaboration notes. No tree modification.
 
 Private full-resolution originals retained; source citations do not constitute document previews. No new graph edges. Person-page completion remains open while media and remaining parentage research remain unresolved.
+
+## louella-rebecca-roberts-1860-remarriage — 21 December 2026
+
+Clay County, Missouri, marriage register p354, image 398 of 753, [original register](https://www.familysearch.org/ark:/61903/3:1:3QS7-89CT-549Z), minister Henry Hill certified and filed 6 June 1860. Original privately held, no scan republication. Typed index image 261 item 2 DGS 007425241 p50 entry 1374 [derivative index](https://www.familysearch.org/ark:/61903/3:1:3QS7-99CT-58RS), visually examined in previous tranche, not separately downloaded. Same event.
+
+Original: I Henry Hill a preacher of the Gospel do hereby  
+Translation: I, Henry Hill, a preacher of the Gospel, hereby  
+Original: certify that Henry Arnald & Rebecca Roberts were  
+Translation: certify that Henry Arnald and Rebecca Roberts were  
+Original: lawfully married by me on the 3rd day of May 1860—  
+Translation: lawfully married by me on May 3, 1860.  
+Original: Also. — [blank] Barns and Mandah [uncertain] Branch  
+Translation: Also, [given name not recorded] Barns and Mandah [uncertain] Branch  
+Original: on the 20th day of May 1860.  
+Translation: on May 20, 1860.  
+Original: Also Edward E Lindsay and Sarah Whitsett  
+Translation: Also, Edward E. Lindsay and Sarah Whitsett  
+Original: on the 5th day of June 1860. Given under my  
+Translation: on June 5, 1860. Issued under my  
+Original: hand and Seal this 6th day of June 1860  
+Translation: hand and seal on June 6, 1860.  
+Original: Henry Hill  
+Translation: Henry Hill.  
+Original: Filed June 6th 1860  
+Translation: Filed June 6, 1860.
+
+April 23 and July 2 1860 estate statements strongly link this Rebecca Roberts to Dennis’s widow Rebecca Pond; neither the marriage nor those statements establish biological maternity or prove Henry Arnald was William H. Arnold, the guardian. Candidate 1875 probate remains unproven. No graph/biography change. Actual gallery previews remain unresolved; no new FS mutation.

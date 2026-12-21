@@ -4060,6 +4060,20 @@
       "researchDetailStatus": "derivative-index-no-new-original",
       "note": "Two derivative indexes of same memorial dates Crown Hill Cemetery 28 Jan 1855–2 Mar 1894. Existing marker photograph already retained; external photo comparison pending.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-rebecca-roberts-1860-remarriage",
+      "personId": "louella_roberts_prather",
+      "event": "candidate mother remarriage and guardian identity discriminator",
+      "sourceKeys": [
+        "familysearch-ark:3QS7-89CT-549Z"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89CT-549Z",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Original marriage register p354 image 398/753 names Henry Arnald and Rebecca Roberts married 3 May 1860, certified and filed 6 June. Combined with April and July 1860 probate statements strongly supports identification with Dennis’s widow. Not proof of maternity or identity with William H. Arnold. No binary republished. Typed index is derivative, not a second marriage.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
   "tasks": [
