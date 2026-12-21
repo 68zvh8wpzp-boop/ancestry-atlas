@@ -3924,13 +3924,15 @@
       "personId": "louella_roberts_prather",
       "event": "burial and memorial dates",
       "sourceKeys": [
-        "familysearch:person:L22G-VWL:memories:headstone-2018"
+        "familysearch:person:L22G-VWL:memories:headstone-2018",
+        "findagrave:photo:36281479",
+        "findagrave:photo:303496972"
       ],
       "status": "examined",
       "sourceUrl": "https://www.familysearch.org/en/tree/person/memories/L22G-VWL",
       "originalRefs": [],
       "researchDetailStatus": "private-original-preserved-no-repeat",
-      "note": "Memorial inscription reads Lou E. Prather born Jan 28 1855 died Mar 2 1894. 900×1600 photograph, BillionGraves 2015 watermark; retain attribution; private copy only, no republication rights established. Not a portrait or civil birth/death certificate.",
+      "note": "Memorial inscription reads Lou E. Prather born Jan 28 1855 died Mar 2 1894. 900×1600 photograph, BillionGraves 2015 watermark; retain attribution; private copy only, no republication rights established. Not a portrait or civil birth/death certificate. Original external photograph comparison completed 21 December 2026: distinct 2010 and 2024 exposures of the same monument privately retained; 2024 high resolution full base. Not independent birth/death events. No public binary or private identifier.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     },
     {
@@ -4052,13 +4054,14 @@
       "event": "burial derivative indexes",
       "sourceKeys": [
         "familysearch-ark:QL79-X61C",
-        "familysearch-ark:QV2W-1K2J"
+        "familysearch-ark:QV2W-1K2J",
+        "findagrave:memorial:62326237"
       ],
       "status": "indexed",
       "sourceUrl": "https://www.familysearch.org/ark:/61903/1:1:QL79-X61C",
       "originalRefs": [],
       "researchDetailStatus": "derivative-index-no-new-original",
-      "note": "Two derivative indexes of same memorial dates Crown Hill Cemetery 28 Jan 1855–2 Mar 1894. Existing marker photograph already retained; external photo comparison pending.",
+      "note": "Two derivative indexes of same memorial dates Crown Hill Cemetery 28 Jan 1855–2 Mar 1894. Find a Grave memorial 62326237 and both underlying photographs examined; photographs reconciled under the same headstone event. No independent civil vital dates; marriage year 1870 conflicts with original 1871 register.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     },
     {
@@ -4073,6 +4076,26 @@
       "originalRefs": [],
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "Original marriage register p354 image 398/753 names Henry Arnald and Rebecca Roberts married 3 May 1860, certified and filed 6 June. Combined with April and July 1860 probate statements strongly supports identification with Dennis’s widow. Not proof of maternity or identity with William H. Arnold. No binary republished. Typed index is derivative, not a second marriage.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-clay-roy-grover-1900-census",
+      "personId": "louella_roberts_prather",
+      "relatedPersonIds": [
+        "john_s_prather"
+      ],
+      "event": "1900 sibling household and possible seventh child",
+      "sourceKeys": [
+        "dgs:4118771:86",
+        "familysearch-ark:S3HY-D1GW-GPY",
+        "familysearch-ark:M3C4-W47",
+        "familysearch:relationship-source:S7PH-G9P"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-D1GW-GPY",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Clay's household included his wife Pearl and two young men, Grover and Roy, each recorded as Clay's brother. Grover, age 15, born January 1885 in Missouri to parents born Kentucky and Missouri, was attending school. This supports the possibility of a seventh child of John and Louella; the census does not name Grover's parents or distinguish full from half/step siblings. Roy's reported January 1882 birth differs from the later 1883 date. The 1900 census postdates Louella's death. Original examined and privately retained, no binary publication.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],

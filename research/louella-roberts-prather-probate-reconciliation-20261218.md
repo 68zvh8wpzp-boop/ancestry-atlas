@@ -168,3 +168,23 @@ Original: Filed June 6th 1860
 Translation: Filed June 6, 1860.
 
 April 23 and July 2 1860 estate statements strongly link this Rebecca Roberts to Dennis’s widow Rebecca Pond; neither the marriage nor those statements establish biological maternity or prove Henry Arnald was William H. Arnold, the guardian. Candidate 1875 probate remains unproven. No graph/biography change. Actual gallery previews remain unresolved; no new FS mutation.
+
+
+## louella-clay-roy-grover-1900-census — 21 December 2026
+
+1900 U.S. census, Missouri, Clay County, Fishing River Township, Excelsior Springs, ward 2, ED 17, sheet 2B, family 42, lines 60–63; DGS 004118771, image 86/409 (item 1), film 1240849, frame 86. Grover index M3C4-W47; FamilySearch relationship citation S7PH-G9P. [Original](https://www.familysearch.org/ark:/61903/3:1:S3HY-D1GW-GPY). Clay's household included his wife Pearl and two young men, Grover and Roy, each recorded as Clay's brother. Grover, age 15, born January 1885 in Missouri to parents born Kentucky and Missouri, was attending school. This supports the possibility of a seventh child of John and Louella; the census does not name Grover's parents or distinguish full from half/step siblings. Roy's reported January 1882 birth differs from the later 1883 date. The 1900 census postdates Louella's death.
+
+Original: Prather, Clay L. [initial uncertain] | Head | W M | Feb. 1872 | 28 | M 6 | Missouri | Kentucky | Missouri | Manufacturer | 0 | yes yes yes | O M H  
+Translation: Clay Prather, head, white male, born February 1872, 28, married six years; born Missouri, father Kentucky, mother Missouri; manufacturer; literate, English-speaking; owns a mortgaged house.  
+Original: [Prather] Pearl I. [initial uncertain] | Wife | W F | Aug. 1875 | 24 | M 6 | 0 0 | Arkansas | New York | Michigan | yes yes yes  
+Translation: Pearl Prather, wife, white female, born August 1875, 24, married six years, zero children born and living; born Arkansas, father New York, mother Michigan; literate and English-speaking.  
+Original: [Prather] Grover | Brother | W M | Jan. 1885 | 15 | S | Missouri | Kentucky | Missouri | at School | 9 | yes yes yes  
+Translation: Grover Prather, brother of head Clay, white male, born January 1885, 15, single; born Missouri, father Kentucky, mother Missouri; at school nine months; literate and English-speaking.  
+Original: [Prather] Roy | Brother | W M | Jan. 1882 | 18 | S | Missouri | Kentucky | Missouri | at School | 8 | yes yes yes  
+Translation: Roy Prather, brother of head Clay, white male, born January 1882, 18, single; born Missouri, father Kentucky, mother Missouri; at school eight months; literate and English-speaking.
+
+Original manuscript image privately preserved and reviewed at readable resolution. Relevant household rows only; unrelated rows excluded. Neither Louella nor John is enumerated in this household. No scan or private identifier republished.
+
+**Marker comparison:** [Find a Grave memorial 62326237](https://www.findagrave.com/memorial/62326237/louella_e-prather), two distinctly photographed views of the same monument, photo [36281479](https://www.findagrave.com/memorial/62326237/louella_e-prather#view-photo=36281479) Family Huntress 29 Nov 2010 and [303496972](https://www.findagrave.com/memorial/62326237/louella_e-prather#view-photo=303496972) Anonymous 14 Sep 2024, both examined and original-size files retained privately. Compare with 2015 BillionGraves watermarked original already held. Engraved LOU E. / PRATHER / BORN / JAN. 28, 1855 / DIED / MAR. 2, 1894; base PRATHER. Punctuation uncertain. Same monument, distinct exposures, not separate civil proof. Find a Grave contributed marriage 1870 is contradicted by original 17 Jan 1871 marriage register. No images republished.
+
+**Relationship provenance:** on 6 Aug 2016 Lou Roberds 93KL-TQ7 was merged into Louella L22G-VWL; shared spouse John, survivor already had parents Dennis and Rebecca and six children, deleted profile only spouse and abbreviated name. March 18 merge with KJ5S-KBZ is logged, no analysis link shown. Grover added 16 Feb 2019; cited 1900 census supports sibling status but is not direct maternity proof. Exact Grover / Grover C Prather 1883–1887 Missouri birthplace index queries each returned one known census; 1910 index roomer age25 in Excelsior Springs, same parents’ reported birthplaces, no parent names. No graph, biography or FamilySearch edits.
