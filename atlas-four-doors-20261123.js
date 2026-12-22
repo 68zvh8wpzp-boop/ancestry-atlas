@@ -9,7 +9,7 @@ var atlas=window.__ATLAS_DATA,geo=window.AtlasGeoGlobe,query=new URLSearchParams
 if(!atlas||!Array.isArray(atlas.nodes))return;
 document.body.classList.add("aa-four-door-shell");
 var release="20261214-prather-census-v2";
-var readerRevision="20261222-louella-bennett-estate";
+var readerRevision="20261222-louella-brining-account";
 var page=document.createElement("section");
 page.id="aaSimpleHome";page.setAttribute("aria-label","Ancestry Atlas: four ways to explore");
 var doorMedia={

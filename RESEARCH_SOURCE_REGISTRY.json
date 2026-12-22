@@ -4158,6 +4158,36 @@
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "Affidavit sworn May 5, 1873, names widow Melcina Roberts and children Lena, Lucy Jane, John T. and Theodore Lee Roberts of Clay County; Louella is not listed. The names correlate with Bennett's 1870 household and distinguish his ward from his recorded children. Receipts dated June 5, 1874 show Baruch Prather serving as guardian of Theodore L. Roberts; November 1875 final distribution receipts name Theodore's estate and Lucy and Thomas Roberts, minors, represented by Baruch. No identifiable Louella/Prather ward payment or guardianship discharge found in the screened original estate packet. This is a bounded negative, not proof she received nothing.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-brining-1874-guardian-account-inventory",
+      "personId": "louella_roberts_prather",
+      "event": "William Brining estate inventory — guardian B. Roberts",
+      "sourceKeys": [
+        "msa:judicial:88664",
+        "msa:c41837:b0104:f0006:p16"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/Images/Archives/Judicial2/c41837_B0104F0006.pdf",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "William H. Brining's inventory, dated October 29, 1874 and sworn October 31, lists an account for $2.40 against B. Roberts as guardian of Luella Roberts in a sequence of accounts against guardians. This independently corroborates the documented Bennett Roberts guardianship. It identifies the guardian's account, not a debt personally incurred by Louella, an inheritance payment, or the date or nature of services.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-brining-1878-final-settlement-account",
+      "personId": "louella_roberts_prather",
+      "event": "William Brining final estate settlement — Luella Roberts account",
+      "sourceKeys": [
+        "fs:ark:3:1:3QS7-99L9-BVQ7",
+        "fs:ark:3:1:3QS7-99L9-BVWV"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99L9-BVQ7",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "The second and final settlement of William H. Brining, administrator of William Brining, classifies the $2.40 Luella Roberts account among claims deemed worthless; the aggregate claims were sold for $4.76. The settlement was sworn May 30, filed June 3 and approved August 5, 1878. Read together with the 1874 inventory, this is retrospective accounting, not her guardianship settlement, discharge, or an inheritance payment.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
   "tasks": [
@@ -5148,8 +5178,8 @@
       "personId": "L22G-VWL",
       "atlas_id": "louella_roberts_prather",
       "research_status": "open-neither-A-nor-B",
-      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added. December 21 all 12 attachments indexed, original 1871 index, 1893 county and 1920 death scans privately preserved, state marriage return re-examined. No new parentage or audit closure. December 22: original 1870 census p7, household 40, line17 strongly identifies Luella in Bennett's household, domestic, age 16. No direct maternity or new graph assertion; cemetery photo comparison completed prior day. December 22: original 95-page Bennett estate packet 88072 privately preserved; corroborates household differentiation and Baruch's continued role as guardian for Bennett's children; no identifiable Louella ward discharge or payment.",
-      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–830 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations. 1860 exact Arnald Clay/Missouri, Louisa Roberts and surname-only child age (1853–57), exact Pond Clay; 1870 Louella Roberts and surname-only age (1853–57) completed, original 1870 retained. Do not repeat. Bennett estate CF18-32, C41870 box121 folder9, full 95-page PDF screened, key pages enlarged; do not repeat.",
+      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added. December 21 all 12 attachments indexed, original 1871 index, 1893 county and 1920 death scans privately preserved, state marriage return re-examined. No new parentage or audit closure. December 22: original 1870 census p7, household 40, line17 strongly identifies Luella in Bennett's household, domestic, age 16. No direct maternity or new graph assertion; cemetery photo comparison completed prior day. December 22: original 95-page Bennett estate packet 88072 privately preserved; corroborates household differentiation and Baruch's continued role as guardian for Bennett's children; no identifiable Louella ward discharge or payment. December 22: Separate 1874 William Brining estate inventory p16 expressly lists B. Roberts as guardian of Luella Roberts in a $2.40 account, traced to the 1878 final settlement list of claims deemed worthless. Not a final ward account or payment.",
+      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–830 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations. 1860 exact Arnald Clay/Missouri, Louisa Roberts and surname-only child age (1853–57), exact Pond Clay; 1870 Louella Roberts and surname-only age (1853–57) completed, original 1870 retained. Do not repeat. Bennett estate CF18-32, C41870 box121 folder9, full 95-page PDF screened, key pages enlarged; do not repeat. William Brining estate index 88664 native packet and relevant 1874 inventory pages acquired; original 1878 vol G pp80–83 examined. No repeat of these entries or generic collateral probate chase.",
       "next": "Distinct new free access to C257/C332 or actual Louella guardianship discharge, 1860 household, or March 1894 original obituary; actual permitted gallery previews, Story and separate installed iPhone verification. No fees, outreach or tree mutation.",
       "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
     }
