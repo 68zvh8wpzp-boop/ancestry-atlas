@@ -4113,6 +4113,36 @@
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "In the household of Bennett Roberts, who was appointed her guardian in 1867, a sixteen-year-old Missouri-born girl appears under the name best read as Luella Roberts, occupation Domestic. The index misreads the first name as Suella. Her age differs by about one year from the January 1855 gravestone date. Her name, residence, age, and especially the separately documented guardian make the identification strongly supported. The household includes Bennett, Melvina, Sina [or Lina], Lucy and John. The 1870 census does not state household relationships; it does not identify Louella's mother or prove biological kinship to Bennett. Original manuscript examined and privately retained; no public binary.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-dennis-roberts-1855-newspaper-administrator-notice",
+      "personId": "louella_roberts_prather",
+      "event": "Dennis Roberts estate administration newspaper notice",
+      "sourceKeys": [
+        "mdh:libertytrib:121387",
+        "liberty-weekly-tribune:1855-12-14:p2:c7"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://mdh.contentdm.oclc.org/digital/collection/libertytrib/id/121387/rec/1",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Truman Pond announced letters of administration for the estate of deceased Dennis Roberts obtained from the clerk of the Clay County Court in vacation on December 7, 1855. The notice requested payment of debts and presentation of authenticated claims. This is a legal estate notice, not an obituary. It corroborates the same-day sworn heir affidavit, but does not state the death date or name the widow or child. Original PDF privately retained. No public binary.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-dennis-roberts-1860-newspaper-administrator-notice",
+      "personId": "louella_roberts_prather",
+      "event": "Dennis Roberts estate administration newspaper notice",
+      "sourceKeys": [
+        "mdh:libertytrib:139717",
+        "liberty-weekly-tribune:1860-07-06:p3:c1"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://mdh.contentdm.oclc.org/digital/collection/libertytrib/id/139717/rec/1",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "William H. Arnold announced letters of administration on the estate of deceased Dennis Roberts obtained from the judge of the Clay County Probate Court, dated July 2, 1860. The notice calls for authenticated claims and corroborates Arnold's same-day sworn heir affidavit. It establishes estate administration, not appointment as guardian of Luella's person, biological maternity, or the relationship between William H. Arnold and Henry Arnald. Original PDF privately retained. No public binary.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
   "tasks": [
