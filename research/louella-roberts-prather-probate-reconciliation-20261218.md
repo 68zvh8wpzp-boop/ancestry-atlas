@@ -188,3 +188,23 @@ Original manuscript image privately preserved and reviewed at readable resolutio
 **Marker comparison:** [Find a Grave memorial 62326237](https://www.findagrave.com/memorial/62326237/louella_e-prather), two distinctly photographed views of the same monument, photo [36281479](https://www.findagrave.com/memorial/62326237/louella_e-prather#view-photo=36281479) Family Huntress 29 Nov 2010 and [303496972](https://www.findagrave.com/memorial/62326237/louella_e-prather#view-photo=303496972) Anonymous 14 Sep 2024, both examined and original-size files retained privately. Compare with 2015 BillionGraves watermarked original already held. Engraved LOU E. / PRATHER / BORN / JAN. 28, 1855 / DIED / MAR. 2, 1894; base PRATHER. Punctuation uncertain. Same monument, distinct exposures, not separate civil proof. Find a Grave contributed marriage 1870 is contradicted by original 17 Jan 1871 marriage register. No images republished.
 
 **Relationship provenance:** on 6 Aug 2016 Lou Roberds 93KL-TQ7 was merged into Louella L22G-VWL; shared spouse John, survivor already had parents Dennis and Rebecca and six children, deleted profile only spouse and abbreviated name. March 18 merge with KJ5S-KBZ is logged, no analysis link shown. Grover added 16 Feb 2019; cited 1900 census supports sibling status but is not direct maternity proof. Exact Grover / Grover C Prather 1883–1887 Missouri birthplace index queries each returned one known census; 1910 index roomer age25 in Excelsior Springs, same parents’ reported birthplaces, no parent names. No graph, biography or FamilySearch edits.
+
+
+## louella-1870-bennett-roberts-census — 22 December 2026
+
+1870 U.S. census, Clay County, Missouri, Gallatin Township, Liberty post office, p. 7 (stamped 685), dwelling 40, family 40, manuscript lines 12–17, enumerated 12 July 1870. NARA M593 roll 770, DGS 004273245, image 83/408. Index M4DT-HX4 (Suella Roberts). [Original manuscript](https://www.familysearch.org/ark:/61903/3:1:S3HY-DCYS-SRN); [index Suella Roberts](https://www.familysearch.org/ark:/61903/1:1:M4DT-HX4). In the household of Bennett Roberts, who was appointed her guardian in 1867, a sixteen-year-old Missouri-born girl appears under the name best read as Luella Roberts, occupation Domestic. The index misreads the first name as Suella. Her age differs by about one year from the January 1855 gravestone date. Her name, residence, age, and especially the separately documented guardian make the identification strongly supported. The household includes Bennett, Melvina, Sina [or Lina], Lucy and John. The 1870 census does not state household relationships; it does not identify Louella's mother or prove biological kinship to Bennett.
+
+Original: Roberts Bennett | 30 | [M by ditto] | [W by ditto] | Farmer | [blank] | 400 | Mo. | [citizen mark]  
+Translation: Bennett Roberts, 30, white male, farmer, $400 personal property, Missouri-born; eligible voter column marked.  
+Original: Melvina | 23 | F | [W] | Keeping House | [Mo.]  
+Translation: Melvina, 23, white female, keeping house, born Missouri.  
+Original: Sina [or Lina; uncertain] | 6 | [F] | [W] | [Mo.]  
+Translation: Sina (name uncertain), six-year-old Missouri-born white girl.  
+Original: Lucy | 4 | [F] | [W] | [Mo.]  
+Translation: Lucy, four-year-old Missouri-born white girl.  
+Original: John | 1 | M | [W] | [Mo.]  
+Translation: John, one-year-old Missouri-born white boy.  
+Original: Luella [best reading] | 16 | F | [W] | Domestic | [Mo.]  
+Translation: Luella, 16, white female, born Missouri, occupation domestic. Her surname is implied by the household entry; no relationship column exists.
+
+Original native-resolution census scan downloaded and examined on December 22, 2026, after the December 21 index discovery. Relevant household rows transcribed; ditto marks expanded in brackets and blank fields omitted except property where noted. FamilySearch index gives line 13; manuscript printed row is 17. Scan privately retained, not publicly republished.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -4097,6 +4097,22 @@
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "Clay's household included his wife Pearl and two young men, Grover and Roy, each recorded as Clay's brother. Grover, age 15, born January 1885 in Missouri to parents born Kentucky and Missouri, was attending school. This supports the possibility of a seventh child of John and Louella; the census does not name Grover's parents or distinguish full from half/step siblings. Roy's reported January 1882 birth differs from the later 1883 date. The 1900 census postdates Louella's death. Original examined and privately retained, no binary publication.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "louella-1870-bennett-roberts-census",
+      "personId": "louella_roberts_prather",
+      "event": "1870 pre-marriage residence and guardian household",
+      "sourceKeys": [
+        "dgs:4273245:83",
+        "familysearch-ark:S3HY-DCYS-SRN",
+        "familysearch-ark:M4DT-HX4"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DCYS-SRN",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "In the household of Bennett Roberts, who was appointed her guardian in 1867, a sixteen-year-old Missouri-born girl appears under the name best read as Luella Roberts, occupation Domestic. The index misreads the first name as Suella. Her age differs by about one year from the January 1855 gravestone date. Her name, residence, age, and especially the separately documented guardian make the identification strongly supported. The household includes Bennett, Melvina, Sina [or Lina], Lucy and John. The 1870 census does not state household relationships; it does not identify Louella's mother or prove biological kinship to Bennett. Original manuscript examined and privately retained; no public binary.",
+      "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
     }
   ],
   "tasks": [
@@ -5083,13 +5099,13 @@
       ]
     },
     "louella_roberts_prather_reconciliation_20261218": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "personId": "L22G-VWL",
       "atlas_id": "louella_roberts_prather",
       "research_status": "open-neither-A-nor-B",
-      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added. December 21 all 12 attachments indexed, original 1871 index, 1893 county and 1920 death scans privately preserved, state marriage return re-examined. No new parentage or audit closure.",
-      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations.",
-      "next": "Target C257/C332 or loose files; confirm Rebecca/Arnold identity and wife-death clue; external grave-photo comparison, readable gallery and iPhone verification. No fees or tree mutation.",
+      "note": "Separate from historical Webb active_person; current shared handoff identifies this Louella audit. Original evidence confirms Dennis father; Rebecca maternity strongly supported but not directly stated. Private files and copyrighted marker photo not uploaded; Atlas display and FamilySearch per-attachment audit remain open. Recovered original guardianship packet and index source locators reconciled December 20; no actual public binary added. December 21 all 12 attachments indexed, original 1871 index, 1893 county and 1920 death scans privately preserved, state marriage return re-examined. No new parentage or audit closure. December 22: original 1870 census p7, household 40, line17 strongly identifies Luella in Bennett's household, domestic, age 16. No direct maternity or new graph assertion; cemetery photo comparison completed prior day.",
+      "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–753 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations. 1860 exact Arnald Clay/Missouri, Louisa Roberts and surname-only child age (1853–57), exact Pond Clay; 1870 Louella Roberts and surname-only age (1853–57) completed, original 1870 retained. Do not repeat.",
+      "next": "Genuinely new C257/C332 access route or targeted maiden-name/candidate grandmother 1860 household original if materially distinct; actual permitted gallery previews, Story and separate iPhone verification. No fees, outreach or tree mutation.",
       "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
     }
   }
