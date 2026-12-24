@@ -955,6 +955,7 @@ window.addEventListener('error',function(e){
 </div>
 
 <script src="atlas-canonical-family-data.js?v=20261214-prather-census-v2&amp;grace=20261213-census-documents-v2&amp;prather=20261218-john-gallery&amp;louella=20261222-louella-brining-account"></script>
+<script src="atlas-louella-private-media-20261224.js?v=20261224-louella-private-media"></script>
 <script>
 // Ancestry Atlas v1.8.9 — evidence-sync update; research corrections preserve uncertainty. Research corrections preserve uncertainty; no unsupported lineage was promoted.
 const DATA = window.AtlasCanonicalGraph.read();
@@ -1341,6 +1342,7 @@ function renderPortrait(n){
 }
 function evidenceHasMedia(e){
   const candidate=e?.thumb||((e?.kind==='document'&&evidenceHasPdf(e))?'':e?.full||'');
+  if(e?.privateLocal && /^blob:/.test(candidate))return true;
   return /^data:image\/(?:jpeg|png|webp|gif);base64,/i.test(candidate) || /\.(?:jpe?g|png|gif|webp|svg)(?:[?#]|$)/i.test(candidate);
 }
 function evidenceHasPdf(e){
@@ -1364,7 +1366,8 @@ function renderEvidence(n){
   sourceWrap.replaceChildren();
   sourceLabel.style.display='none';
   // All person-page documents use one live, ID-keyed artifact projection.
-  const ev=window.AtlasArtifactIndex?.forPerson(n.id) || n.evidence || [];
+  const canonicalEv=window.AtlasArtifactIndex?.forPerson(n.id) || n.evidence || [];
+  const ev=n.id==='louella_roberts_prather'?[...canonicalEv,...(window.AtlasLouellaPrivate?.media()||[])]:canonicalEv;
   const ammonPreviewByTitle={
     'Bringing Mom and Dad Home':'assets/ammon-docs-preview/bringing-mom-and-dad-home-page-1.jpg',
     'Letters from Grandma Brenay':'assets/ammon-docs-preview/letters-from-grandma-brenay-page-1.jpg'
@@ -1386,6 +1389,7 @@ function renderEvidence(n){
   const documents=ev.filter(e=>!evidenceIsImage(e)&&evidenceHasReadablePreview(e)).sort((a,b)=>galleryRank(a)-galleryRank(b));
   const recordLeads=ev.filter(e=>!evidenceIsImage(e)&&!documents.includes(e));
   wrap.innerHTML='';
+  window.AtlasLouellaPrivate?.mount(wrap,n,()=>renderEvidence(n));
   const addGroup=(label,list,kind)=>{
     if(!list.length)return;
     const title=document.createElement('div');
@@ -1426,11 +1430,17 @@ function renderEvidence(n){
       strip.appendChild(b);
     });
     wrap.appendChild(strip);
+    if(n.id==='louella_roberts_prather' && list.length>2 && (kind==='documents'||kind==='photos')){
+      const toggle=document.createElement('button');toggle.type='button';toggle.textContent='Show all '+list.length+' '+kind;
+      toggle.style.cssText='border:1px solid #35516a;border-radius:7px;background:#163444;color:#eaf2f8;padding:8px 12px;margin:3px 0 8px;font-size:12px';
+      let expanded=false;toggle.onclick=()=>{expanded=!expanded;strip.style.flexWrap=expanded?'wrap':'';strip.style.overflowX=expanded?'visible':'';toggle.textContent=expanded?'Return to swipe view':'Show all '+list.length+' '+kind;};
+      wrap.append(toggle);
+    }
   };
   if(!documents.length && !photos.length){
     const noMedia=document.createElement('p');
     noMedia.className='evidence-empty';
-    noMedia.textContent='No actual image files have been saved for this person yet. Source references are listed separately below.';
+    noMedia.textContent=n.id==='louella_roberts_prather'?'Saved document and photo originals are in the private collection. Load it on this device to see the actual images.':'No actual image files have been saved for this person yet. Source references are listed separately below.';
     wrap.appendChild(noMedia);
   }
   addGroup('DOCUMENTS ('+documents.length+')',documents,'documents');
@@ -3303,7 +3313,7 @@ window.__EDWARD_JR_BIOGRAPHY={version:'20261017-jr-full-biography-1',wordCount:l
 <script src="atlas-2d-family.js?v=20261124-identity-guard-v2"></script>
 <script src="atlas-family-portrait-ui-20261123.js?v=20261124-portrait-contain-v1"></script>
 <script src="atlas-artifact-index-20261124.js?v=20261128-sync-t8"></script>
-<script src="atlas-four-doors-20261123.js?v=20261214-prather-census-v2&amp;reader=20261222-louella-brining-account"></script>
+<script src="atlas-four-doors-20261123.js?v=20261214-prather-census-v2&amp;reader=20261224-louella-private-media"></script>
 <script id="aa-reader-init">
 (function(){
  if(!document.documentElement.classList.contains("aa-reader")){
