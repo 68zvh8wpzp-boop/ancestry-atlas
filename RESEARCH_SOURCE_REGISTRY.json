@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -4203,6 +4203,30 @@
       "researchDetailStatus": "original-not-examined-physical-retrieval",
       "note": "Nine cross-index entries in Clay County Archives Master Index (PDF pp6577, 6929, 6940, 6945, 9107, 9115) name John S. Prather, Dennis Roberts, Lou Roberts, Louella E. Roberts, Louisa Jane Roberts, Rebecca Roberts, Margaret E. Woods, Mary A. Woods and Vessie May Woods. One file AF-2955 dated 1900-01-12, Circuit Court Cases, division Affidavit, notes Genealogy, Main Floor East Room file cabinet 19 drawer A, Hollinger box 0, file 2955; no circuit clerk case/book number. Index preserved, original unread. Missouri Judicial Records contains Roberts, Lou, Clay, 1899–1901 all subjects and keyword AF-2955 both returned zero. Archive provides on-site access or paid scans. High priority physical retrieval; no proof of affidavit contents, identity, Woods relationships or biological maternity; no request or expense authorized.",
       "evidence": "github:research/louella-roberts-prather-probate-reconciliation-20261218.md"
+    },
+    {
+      "id": "dennis-roberts-rebecca-pond-1854-marriage",
+      "personId": "MPXG-DJZ",
+      "relatedPersonIds": [
+        "9QVC-235",
+        "louella_roberts_prather"
+      ],
+      "event": "Clay County marriage return and derivative indexes",
+      "sourceKeys": [
+        "fs:ark:3:1:3QS7-L9CT-54CQ",
+        "fs:ark:3:1:3QS7-99CT-5DV1",
+        "fs:ark:3:1:3QS7-89CT-5D7D",
+        "fs:ark:1:1:V2DG-FM8",
+        "fs:ark:1:1:WP4H-W5T2",
+        "fs:ark:1:1:WP4Z-H1MM",
+        "fs:ark:1:1:WPCM-19MM"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-54CQ",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "One event, not four independent marriage records. Clay County book B p241, DGS 007424485, image 341/753, film 955303; justice of peace David S. Rogers certified Dennis Roberts and Rebecca Pond married Jan 12 1854 and filed Apr 17 1854. WPCM-19MM incorrectly indexes the bride as Penel. DGS 007425241 image 68/351 book B p23 groom index and image 243/351 p32 no. 890 typed chronological abstract both confirm Pond. Legacy index V2DG-FM8 refers to same DGS 007424485. Original register and two derivative scans privately retained. No age, birth, parents or child directly stated; no new graph edge.",
+      "evidence": "github:research/dennis-roberts-person-page-tranche-01-20261224.md"
     }
   ],
   "tasks": [
@@ -5197,6 +5221,16 @@
       "noRepeat": "Dennis CF7-28 DGS 7632860 group images 281–335 first-pass complete; Moses 7632843 group 529–645 preliminarily screened; guardian 7632327 item 5 images 679–830 preliminarily screened. No whole-record-set negative. Original guardianship packet CF12-63 C41831 box82 folder13 all 32 pages visually reviewed; index DGS 7632426 frames 110–113 and 200 original scans examined. Separate recorded Arnold settlement and Bennett bond are duplicate event representations. 1860 exact Arnald Clay/Missouri, Louisa Roberts and surname-only child age (1853–57), exact Pond Clay; 1870 Louella Roberts and surname-only age (1853–57) completed, original 1870 retained. Do not repeat. Bennett estate CF18-32, C41870 box121 folder9, full 95-page PDF screened, key pages enlarged; do not repeat. William Brining estate index 88664 native packet and relevant 1874 inventory pages acquired; original 1878 vol G pp80–83 examined. No repeat of these entries or generic collateral probate chase. AF-2955 complete master-index cross-references and MSA two targeted queries examined. Reuse retained county index; no re-download or broad surname sweep, no repeat Arnold candidate census/Rebecca statewide or Louella/Louisa 1860 index queries.",
       "next": "Prioritize AF-2955 physical/archive copy only with authorization; distinct new access to C257/C332 or actual discharge/1860 household/March 1894 obituary only if new concrete lead. No ongoing speculative census sweeps. Gallery previews/Story/installed iPhone remain unverified; no fees, outreach, or tree mutation.",
       "reportedAuditCount": "16/82 (19.5%); not incremented by this batch."
+    },
+    "dennis_roberts_person_page_20261224": {
+      "date": "2026-12-24",
+      "personId": "MPXG-DJZ",
+      "atlasCandidate": "dennis_roberts_clay_mo_candidate",
+      "status": "active-neither-A-nor-B-off-graph",
+      "personPage": "Four marriage attachments, one event; zero Memories and Collaborate. All three image-backed records retained privately. Marriage return confirms Pond, not Penel. Legacy extraction same film.",
+      "noRepeat": "Reuse CF7-28 evidence, Moses 1861 will, estate newspaper notices and AF-2955 county index already examined in Louella audit; 1860 Dennis candidate conflicts with death in 1855. No re-download or repeat original review.",
+      "next": "Find a distinct 1850 census candidate with Moses Roberts or nearby Clay County families and reconcile age/birthplace; stage source-grade direct-line Atlas placement, without altering denominator or graph in this source-only tranche. Technical media previews, Story and installed iPhone remain open.",
+      "tally": "16/82 (19.5%); Louella research B parked, technical audit remains open; Dennis not yet closed."
     }
   }
 }
