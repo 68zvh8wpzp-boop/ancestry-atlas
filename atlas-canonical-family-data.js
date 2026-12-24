@@ -981,6 +981,178 @@ function validate(){
  Object.assign(census,{thumb:"assets/john-s-prather/1900-census-original.jpg",full:"assets/john-s-prather/1900-census-original.jpg",originalAsset:"assets/john-s-prather/1900-census-original.jpg",previewStatus:"available"});
  Object.assign(certificate,{thumb:"assets/john-s-prather/1914-death-certificate-preview.jpg",full:"assets/john-s-prather/1914-death-certificate-preview.jpg",originalAsset:certificate.sourcePage,previewStatus:"available"});
 }
+/* 2026-12-24 Dennis Roberts: source-reviewed direct father placement. */
+DATA.nodes.push({
+  "id": "dennis_roberts",
+  "name": "Dennis Roberts",
+  "years": "c. 1826–27–1855",
+  "place": "Missouri → Liberty Township, Clay County, Missouri",
+  "branch": "Hill / Prather",
+  "confidence": "strong",
+  "note": "Missouri-born farmer, aged 23 in the 1850 census in the household of Moses and Jane Roberts. Married Rebecca Pond on 12 January 1854. Medical and funeral accounts indicate probable death 9–10 October 1855; exact date, place and cause are unverified. Probate identifies daughter Louisa Jane, also called Luella, later Louella Roberts Prather; Moses Roberts's 1861 will names Dennis as his deceased son. Jane's maternity is not established.",
+  "x": 3.25,
+  "y": 5.15,
+  "z": -4.5,
+  "evidence": [
+    {
+      "kind": "source",
+      "title": "1850 census — Dennis Roberts in Moses Roberts's household",
+      "date": "19 August 1850",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6Q9Q-JC9",
+      "sourceReference": "1850 U.S. census, Liberty township, Clay County, Missouri, p62 (stamped 312), dwelling/family 156, lines 12–20; NARA M432 roll 396; DGS 004200556, image 25/182.",
+      "summary": "Dennis, 23, farmer, born Missouri. Moses and Jane Roberts were both 51; Bennett Roberts was 21. The census does not record relationships. $2,000 real estate is Moses's entry, not Dennis's.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected manuscript fields (lines 12–15): Moses Roberts | 51 | M | Farmer | 2000 | N.C.; Jane Roberts | 51 | F | N.C.; Dennis Roberts | 23 | M | Farmer | Mo.; Bennett Roberts | 21 | M | Farmer | Mo.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Marriage return — Dennis Roberts and Rebecca Pond",
+      "date": "12 January 1854",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-54CQ",
+      "sourceReference": "Clay County marriage register Book B, p241, DGS 007424485 image 341/753, third entry on right page; certified and filed 17 April 1854.",
+      "summary": "David S. Rogers, justice of the peace, certified the marriage. The original reads Rebecca Pond, not the mistranscribed Penel. Two derivative county aids give the same marriage, not additional events.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected original: I David S Rogers a justice of the peace within and for the County of Clay in the State of Missouri do hereby certify that Dennis Roberts and Rebecca Pond was by me lawfully married on the 12th day of January 1854 given under my hand this 17th day of April 1854.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Widow's renunciation of estate administration",
+      "date": "4 December 1855",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9Z7-H",
+      "sourceReference": "Clay County probate CF7-28, DGS 007632860, image 287.",
+      "summary": "Rebecca Roberts relinquished administration of her deceased husband's estate. Establishes Dennis was dead by this date.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: widow Rebecca Roberts renounces administration of Dennis Roberts's estate.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Medical claim — visits in October 1855",
+      "date": "3–9 October 1855",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9ZH-R",
+      "sourceReference": "Clay County probate CF7-28, DGS 007632860, image 298; Long & Hunn account.",
+      "summary": "Medical visits and medication on October 3, 6, 7, 8 and 9; claim $30. Together with the October 10 funeral account, suggests death about October 9–10. Cause and precise date unrecorded.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: Oct 3, 6, 7, 8, 9, 1855; Long & Hunn; $30.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Funeral expense account",
+      "date": "10 October 1855",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9Z8-8",
+      "sourceReference": "Clay County probate CF7-28, DGS 007632860, image 324.",
+      "summary": "Funeral expenses dated October 10, 1855. Not a death certificate, burial register or proof of exact death date.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: expenses dated October 10, 1855.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Sworn heir affidavit — widow and daughter",
+      "date": "7 December 1855",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L9ZW-6",
+      "sourceReference": "Clay County probate CF7-28, box 45 file 2, DGS 007632860 image 283.",
+      "summary": "Truman T. Pond named widow Rebecca Roberts and one daughter Louisa Jane Roberts. Both lived in Clay County. Explicit father-daughter evidence; no direct statement of biological maternity.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: widow Rebecca Roberts; one child Louisa Jane Roberts, daughter of Dennis Roberts.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Liberty Weekly Tribune — estate notice",
+      "date": "14 December 1855",
+      "sourceLevel": "original",
+      "sourcePage": "https://mdh.contentdm.oclc.org/digital/collection/libertytrib/id/121387/rec/1",
+      "sourceReference": "Liberty Weekly Tribune, 14 December 1855, Missouri Digital Heritage item 121387.",
+      "summary": "Notice concerning letters of administration dated December 7. A legal notice, not an obituary.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: estate of Dennis Roberts; letters dated 7 December 1855.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Second heir affidavit — Rebecca now Arnold",
+      "date": "2 July 1860",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89L9-YNDQ",
+      "sourceReference": "Clay County recorded probate affidavit, 2 July 1860; related original case-file image 312, CF7-28, DGS 007632860.",
+      "summary": "William H. Arnold identifies Dennis's widow, Rebecca, now Arnold, and one daughter Louisa Jane. Corroborates the earlier affidavit.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: Rebecca Roberts now Arnold; daughter Louisa Jane Roberts.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Liberty Weekly Tribune — administration notice",
+      "date": "6 July 1860",
+      "sourceLevel": "original",
+      "sourcePage": "https://mdh.contentdm.oclc.org/digital/collection/libertytrib/id/139717/rec/1",
+      "sourceReference": "Liberty Weekly Tribune, 6 July 1860, Missouri Digital Heritage item 139717.",
+      "summary": "Confirms July 2 letters of administration to William H. Arnold; no guardianship appointment or maternity stated.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: letters of administration, estate of Dennis Roberts, 2 July 1860, William H. Arnold.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Moses Roberts's will — deceased son Dennis",
+      "date": "1861",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DR-X",
+      "sourceReference": "Clay County probate, Moses Roberts will, DGS 007632843 image 534.",
+      "summary": "Explicitly names deceased son Dennis and granddaughter Louisa. The 1850 co-residence supports identity; the will supplies the paternal relationship. No claim that Jane is Dennis's mother.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: deceased son Dennis Roberts and granddaughter Louisa.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Final estate account — Luella Roberts",
+      "date": "1864",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L967-V",
+      "sourceReference": "Clay County probate CF7-28, DGS 007632860 images 321–322.",
+      "summary": "Names Luella Roberts as Dennis's minor child and documents $50 for clothing and education. The name variant links the child in the 1855 and 1860 affidavits to Louella Roberts Prather.",
+      "place": "Clay County, Missouri",
+      "transcription": "Selected information: Luella Roberts, minor child of Dennis Roberts; $50 for education and clothing.",
+      "provenance": "Original examined and preserved privately; selected fields and source link, no scan republished.",
+      "previewStatus": "source-link-only"
+    }
+  ],
+  "biography": "Dennis Roberts belonged to a Missouri farming household recorded in Liberty Township, Clay County, in 1850. His own entry gives his age as twenty-three, his occupation as farmer and his birthplace as Missouri. That places his birth approximately in 1826 or 1827, although a census age is not a birth certificate. There is no established date or county of birth. He lived in the same dwelling as Moses Roberts, a fifty-one-year-old farmer born in North Carolina, Jane Roberts, also fifty-one and born in North Carolina, Bennett Roberts, aged twenty-one, and several younger members of the household. Moses reported real estate worth $2,000. The property value belongs to Moses, not to Dennis, and the census did not state how the residents were related.\n\nThe record of Dennis's marriage is more precise. On 12 January 1854 he and Rebecca Pond were married in Clay County by David S. Rogers, a justice of the peace. Rogers certified the marriage on 17 April, and it was filed that day. The surviving register gives Rebecca's surname as Pond. The couple's marriage was brief. Their daughter, later known as Louella Roberts Prather, was born in 1855 according to the dates on her gravestone; the birth date has not been independently established in a civil register.\n\nDennis was receiving medical care in early October 1855. A bill submitted by Long & Hunn to his estate lists visits and medicines on October 3, 6, 7, 8 and 9 and amounts to thirty dollars. A funeral account records expenses on October 10. Together the accounts strongly suggest that he died around October 9 or 10. The documents do not explain what illness he had, exactly when he died or where he was buried. He was probably still in his late twenties.\n\nOn 4 December 1855 Rebecca, already his widow, relinquished the right to administer the estate. On 7 December Truman T. Pond swore an affidavit identifying Rebecca Roberts and one child, Louisa Jane Roberts, as Dennis's widow and daughter. A notice published in the Liberty Weekly Tribune the following week also documented the opening of estate administration.\n\nThe estate remained unsettled for years. A second heir affidavit in July 1860 named Rebecca, then Arnold, and the daughter Louisa Jane. Another local newspaper notice announced letters of administration in the name of William H. Arnold. These were legal notices rather than obituaries. They are evidence of the continuing work of settling Dennis's estate, not accounts of the circumstances of his death.\n\nIn 1861 Moses Roberts made a will that specifically named his deceased son Dennis and granddaughter Louisa. This establishes a father-son relationship that the 1850 census alone could not establish. Jane Roberts's presence with Moses and Dennis is suggestive, but the available sources do not establish that Jane was Dennis's mother.\n\nDennis's final estate account in 1864 explicitly identified Luella Roberts as his minor child and recorded fifty dollars for her education and clothing. Her different recorded names are not evidence of different daughters: the 1855 and 1860 affidavits name one daughter, Louisa Jane, and the final account calls her Luella. Later guardianship, census and marriage records link that child to Louella Roberts Prather. The guardianship papers document a succession of guardians and expenses for the child's care. Rebecca is strongly supported as her mother by the marriage and estate evidence, but the documents do not expressly identify biological maternity.\n\nThe details of Dennis's life are unusually concentrated in a few early records and the extensive paperwork created after his death. The census, marriage, medical bills, funeral account, affidavits and will establish the outline of a young farmer's life and family, while the final settlement preserves an especially important connection with the daughter who survived him.",
+  "researchEvidence": [
+    {
+      "type": "person-record",
+      "url": "https://www.familysearch.org/en/tree/person/details/MPXG-DJZ",
+      "detail": "Historical off-graph candidate dennis_roberts_clay_mo_candidate resolved to MPXG-DJZ; four source rows describe one 1854 marriage. Original census, marriage, probate and estate notices are retained privately. 1850 age discrepancy with unsourced 1822–24 birth marked approximate. No mother added. No tree edits."
+    },
+    {
+      "type": "person-record",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LS-L967-V",
+      "detail": "1864 final account explicitly names Luella Roberts as minor child of Dennis; 1855 and 1860 affidavits, 1861 Moses will, 1867 guardianship and 1871 marriage establish the identity bridge. One direct child-to-father relationship is added; no other parent or collateral node promoted."
+    }
+  ]
+});
+DATA.edges.push({"a":"louella_roberts_prather","b":"dennis_roberts","confidence":"strong"});
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}

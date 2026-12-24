@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "atlas-canonical-family-data.js",
-  "revision": "2026-11-24 A456",
+  "revision": "2026-12-24 Dennis Roberts parentage",
   "nodes": [
     {
       "id": "abram_weldon_1838",
@@ -241,6 +241,14 @@
       "years": "1891–1969",
       "branch": "Ray / Denmark",
       "confidence": "confirmed",
+      "collateral": false
+    },
+    {
+      "id": "dennis_roberts",
+      "name": "Dennis Roberts",
+      "years": "c. 1826–27–1855",
+      "branch": "Hill / Prather",
+      "confidence": "strong",
       "collateral": false
     },
     {
@@ -1401,6 +1409,11 @@
     {
       "a": "levin_madsen",
       "b": "malene_mortens",
+      "confidence": "strong"
+    },
+    {
+      "a": "louella_roberts_prather",
+      "b": "dennis_roberts",
       "confidence": "strong"
     },
     {
