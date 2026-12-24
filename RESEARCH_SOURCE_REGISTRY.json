@@ -4227,6 +4227,26 @@
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "One event, not four independent marriage records. Clay County book B p241, DGS 007424485, image 341/753, film 955303; justice of peace David S. Rogers certified Dennis Roberts and Rebecca Pond married Jan 12 1854 and filed Apr 17 1854. WPCM-19MM incorrectly indexes the bride as Penel. DGS 007425241 image 68/351 book B p23 groom index and image 243/351 p32 no. 890 typed chronological abstract both confirm Pond. Legacy index V2DG-FM8 refers to same DGS 007424485. Original register and two derivative scans privately retained. No age, birth, parents or child directly stated; no new graph edge.",
       "evidence": "github:research/dennis-roberts-person-page-tranche-01-20261224.md"
+    },
+    {
+      "id": "dennis-roberts-moses-household-1850-census",
+      "personId": "MPXG-DJZ",
+      "relatedPersonIds": [
+        "louella_roberts_prather"
+      ],
+      "event": "1850 federal census, Moses Roberts household",
+      "sourceKeys": [
+        "fs:ark:3:1:S3HY-6Q9Q-JC9",
+        "fs:ark:1:1:MDZW-DPF",
+        "fs:ark:1:1:MDZW-DP6",
+        "dgs:4200556:item2:25"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6Q9Q-JC9",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "NARA M432 roll 396, FS film 443604, DGS 004200556 item 2 image 25/182, manuscript p62 stamped 312, Liberty Township, Clay County Missouri, 19 Aug 1850, dwelling/family 156, lines 12–20. Moses 51 and Jane 51 born NC; Dennis line 14 age 23 farmer born Missouri; Bennett 21 farmer, Elizabeth 14 and M L 14 twins, G W 16 farmer, Aba 14, Sarah 7 all Missouri. Moses's real estate $2000. Index reports Dennis line 17 but manuscript line 14. Census supports estimated 1827 birth (not exact), contradicting unsourced tree 1822–24; relationships not stated in census, father's 1861 will and later guardianship independently link family. Original privately retained. No relationship inferred from co-residence alone.",
+      "evidence": "github:research/dennis-roberts-person-page-tranche-01-20261224.md"
     }
   ],
   "tasks": [
@@ -5229,8 +5249,9 @@
       "status": "active-neither-A-nor-B-off-graph",
       "personPage": "Four marriage attachments, one event; zero Memories and Collaborate. All three image-backed records retained privately. Marriage return confirms Pond, not Penel. Legacy extraction same film.",
       "noRepeat": "Reuse CF7-28 evidence, Moses 1861 will, estate newspaper notices and AF-2955 county index already examined in Louella audit; 1860 Dennis candidate conflicts with death in 1855. No re-download or repeat original review.",
-      "next": "Find a distinct 1850 census candidate with Moses Roberts or nearby Clay County families and reconcile age/birthplace; stage source-grade direct-line Atlas placement, without altering denominator or graph in this source-only tranche. Technical media previews, Story and installed iPhone remain open.",
-      "tally": "16/82 (19.5%); Louella research B parked, technical audit remains open; Dennis not yet closed."
+      "next": "1850 census target resolved original. Reconcile exact Moses and Jane profile identities and Missouri birth estimate, distinguish 1860 namesake; then prioritize one distinct source for death interval or birth (not previously screened estate), and stage canonical placement with citations before closure. Technical media, Story and installed iPhone outstanding.",
+      "tally": "16/82 (19.5%); Louella research B parked, technical audit remains open; Dennis not yet closed.",
+      "census": "Original 1850 household, Dennis age 23 Missouri-born farmer in Moses/Jane household with Bennett; actual line 14, index 17. Do not repeat; estimate c1827 conflicts with unsourced c1823."
     }
   }
 }
