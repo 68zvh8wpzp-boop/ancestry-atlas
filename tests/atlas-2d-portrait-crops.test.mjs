@@ -21,8 +21,9 @@ async function images(){
 test("25 person-linked portraits with untouched family relationships",async()=>{
  const {portrait,data,layout,registry,main}=await images();
  assert.equal(Object.keys(portrait).length,25);
- assert.equal(data.nodes.length,122);
- assert.equal(data.edges.length,126);
+ assert.equal(data.nodes.length,123);
+ assert.equal(data.edges.length,127);
+ assert.ok(!('moses_roberts' in portrait),'No verified portrait of Moses; do not invent one');
  for(const id of Object.keys(portrait)){
   assert.ok(data.nodes.some(x=>x.id===id),id+" must be a known Atlas person");
   assert.ok(layout.positions.has(id),id+" must be plotted in connected Tree");
