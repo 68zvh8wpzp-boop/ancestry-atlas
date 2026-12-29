@@ -28,19 +28,19 @@ test("one canonical graph preserves all source-qualified people, links and unres
   const graph=canonicalGraph();
   assert.match(html,/const DATA = window\.AtlasCanonicalGraph\.read\(\)/);
   assert.ok(!html.includes('const DATA = {"nodes"'),"No second graph inside person UI");
-  assert.equal(graph.nodes.length,122);
-  assert.equal(graph.edges.length,126);
+  assert.equal(graph.nodes.length,123);
+  assert.equal(graph.edges.length,127);
   const ids=new Set(graph.nodes.map(n=>n.id));
   assert.equal(ids.size,graph.nodes.length);
   for(const id of [
-    "nannie_reed","thomas_prather","john_s_prather","louella_roberts_prather","dennis_roberts",
+    "nannie_reed","thomas_prather","john_s_prather","louella_roberts_prather","dennis_roberts","moses_roberts",
     "amelia_l_cotton","john_auene_1879","morten_pedersen_1771",
     "karen_hansdatter_1766","peder_mortensen_1784","brenay_esther","brenay_joan",
     "john_a_skinner_c1833","marian_lewis_skinner_c1838"
   ])assert.ok(ids.has(id),"canonical graph missing person: "+id);
   const edgeKeys=new Set(graph.edges.map(e=>e.a+"|"+e.b));
   for(const key of [
-    "grace_hill|nannie_reed","inez_karen|thomas_prather","louella_roberts_prather|dennis_roberts",
+    "grace_hill|nannie_reed","inez_karen|thomas_prather","louella_roberts_prather|dennis_roberts","dennis_roberts|moses_roberts",
     "jessie_irene_aurin|amelia_l_cotton","jessie_irene_aurin|john_auene_1879",
     "peder_mortensen_1806|morten_pedersen_1771",
     "peder_mortensen_1806|karen_hansdatter_1766",
@@ -51,7 +51,9 @@ test("one canonical graph preserves all source-qualified people, links and unres
     "richard_francis_skinner|marian_lewis_skinner_c1838"
   ])assert.ok(edgeKeys.has(key),"canonical relationship missing: "+key);
   assert.equal(graph.edges.filter(e=>e.a==="louella_roberts_prather").length,1,"Only Dennis is proved as Louella’s mapped parent");
-  assert.equal(graph.edges.filter(e=>e.a==="dennis_roberts").length,0,"No parent node added in this bounded placement");
+  assert.equal(graph.edges.filter(e=>e.a==="dennis_roberts").length,1,"Only Moses is proved as Dennis’s mapped parent");
+  assert.ok(edgeKeys.has("dennis_roberts|moses_roberts"),"Moses must be mapped as Dennis’s documented father");
+  assert.equal(graph.edges.filter(e=>e.a==="moses_roberts").length,0,"No parent of Moses proved");
   assert.ok(!edgeKeys.has("peder_mortensen_1806|mette_jorg"),"Danish skipped-generation link must remain rejected");
   assert.ok(graph.nodes.find(n=>n.id==="john_auene_1879").note.includes("not a proven alias"));
   assert.equal(graph.nodes.find(n=>n.id==="john_auene_1879").confidence,"strong","Retain main source's exact research grade without promoting identity equivalence");
@@ -131,11 +133,12 @@ test("searchable Atlas records include unlinked relatives and research candidate
   vm.runInNewContext(await read("atlas-2d-layout.js"),sandbox);
   const snap=sandbox.window.AtlasCanonicalGraph.read();
   const mapped=sandbox.window.Atlas2DLayout.create(snap,"you");
-  assert.equal(snap.nodes.length,122);
+  assert.equal(snap.nodes.length,123);
   // Corrected biological links disconnect unsupported candidate branches;
   // those people remain in search without appearing as established ancestors.
-  assert.equal(mapped.nodes.length,88);
+  assert.equal(mapped.nodes.length,89);
   assert.ok(mapped.positions.has("dennis_roberts"),"Dennis is mapped as Louella’s father");
+  assert.ok(mapped.positions.has("moses_roberts"),"Moses is mapped as Dennis’s father");
   const notOnMain=snap.nodes.filter(n=>!mapped.positions.has(n.id));
   assert.equal(notOnMain.length,34);
   assert.ok(notOnMain.some(n=>n.id==="elizabeth_webb"));

@@ -1153,6 +1153,348 @@ DATA.nodes.push({
   ]
 });
 DATA.edges.push({"a":"louella_roberts_prather","b":"dennis_roberts","confidence":"strong"});
+/* 2026-12-29 Moses Roberts: documented paternal relationship. */
+DATA.nodes.push({
+  "id": "moses_roberts",
+  "name": "Moses Roberts",
+  "years": "c. 1799–1861",
+  "place": "North Carolina → Clay County, Missouri",
+  "branch": "Hill / Prather",
+  "confidence": "strong",
+  "note": "North Carolina-born farmer documented in Clay County by a 14 November 1832 school-land patent. Wife Jane was named in a 20 March 1849 deed and the 1861 will. Father of Dennis, whose daughter Luisa he remembered in the will. Jane was explicitly Bennett’s mother; Dennis’s biological mother is unproved. Moses signed the will 16 February 1861 and it was proved 4 March 1861; exact birth and death dates, parents, burial and dwelling site unknown.",
+  "x": 3.25,
+  "y": 6.35,
+  "z": -4.5,
+  "evidence": [
+    {
+      "kind": "source",
+      "title": "Will — provision for Jane and Bennett",
+      "date": "16 February 1861",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9XT-P",
+      "sourceReference": "Clay County probate CF12-39 box 81 file 8; DGS 007632843 image 533",
+      "summary": "After debts, Jane receives a life interest in Moses’s residence farm and necessary animals/tools; Bennett is to live on and manage the farm with his mother, receiving surplus produce after supporting the family but not stock sales for his own use. Jane receives annual interest on cash. Bennett receives $100 for lifetime labor. Explicit mother relationship only for Bennett, not Dennis.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] In the name of God I Moses Roberts of the County [crossed out repeated county] of Clay and State of Missouri being of sound mind and memory and considering the uncertainty of life do therefore make ordain publish and declare this to be my last will and Testament ... (First) after all my lawfull debts are paid and discharged the residue of my Estate real and personal I give and bequeath and dispose of as follows to wit: (Second) I give [crossed out word] to my beloved wife Jane the farm on which I now live upon during her life time and what stock and farming utensels that she may think necessary to keep upon the farm and it is my wish that my son Bennett Roberts live and stay on the farm with his Mother and to manage said farm and all that is raised and made on the farm after supporting the family to go to the use of said Bennett Roberts but none of the stock to be disposed of for his use. Third) I also give and bequeath unto my beloved wife the interest of what money I may have on hand at my death to be paid to her at the end of every year by my Executors that I appoint. Fourth) I give and bequeath unto my son Bennett Roberts one hundred Dollars to be paid by my said Executors at my death for labour and and services done to me during my life time.\nTranslation: After debts, Jane receives a life interest in Moses’s residence farm and necessary animals/tools; Bennett is to live on and manage the farm with his mother, receiving surplus produce after supporting the family but not stock sales for his own use. Jane receives annual interest on cash. Bennett receives $100 for lifetime labor. Explicit mother relationship only for Bennett, not Dennis.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Will — legacy to Luisa and eight surviving children",
+      "date": "16 February 1861",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DR-X",
+      "sourceReference": "Clay County probate CF12-39 box 81 file 8; DGS 007632843 image 534",
+      "summary": "Luisa, deceased Dennis’s daughter, receives $25 conditional on guardian bond; eight surviving children split the residue after Jane dies: Nancy, Joseph, Paulina, Thomas, Bennett, Elizabeth, Mary D. (initial best reading), Susan A.; Thomas may use his existing residence tract until March 1, 1862. Thomas tract NW¼ SW¼ Sec8 T50 R32 is not necessarily the farm Moses occupied; no asserted homesite.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] Fifth) I give and bequeath to my Grand-daughter Luisa Roberts Daughter of my son Dennis Roberts Deceased Twenty five Dollars out of my Estate to be paid by my Executors by the Guardian of said heir giving bond and Security. Sixth) It is my wish and desire at the Death of my wife Jane that all of my Estate what I have not disposed of to be equally divided as follows to wit: to my Daughter Nancy Parther [Prather] wife of Baruch Parther one equal share and to my Son Joseph Roberts one equal Share and to my Daughter Paulina Davis wife of Daniel Davis one equal Share and to my Son Thomas Roberts one equal share and to my Son Bennett Roberts one equal Share over and above what I have given to him in my said will and to my Daughter Elizabeth Lopp wife of George W Lopp one share and to my Daughter Mary D Roberts one equal share and to my Daughter Susan A Roberts wife of Joseph A Roberts one equal share to be equally disposed of by my said Executors share and share alike. Seventh) I give and bequeath unto my Son Thomas Roberts the use and benefit of the place that he now is living upon this year or until the first day of March 1862 it being the North west Quarter of the South west Quarter of Section eight Township fifty and Range Thirty two and at the expiration of said time it [continued].\nTranslation: Luisa, deceased Dennis’s daughter, receives $25 conditional on guardian bond; eight surviving children split the residue after Jane dies: Nancy, Joseph, Paulina, Thomas, Bennett, Elizabeth, Mary D. (initial best reading), Susan A.; Thomas may use his existing residence tract until March 1, 1862. Thomas tract NW¼ SW¼ Sec8 T50 R32 is not necessarily the farm Moses occupied; no asserted homesite.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Will — signature and executors",
+      "date": "16 February 1861",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DP-Y",
+      "sourceReference": "Clay County probate CF12-39 box 81 file 8; DGS 007632843 image 535",
+      "summary": "After Thomas’s time expires, land to be sold and proceeds invested until division; after Jane dies, entire estate sold for heirs. Joseph Roberts and Andrew R. Murray nominated executors. Moses signed by mark on 16 Feb 1861 before three witnesses.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] [it] is my wish that my Executors dispose of said land to the best advantage and the proceeds to go to my Estate and loaned out at interest until a division of my Estate among the heirs that I have named in this my will (Eight) It is my wish and desire at the death of my wife that all of my Estate real and personal property be disposed of to the best advantage for my Estate and to the interest of the heirs named in this my will. I likewise I make constitute and appoint Joseph Roberts and Andrew R Murray to be my Executors of this my last will and Testament hereby revoking all former wills by me made. In witness whereof I have hereunto subscribed my name and affixed my seal this the 16th day of February in the year of our Lord one thousand Eight hundred and sixty one. Moses [his X mark] Roberts [seal]. The above written instrument was subscribed by the said Moses Roberts in our presence and acknowledged by him to each of us and he at the same time published and declared the above instrument to be his last will and Testament. Witnesses John Van Trees, Peter Higbee, Joseph [his X mark] Fugitt (spellings best reading).\nTranslation: After Thomas’s time expires, land to be sold and proceeds invested until division; after Jane dies, entire estate sold for heirs. Joseph Roberts and Andrew R. Murray nominated executors. Moses signed by mark on 16 Feb 1861 before three witnesses.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1830 census — probable household, age categories",
+      "date": "1830",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YB3-NNL",
+      "sourceReference": "Clay County US Census DGS 005155905 image 553",
+      "summary": "Clay County Missouri, p286, third named household “Moses Robards” (best reading). Free white males: 2 age 5–9, 2 age 10–14, 1 age 20–29; females: 1 under 5, 1 age 5–9, 1 age 20–29. No other marks in row. Same page Aron and Jonathan Robards, Susan and Arnet Roberts, but alphabetical order is not proof of proximity or relationships.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Clay County Missouri, p286, third named household “Moses Robards” (best reading). Free white males: 2 age 5–9, 2 age 10–14, 1 age 20–29; females: 1 under 5, 1 age 5–9, 1 age 20–29. No other marks in row. Same page Aron and Jonathan Robards, Susan and Arnet Roberts, but alphabetical order is not proof of proximity or relationships.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1830 census — probable household, continuation",
+      "date": "1830",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYB3-NZK",
+      "sourceReference": "Clay County US Census DGS 005155905 image 554",
+      "summary": "Continuation page 286: third row total 8; no marks for enslaved or free nonwhite persons; reconciles 8 free white persons counted on first page.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Continuation page 286: third row total 8; no marks for enslaved or free nonwhite persons; reconciles 8 free white persons counted on first page.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Missouri school-land patent — 1832",
+      "date": "1832-11-14",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.sos.mo.gov/images/archives/land/TSLP/VA/RG005_TSLP_VA_0122.pdf",
+      "sourceReference": "Office of Secretary of State, Township School Land Patents, Vol A p122 reel s00186, certificate 14",
+      "summary": "Certificate 14 records Moses Roberts paying $100 in full ($1.25/acre) for W½ NW¼ of section 16 T50 R32 in Clay County (80 acres). Governor John Miller grants title to Moses and heirs on Nov 14 1832. The tract matches the 1833 and 1839 tax listings, establishing chronology and a specific land purchase. Does not identify parents or prove a dwelling site.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] CERTIFICATE, No 14. THE STATE OF MISSOURI, To all to whom these Presents shall come—GREETING: Know Ye, That there has been deposited in the office of the Auditor of Public Accounts of the said state, a Certificate Number Fourteen of the Commissioner for the sale of the Township School Lands, in the county of Clay whereby it appears, that in pursuance of an act of the General Assembly of said State, entitled \"an act to provide for the sale of the Township School Lands,\" Moses Roberts became the purchaser of the West half of the North West quarter of Section Sixteen in Township Fifty of Range Thirty two containing Eighty Acres at the price of One dollars and twenty five cents per acre, (\"being land granted by the United States to the State of Missouri, for the use of the inhabitants of said township for the use of Schools,\") for the sum of One hundred dollars [blank] cents; which sum, it further appears, has been fully paid by the said Moses Roberts. NOW, in consideration of the premises, and in conformity with the provisions of the herein before recited act, the State of Missouri hath given and granted, and by these presents does give and grant unto the said Moses Roberts and to his heirs, the tract of land above described. To have and to hold the said tract, with the appurtenances, unto the said Moses Roberts and to his heirs and assigns forever. IN TESTIMONY WHEREOF, I, John Miller Governor of the State of Missouri, have caused these letters to be made Patent, and the Seal of the State to be hereunto affixed, by the Secretary of State. Given under my hand, at the City of Jefferson, the fourteenth day of November in the year of our Lord, one thousand eight hundred and thirty two and of the State of Missouri the twelfth. BY THE GOVERNOR, John Miller; E. Bancroft [best reading], AUDITOR OF PUBLIC ACCOUNTS; John C. Edwards, SECRETARY OF STATE.\nTranslation: Certificate 14 records Moses Roberts paying $100 in full ($1.25/acre) for W½ NW¼ of section 16 T50 R32 in Clay County (80 acres). Governor John Miller grants title to Moses and heirs on Nov 14 1832. The tract matches the 1833 and 1839 tax listings, establishing chronology and a specific land purchase. Does not identify parents or prove a dwelling site.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1833 tax ledger — owner columns (viewer capture)",
+      "date": "1833",
+      "sourceLevel": "viewer-capture",
+      "sourcePage": "https://fromthepage.com/missouristatearchives/county-tax-lists/clay-1833/display/33044460",
+      "sourceReference": "Missouri State Archives, County Tax Lists, Clay County 1833, MHS_Taxes_v11_Clay_1833_0307, page 19 of 36",
+      "summary": "Moses Roberts listed as owner and purchaser, 80 acres, west half of northwest quarter section 16, township 50 range 32, value 200. Same township/range but different section from 1849 deed. Does not establish residence on that particular tract, homestead coordinates, parentage, or a migration origin. Readable capture of archive facsimile, not native full page.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] Roberts Moses | Moses Roberts | 80 | [blank] | W 1/2 | NW | 16 | 50 | 32 | 200 (best reading of row). Adjacent Mary and Aaron Roberts entries do not establish kinship.\nTranslation: Moses Roberts listed as owner and purchaser, 80 acres, west half of northwest quarter section 16, township 50 range 32, value 200. Same township/range but different section from 1849 deed. Does not establish residence on that particular tract, homestead coordinates, parentage, or a migration origin.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1839 tax ledger — three tracts (viewer capture)",
+      "date": "1839",
+      "sourceLevel": "viewer-capture",
+      "sourcePage": "https://beta.fromthepage.com/missouristatearchives/county-tax-lists/clay-1839/display/33066415",
+      "sourceReference": "Missouri State Archives, County Tax Lists, Clay County 1839, MHS_Taxes_v12_Clay_1839_0864, page 35 of 55; manuscript pp864–865",
+      "summary": "200 total acres listed in 1839. Sec16 80-acre description matches 1833 tax assessment; confirms continuity of a specific tract. Tetherow original-owner name also occurs for Mary Roberts on 1833 archival transcript, but the exact Mary tract and any kinship or chain of conveyance remain unproved. No homesite, deeper farm research or parental conclusion. Readable viewer capture, not native full page.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: 200 total acres listed in 1839. Sec16 80-acre description matches 1833 tax assessment; confirms continuity of a specific tract. Tetherow original-owner name also occurs for Mary Roberts on 1833 archival transcript, but the exact Mary tract and any kinship or chain of conveyance remain unproved. No homesite, deeper farm research or parental conclusion. Readable viewer capture, not native full page.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1840 census — probable household, age categories",
+      "date": "1840",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBS-9THF",
+      "sourceReference": "Clay County US Census DGS 005154556 image 758",
+      "summary": "Clay County Missouri (left edge inscription), p26 first row Moses Roberts. Free white males: 1 under 5, 2 age 5–9, 1 age 10–14, 2 age 15–19, 1 age 30–39. Females: 1 under 5, 2 age 5–9, 1 age 10–14, 1 age 30–39. No entries in free nonwhite columns.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Clay County Missouri (left edge inscription), p26 first row Moses Roberts. Free white males: 1 under 5, 2 age 5–9, 1 age 10–14, 2 age 15–19, 1 age 30–39. Females: 1 under 5, 2 age 5–9, 1 age 10–14, 1 age 30–39. No entries in free nonwhite columns.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1840 census — probable household, continuation",
+      "date": "1840",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBS-9TPQ",
+      "sourceReference": "Clay County US Census DGS 005154556 image 759",
+      "summary": "Continuation for first row: 12 total persons and 4 engaged in agriculture; no marks in enslaved columns. Other columns unmarked for row.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Continuation for first row: 12 total persons and 4 engaged in agriculture; no marks in enslaved columns. Other columns unmarked for row.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Deed — Moses and Jane to Dennis Roberts",
+      "date": "1849-03-20",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR1-S3G1",
+      "sourceReference": "Clay County MO deed Book M pp430–431, DGS008319016 img262, film955268",
+      "summary": "Moses Roberts and Jane Roberts his wife of Clay County, convey to Dennis Roberts same county for $200, SE¼ NE¼ Sec7 and NW¼ NW¼ Sec8 T50 R32, 80 acres total, grantors mark signatures, filed 27 Mar 1852. No stated kinship; name/spouse/residence anchor. No home coordinates established.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Moses Roberts and Jane Roberts his wife of Clay County, convey to Dennis Roberts same county for $200, SE¼ NE¼ Sec7 and NW¼ NW¼ Sec8 T50 R32, 80 acres total, grantors mark signatures, filed 27 Mar 1852. No stated kinship; name/spouse/residence anchor. No home coordinates established.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Missouri school-land patent — 1849",
+      "date": "1849-11-17",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.sos.mo.gov/images/archives/land/TSLP/VF/RG005_TSLP_VF_0201.pdf",
+      "sourceReference": "Office of Secretary of State, Township School Land Patents, Vol F p201 reel s00188",
+      "summary": "Governor Austin A. King grants 120 acres to Moses Roberts on Nov 17 1849 for $150 fully paid ($1.25/acre): W½ NW¼ plus NE¼ NW¼ of Sec16 T50 R32. Includes precisely the 80-acre tract in the 1832 patent with a further 40 acres. Not a wholly new 120-acre purchase; reason for re-grant/overlap unproved. No family member individually named, no exact homesite.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] The State of Missouri. TO ALL TO WHOM THESE PRESENTS SHALL COME, Greeting: Know Ye, That there has been deposited in the Office of the REGISTER OF LANDS, of the said State, an abstract of the sale of TOWNSHIP SCHOOL LANDS in the County of Clay whereby it appears, that in pursuance of the several acts of the General Assembly of said State, providing for the sale of the Township School Lands, Moses Roberts became the purchaser of the west half of the Northwest quarter, and the Northeast quarter of the Northwest quarter of Section Sixteen in Township Fifty of Range Thirty two containing One hundred & twenty acres, at the price of One dollar and Twenty five cents per acre, (\"being land granted by the United States to the State of Missouri, for the use of the inhabitants of said Township, for the use of Schools,\") for the sum of One hundred & fifty dollars and [blank] cents; which sum, it further appears, has been fully paid by said Moses Roberts. Now, in Consideration of the Premises, and in conformity with the provisions of the hereinbefore recited acts, the State of Missouri hath GIVEN AND GRANTED, and by these presents DOTH GIVE AND GRANT, unto the said Moses Roberts and to [blank] heirs, the tract of land above described: TO HAVE AND TO HOLD, the said tract, with the appurtenances, unto the said Moses Roberts and to [blank] heirs and assigns forever. In Testimony Whereof, I, Austin A. King Governor of the State of Missouri, have caused these letters to be made PATENT, and the SEAL OF THE STATE to be hereunto affixed, by the Secretary of State. Given under my hand, at the City of Jefferson, this Seventeenth day of November in the year of our Lord, One Thousand Eight Hundred and forty nine. Austin A. King. BY THE GOVERNOR: Ephraim B. Ewing [best reading], Secretary of State.\nTranslation: Governor Austin A. King grants 120 acres to Moses Roberts on Nov 17 1849 for $150 fully paid ($1.25/acre): W½ NW¼ plus NE¼ NW¼ of Sec16 T50 R32. Includes precisely the 80-acre tract in the 1832 patent with a further 40 acres. Not a wholly new 120-acre purchase; reason for re-grant/overlap unproved. No family member individually named, no exact homesite.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1850 census — Roberts household",
+      "date": "1850-08-19",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6Q9Q-JC9",
+      "sourceReference": "US census Clay County Liberty Township, p62 stamped312, dwelling/family156, lines12–20, M432 roll396, FS443604, DGS004200556 item2 img25/182",
+      "summary": "Moses Roberts 51 M farmer $2,000 real estate NC; Jane 51 F NC; Dennis 23 M farmer MO; Bennett 21 M farmer MO; Elizabeth 14 and M L 14 female MO marked twins; G W 16 M farmer MO; Aba (tentative) 14 F MO; Sarah 7 F MO. Five younger persons school mark. Census gives no relationships.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Moses Roberts 51 M farmer $2,000 real estate NC; Jane 51 F NC; Dennis 23 M farmer MO; Bennett 21 M farmer MO; Elizabeth 14 and M L 14 female MO marked twins; G W 16 M farmer MO; Aba (tentative) 14 F MO; Sarah 7 F MO. Five younger persons school mark. Census gives no relationships.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1860 census — Roberts household",
+      "date": "1860-07-07 (best reading)",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GBSH-TCM",
+      "sourceReference": "US census Clay County Galatin township Missouri City post office, Schedule 1 p178 family1223 lines4–12 img470/542",
+      "summary": "Moses Roberts 61 M farmer, $7000 real estate (best reading), $500 personal, NC; Jane 61 F NC; Dennis 25 M labourer NC (NOT Louella's deceased father); Mary Lane 23 F NC; Geo W Trop 20 M $100 personal NC; Elizabeth Trop 23 F NC; John 7, James 4, Moses 1 Trop Kansas Territory. Relationship not stated.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Moses Roberts 61 M farmer, $7000 real estate (best reading), $500 personal, NC; Jane 61 F NC; Dennis 25 M labourer NC (NOT Louella's deceased father); Mary Lane 23 F NC; Geo W Trop 20 M $100 personal NC; Elizabeth Trop 23 F NC; John 7, James 4, Moses 1 Trop Kansas Territory. Relationship not stated.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1863 administration bond and heirs",
+      "date": "1863-09-09",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9XY-X",
+      "sourceReference": "Clay County probate CF12-39; DGS 007632843 image 559",
+      "summary": "Joseph Roberts and Baruch Prather principals; Wm Russell and J.B. Gotcher sureties. Bond six thousand five hundred dollars ($6,500; five hundred inserted), administration de bonis non with will annexed, estate remaining unadministered by Andrew R Murray and Joseph Roberts late executors. Sworn affidavit: “a widow Jane Roberts and the following children viz Polina Davis [interlineation residing in the State of Kansas, placement suggests Polina], Nancy Prather, Joseph Roberts, Thomas Roberts, Bennett Roberts, Elizabeth Tropp [best reading], Adaline Roberts and Mary Eaglehoof residing in Clay County Missouri.” No statement regarding Dennis (already deceased) or his mother. Clerk Ephraim D Murray (best reading).",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Joseph Roberts and Baruch Prather principals; Wm Russell and J.B. Gotcher sureties. Bond six thousand five hundred dollars ($6,500; five hundred inserted), administration de bonis non with will annexed, estate remaining unadministered by Andrew R Murray and Joseph Roberts late executors. Sworn affidavit: “a widow Jane Roberts and the following children viz Polina Davis [interlineation residing in the State of Kansas, placement suggests Polina], Nancy Prather, Joseph Roberts, Thomas Roberts, Bennett Roberts, Elizabeth Tropp [best reading], Adaline Roberts and Mary Eaglehoof residing in Clay County Missouri.” No statement regarding Dennis (already deceased) or his mother. Clerk Ephraim D Murray (best reading).",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1867 supplemental inventory — kitchen",
+      "date": "1867-06-05",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9D2-X",
+      "sourceReference": "Clay County probate CF12-39; DGS 007632843 image 610",
+      "summary": "Additional inventory, 5 June; cash on hands $139.85, gold $42.50, silver $0.75; kettle and hooks, stone churn, stone jar, stew kettle, oven, 2 skillets, brass kettle, castor, 2 preserve dishes, waiter (tray), 2 bowls, pair candle molds, sugar bowl, 2 dishes and 4 plates, 3 dishes, sundry glasses, bottles and sundries, coffee pot and pipkin, dinner table.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Additional inventory, 5 June; cash on hands $139.85, gold $42.50, silver $0.75; kettle and hooks, stone churn, stone jar, stew kettle, oven, 2 skillets, brass kettle, castor, 2 preserve dishes, waiter (tray), 2 bowls, pair candle molds, sugar bowl, 2 dishes and 4 plates, 3 dishes, sundry glasses, bottles and sundries, coffee pot and pipkin, dinner table.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1867 supplemental inventory — furnishings and textiles",
+      "date": "1867-06-05",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9D2-B",
+      "sourceReference": "Clay County probate CF12-39; DGS 007632843 image 611",
+      "summary": "Knives, forks and spoons; bread tray, meal barrel, 7 chairs, rocking chair, big wheel, little wheel, reel, box of sundries, 2 baskets, 2 trunks, wooden clock, mirror, table and cover, little table, chest, bureau, 2 bedsteads, 5 feather beds, 4 straw ticks, 9 pillows and bolsters, 13 blankets, 9 quilts, 4 coverlids, 1 counterpane, 12 sheets (number best reading), 5 pillow slips. Wheels in context likely spinning wheels.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Knives, forks and spoons; bread tray, meal barrel, 7 chairs, rocking chair, big wheel, little wheel, reel, box of sundries, 2 baskets, 2 trunks, wooden clock, mirror, table and cover, little table, chest, bureau, 2 bedsteads, 5 feather beds, 4 straw ticks, 9 pillows and bolsters, 13 blankets, 9 quilts, 4 coverlids, 1 counterpane, 12 sheets (number best reading), 5 pillow slips. Wheels in context likely spinning wheels.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1867 supplemental inventory — tools and stock",
+      "date": "1867-06-05",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9XL-Y",
+      "sourceReference": "Clay County probate CF12-39; DGS 007632843 image 612",
+      "summary": "5 towels, 2 table cloths, 2 bed spreads, cards and hackle, cotton yarn, 2 quilts unquilted and 1 spread (best reading), 50 yards carpeting, 2 bee hives, small bedstead, door lock, steel trap, wheat fan, wagon, cook stove, square table and steelyards, white mare, sheep (no quantity), briar scythe, cupboard, chair, 2 tubs, coffee mill, lard can, lady’s saddle; appraiser statement crossed out; Joseph Roberts mark, Sidney Summers and Fields Kindred (best readings).",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: 5 towels, 2 table cloths, 2 bed spreads, cards and hackle, cotton yarn, 2 quilts unquilted and 1 spread (best reading), 50 yards carpeting, 2 bee hives, small bedstead, door lock, steel trap, wheat fan, wagon, cook stove, square table and steelyards, white mare, sheep (no quantity), briar scythe, cupboard, chair, 2 tubs, coffee mill, lard can, lady’s saddle; appraiser statement crossed out; Joseph Roberts mark, Sidney Summers and Fields Kindred (best readings).",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1867 inventory certification",
+      "date": "1867-07-20",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9XL-5",
+      "sourceReference": "Clay County probate CF12-39; DGS 007632843 image 613",
+      "summary": "Joseph Roberts executor of Moses Roberts deceased certifies foregoing is full inventory and description of all additional property and estate belonging to estate that has come to his possession or knowledge since filing original inventory; affiant further says he was not indebted or bound in any contract to deceased at time of death except as stated in inventory. Joseph signs by mark; sworn 20 July 1867. Endorsement filed July 20 1867, approved and recorded Book A p411, August 7 1867 p527 (best reading).",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Joseph Roberts executor of Moses Roberts deceased certifies foregoing is full inventory and description of all additional property and estate belonging to estate that has come to his possession or knowledge since filing original inventory; affiant further says he was not indebted or bound in any contract to deceased at time of death except as stated in inventory. Joseph signs by mark; sworn 20 July 1867. Endorsement filed July 20 1867, approved and recorded Book A p411, August 7 1867 p527 (best reading).",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1867 guardian bond — Luella Roberts",
+      "date": "1867-08-07",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9L9-Y3QX?cat=1181848&view=explore&lang=en&groupId=M99P-1F5",
+      "sourceReference": "Clay County guardian bond Luella Roberts, guardianship records 1865–76 p137, DGS007632327 item5 img747",
+      "summary": "Bennett Roberts guardian, Baruch Prather and Joseph Roberts sureties; $2400 bond, approved Sept 2 1867; corroborates estate cluster, not new parentage.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Bennett Roberts guardian, Baruch Prather and Joseph Roberts sureties; $2400 bond, approved Sept 2 1867; corroborates estate cluster, not new parentage.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "Probate proof of will",
+      "date": "4 March 1861",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DY-P",
+      "sourceReference": "Clay County probate CF12-39 box 81 file 8; DGS 007632843 image 536",
+      "summary": "At Liberty, on 4 March 1861, two witnesses testified to execution of the will and capacity; probate judge deemed proof sufficient to establish will. No precise date or place of death stated; bounds death 16 Feb–4 Mar 1861.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] Proof of will ... State of Missouri County of Clay ... In Vacation of the Probate of Clay County Missouri March 4th AD 1861. Be it Remembered that on the 4th Day of March AD 1861 personally appeared before me the undersigned [struck out] James C Ventr[ies?] Judge of the Probate Court of said County John Vantrees and Joseph Fugitt two of the subscribing witnesses to the annexed Will of Moses Roberts and being by me first duly sworn depose and say that the said Moses Roberts the Testator subscribed the same in their presence and published the said Will or instrument of writing as his last will and Testament that he the said Testator was at the time of publishing his said will of sound mind and more than twenty one years of age and that they the said deponents attested the said will as witnesses thereto by subscribing their names to the same in the presence of said Testator and at his request ... which proof is deemed by me sufficient to establish said will ... at office in the City of Liberty this 4th Day of March AD 1861 [judge and deputy signatures, spellings uncertain].\nTranslation: At Liberty, on 4 March 1861, two witnesses testified to execution of the will and capacity; probate judge deemed proof sufficient to establish will. No precise date or place of death stated; bounds death 16 Feb–4 Mar 1861.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1869 final estate settlement",
+      "date": "8 June 1869",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9L9-YQKC",
+      "sourceReference": "Clay County probate final account DGS 007632318 item 2 image 260",
+      "summary": "Baruch Prather surviving administrator with will annexed; $939.39 due estate, $50 reserve; Jane Roberts legacy $55 plus $40.35 interest.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected fields summarized; full diplomatic transcription not certified]\nTranslation: Baruch Prather surviving administrator with will annexed; $939.39 due estate, $50 reserve; Jane Roberts legacy $55 plus $40.35 interest.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1860 agricultural census — page 45",
+      "date": "July 1860",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.sos.mo.gov/CMSImages/Archives/Census/Ag_1860/Ag_1860_Clay.pdf#page=45",
+      "sourceReference": "Schedule 4, pp45–46, row23, Galatin [Gallatin] Township, Clay County, Missouri; enumerated 4 July 1860 (best reading); production year ending June 1, 1860",
+      "summary": "70 improved and 120 unimproved acres (190 total), $7,000 farm cash value, $100 farm implements/machinery, 6 horses, 4 milk cows, 4 working oxen, 15 other cattle, 7 sheep (best reading), 30 swine, $600 livestock value (best reading); 1,500 bushels Indian corn and 21 lb wool. Other columns blank.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] Moses Roberts | 70 | 120 | 7000 | 100 | 6 | [blank] | 4 | 4 | 15 | 7 [best reading, differs from search extraction of 2] | 30 | 600 [best reading] | [blank] | [blank] | 1500 | [blank] | [blank] | [blank] | [blank] | 21\nTranslation: 70 improved and 120 unimproved acres (190 total), $7,000 farm cash value, $100 farm implements/machinery, 6 horses, 4 milk cows, 4 working oxen, 15 other cattle, 7 sheep (best reading), 30 swine, $600 livestock value (best reading); 1,500 bushels Indian corn and 21 lb wool. Other columns blank.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    },
+    {
+      "kind": "source",
+      "title": "1860 agricultural census — page 46",
+      "date": "July 1860",
+      "sourceLevel": "original",
+      "sourcePage": "https://www.sos.mo.gov/CMSImages/Archives/Census/Ag_1860/Ag_1860_Clay.pdf#page=46",
+      "sourceReference": "Schedule 4, pp45–46, row23, Galatin [Gallatin] Township, Clay County, Missouri; enumerated 4 July 1860 (best reading); production year ending June 1, 1860",
+      "summary": "30 bushels Irish potatoes, 100 lb butter, $19 homemade manufactures (best reading), $170 value of animals slaughtered; remaining fields blank.",
+      "place": "Clay County, Missouri",
+      "transcription": "Original: [selected reading; complete diplomatic line-by-line transcription not certified] [blank] | 30 | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | 100 | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | [blank] | 19 [best reading] | 170\nTranslation: 30 bushels Irish potatoes, 100 lb butter, $19 homemade manufactures (best reading), $170 value of animals slaughtered; remaining fields blank.",
+      "provenance": "Record inspected; privately retained copy. Public link and selected reading only.",
+      "previewStatus": "source-link-only"
+    }
+  ],
+  "biography": "Moses Roberts was born about 1799 in North Carolina, according to the ages and birthplaces recorded for him in the United States censuses of 1850 and 1860. The exact date, county of birth, and names of his parents are unknown. His wife Jane, who was recorded as the same age and also born in North Carolina, shared his life in Missouri. The date and place of their marriage and Jane's maiden surname have not been established. There is no surviving account of Moses's childhood or schooling. He signed later legal instruments with a mark, although that alone does not establish the extent of his education.\n\nA possible glimpse of his family appears in the 1830 census of Clay County, Missouri, where a household headed by a man whose name was written Moses Robards contained eight people. A household entered under Moses Roberts in the same county in 1840 contained twelve, and four people were reported as engaged in agriculture. The adult age brackets advance by ten years, which supports continuity between these two entries. Their ages differ somewhat from the later censuses, however, and the younger age groups do not fit all the subsequently identified children. Neither early schedule identifies the individual members. These households probably belonged to the same family, but their exact composition cannot be reconstructed from the early census entries.\n\nThe first independently dated land purchase places Moses firmly in Clay County. On 14 November 1832 Missouri issued him a patent for eighty acres, the western half of the northwest quarter of section sixteen, township fifty, range thirty-two. He paid one hundred dollars, at a price of one dollar and twenty-five cents per acre, for land that had been set aside to support township schools. The following year's county tax record listed the same eighty acres in his name. By 1839 three tracts totaling two hundred acres were listed for Moses in that township and range, including the eighty-acre tract. These entries trace his holdings rather than the location of his dwelling.\n\nMoses and Jane's family became established in Clay County. On 20 March 1849 they conveyed eighty acres to Dennis Roberts for two hundred dollars. They were explicitly identified as husband and wife, and each signed by mark. The recorded deed did not identify Dennis's relationship to them; that evidence appears in Moses's later will. Another Missouri school-land patent dated 17 November 1849 describes one hundred and twenty acres, purchased at the same price per acre and paid for in full. It includes the eighty acres covered by the 1832 patent and a neighboring forty-acre tract. The reason for the overlap is not known, so the entire later grant cannot simply be added to the earlier purchase as new land.\n\nOn 19 August 1850 Moses was recorded in Liberty Township as a farmer, aged fifty-one, with real estate valued at two thousand dollars. Jane was also fifty-one. Dennis, aged twenty-three, Bennett, aged twenty-one, and several younger residents shared their dwelling. Dennis and Bennett were recorded as Missouri-born farmers. Elizabeth and M. L. Roberts, both fourteen, were marked as twins. At that date the census did not state relationships between household members. Moses's testament, written eleven years later, is what identifies Dennis as his son and Jane as Bennett's mother. It does not identify Dennis's biological mother.\n\nThe 1860 census placed Moses and Jane in Gallatin Township, Clay County. Moses, then sixty-one, reported farming and real estate valued at about seven thousand dollars. The agricultural schedule for the same township and year gives a remarkably specific view of the operation: seventy acres of improved land and one hundred and twenty unimproved acres, with about one hundred dollars invested in implements and machinery. He reported six horses, four milk cows, four working oxen, fifteen other cattle, sheep, and thirty swine. Production included fifteen hundred bushels of corn, thirty bushels of Irish potatoes, twenty-one pounds of wool, and one hundred pounds of butter. The account also records the value of household manufactures and animals slaughtered. The corn, livestock, dairy products, and wool show the varied work of the farm. These figures describe the holding in that particular year, not his lifelong property or the precise site of his house.\n\nThe family had already suffered a loss. Dennis married Rebecca Pond in 1854 and died in 1855, leaving a widow and his little daughter, Louisa Jane, later known as Louella Roberts Prather. Moses signed his will on 16 February 1861. After the payment of his debts he provided for Jane to occupy his residence farm throughout her lifetime, with what livestock and farming utensils she needed. He wished Bennett to remain on the farm with his mother and manage it, receiving what was produced beyond the family's support, and directed that Bennett receive one hundred dollars for work and services already rendered. Jane was also to receive the annual interest from Moses's cash holdings.\n\nMoses gave twenty-five dollars to his granddaughter Luisa, naming her expressly as the daughter of his deceased son Dennis and requiring security from her guardian before payment. He directed that the remainder after Jane's death be divided equally among eight surviving children: Nancy, wife of Baruch Prather; Joseph Roberts; Paulina, wife of Daniel Davis; Thomas Roberts; Bennett Roberts; Elizabeth, wife of George W. Lopp; Mary Roberts; and Susan A. Roberts, wife of Joseph A. Roberts. Thomas was allowed to use the separate tract where he was living until 1 March 1862. Joseph Roberts and Andrew R. Murray were appointed executors. The family's own occupations, household arrangements, and the legacies for Jane and Luisa emerge with unusual clarity from this document.\n\nThe will was proved at Liberty on 4 March 1861, when two of the witnesses testified to its execution. Moses died between the signing of the will and that probate date; the exact day, place, and burial site are not known. His estate took years to settle. In September 1863 Joseph Roberts and Baruch Prather became responsible for completing its administration, giving a bond of six thousand five hundred dollars and identifying Jane and the eight surviving children. Later records use variant given names and surnames for some of the daughters, which do not by themselves establish separate children.\n\nA supplementary inventory made in June 1867 preserves a vivid picture of the household through its possessions. The listed objects included a wooden clock, a mirror, chairs, a rocking chair, a chest, a bureau, feather beds, blankets and quilts, spinning wheels and a reel, carding tools, cotton yarn, a stone churn, candle molds, a wheat fan, beehives, a wagon, and a white mare. The list includes a lady's saddle and a cook stove. This inventory was made six years after Moses's death, and it is additional estate property rather than a complete snapshot of everything he owned when he died. A surviving administrator's final account in 1869 documents the continuing administration and payment of legacies. Through land records, census entries, his testament, and the records of his estate, Moses's life can be traced as that of a North Carolina-born farmer whose family's roots became firmly established in Clay County, Missouri.",
+  "researchEvidence": [
+    {
+      "type": "person-record",
+      "url": "https://www.familysearch.org/en/tree/person/details/K4FV-BPV",
+      "detail": "Identity matches household in 1850 and testament, but unsupported middle initial and paternal tree claim are not used. The separate later Dennis profile is not conflated with the deceased son."
+    },
+    {
+      "type": "person-record",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99LS-G9DR-X",
+      "detail": "Testament explicitly identifies Dennis as deceased son and Luisa as granddaughter; Jane’s maternity only explicit for Bennett. No speculative extra parent added."
+    }
+  ]
+});
+DATA.edges.push({"a":"dennis_roberts","b":"moses_roberts","confidence":"strong"});
+
 const stats=validate();
 function read(){return JSON.parse(JSON.stringify(DATA));}
 function person(id){const p=DATA.nodes.find(n=>n.id===id);return p?JSON.parse(JSON.stringify(p)):null;}

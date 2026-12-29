@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "atlas-canonical-family-data.js",
-  "revision": "2026-12-24 Dennis Roberts parentage",
+  "revision": "2026-12-29 Moses Roberts parentage",
   "nodes": [
     {
       "id": "abram_weldon_1838",
@@ -756,6 +756,14 @@
       "collateral": false
     },
     {
+      "id": "moses_roberts",
+      "name": "Moses Roberts",
+      "years": "c. 1799–1861",
+      "branch": "Hill / Prather",
+      "confidence": "strong",
+      "collateral": false
+    },
+    {
       "id": "nannie_reed",
       "name": "Nannie Ella Mae Reed Hill",
       "years": "c. 1888/89–? (unverified)",
@@ -1169,6 +1177,11 @@
     {
       "a": "della_ray",
       "b": "james_wilford_ray",
+      "confidence": "strong"
+    },
+    {
+      "a": "dennis_roberts",
+      "b": "moses_roberts",
       "confidence": "strong"
     },
     {
