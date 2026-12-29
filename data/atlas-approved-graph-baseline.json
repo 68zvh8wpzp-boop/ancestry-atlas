@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "atlas-canonical-family-data.js",
-  "revision": "2026-12-29 Moses Roberts parentage",
+  "revision": "2026-12-29 Nannie Reed first marriage, death and confirmed Stephen Reed / Martha Brewer parentage",
   "nodes": [
     {
       "id": "abram_weldon_1838",
@@ -708,6 +708,14 @@
       "collateral": false
     },
     {
+      "id": "martha_brewer",
+      "name": "Martha Ann Brewer Reed",
+      "years": "1857–1921",
+      "branch": "Hill / Brewer",
+      "confidence": "confirmed",
+      "collateral": false
+    },
+    {
       "id": "mary_ann",
       "name": "Mary Ann Dennis",
       "years": "1844–1919",
@@ -766,9 +774,9 @@
     {
       "id": "nannie_reed",
       "name": "Nannie Ella Mae Reed Hill",
-      "years": "c. 1888/89–? (unverified)",
+      "years": "1888–1957",
       "branch": "Hill / Reed",
-      "confidence": "strong",
+      "confidence": "confirmed",
       "collateral": false
     },
     {
@@ -905,6 +913,14 @@
       "years": "early 1500s",
       "branch": "Seje / Seye",
       "confidence": "frontier",
+      "collateral": false
+    },
+    {
+      "id": "stephen_reed",
+      "name": "Stephen C. Reed (Cissney reported)",
+      "years": "c. 1858–1925 (death reported)",
+      "branch": "Hill / Reed",
+      "confidence": "confirmed",
       "collateral": false
     },
     {
@@ -1503,6 +1519,16 @@
       "a": "morten_pedersen_1771",
       "b": "peder_mortensen_1784",
       "confidence": "provisional"
+    },
+    {
+      "a": "nannie_reed",
+      "b": "martha_brewer",
+      "confidence": "confirmed"
+    },
+    {
+      "a": "nannie_reed",
+      "b": "stephen_reed",
+      "confidence": "confirmed"
     },
     {
       "a": "niels_olufsen",
