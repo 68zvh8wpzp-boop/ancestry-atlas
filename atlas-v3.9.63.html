@@ -954,11 +954,12 @@ window.addEventListener('error',function(e){
 <div id="docModal" class="doc-modal" role="dialog" aria-modal="true" aria-label="Original photograph or document" aria-hidden="true"><button id="docClose" class="doc-close" type="button" aria-label="Close media viewer">×</button><div class="doc-panel"><img id="docImage" alt="Genealogy source document"><iframe id="docPdf" title="Document PDF preview" style="display:none" loading="lazy"></iframe><div id="docMeta" class="doc-meta"></div><div id="albumViewerLabel" class="album-label" style="display:none"></div><div id="albumViewerNav" class="album-detail-nav" style="display:none"><button id="albumPrev">← Previous</button><button id="albumNext">Next →</button></div><button id="jumpToPerson" class="jump-person" style="display:none">Show person in tree</button></div></div>
 </div>
 
-<script src="atlas-canonical-family-data.js?v=20261229-nannie-private&amp;grace=20261213-census-documents-v2&amp;prather=20261218-john-gallery&amp;louella=20261222-louella-brining-account"></script>
-<script src="atlas-louella-private-media-20261224.js?v=20261229-nannie-private"></script>
-<script src="atlas-dennis-private-media-20261224.js?v=20261229-nannie-private"></script>
-<script src="atlas-moses-private-media-20261229.js?v=20261229-nannie-private"></script>
-<script src="atlas-nannie-private-media-20261229.js?v=20261229-nannie-private"></script>
+<script src="atlas-canonical-family-data.js?v=20261230-martha-private&amp;grace=20261213-census-documents-v2&amp;prather=20261218-john-gallery&amp;louella=20261222-louella-brining-account"></script>
+<script src="atlas-louella-private-media-20261224.js?v=20261230-martha-private"></script>
+<script src="atlas-dennis-private-media-20261224.js?v=20261230-martha-private"></script>
+<script src="atlas-moses-private-media-20261229.js?v=20261230-martha-private"></script>
+<script src="atlas-nannie-private-media-20261229.js?v=20261230-martha-private"></script>
+<script src="atlas-martha-private-media-20261230.js?v=20261230-martha-private"></script>
 <script>
 // Ancestry Atlas v1.8.9 — evidence-sync update; research corrections preserve uncertainty. Research corrections preserve uncertainty; no unsupported lineage was promoted.
 const DATA = window.AtlasCanonicalGraph.read();
@@ -1371,7 +1372,8 @@ function renderEvidence(n){
   // All person-page documents use one live, ID-keyed artifact projection.
   const canonicalEv=window.AtlasArtifactIndex?.forPerson(n.id) || n.evidence || [];
   const privateNannie=n.id==='nannie_reed'?(window.AtlasNanniePrivate?.media()||[]):[];
-  const ev=n.id==='nannie_reed'?[...canonicalEv.filter(e=>!privateNannie.some(p=>p.sourcePage===e.sourcePage)),...privateNannie]:n.id==='louella_roberts_prather'?[...canonicalEv,...(window.AtlasLouellaPrivate?.media()||[])]:n.id==='dennis_roberts'?[...canonicalEv,...(window.AtlasDennisPrivate?.media()||[])]:n.id==='moses_roberts'?[...canonicalEv,...(window.AtlasMosesPrivate?.media()||[])]:canonicalEv;
+  const privateMartha=n.id==='martha_brewer'?(window.AtlasMarthaPrivate?.media()||[]):[];
+  const ev=n.id==='martha_brewer'?[...canonicalEv.filter(e=>!privateMartha.some(p=>p.sourcePage===e.sourcePage)),...privateMartha]:n.id==='nannie_reed'?[...canonicalEv.filter(e=>!privateNannie.some(p=>p.sourcePage===e.sourcePage)),...privateNannie]:n.id==='louella_roberts_prather'?[...canonicalEv,...(window.AtlasLouellaPrivate?.media()||[])]:n.id==='dennis_roberts'?[...canonicalEv,...(window.AtlasDennisPrivate?.media()||[])]:n.id==='moses_roberts'?[...canonicalEv,...(window.AtlasMosesPrivate?.media()||[])]:canonicalEv;
   const ammonPreviewByTitle={
     'Bringing Mom and Dad Home':'assets/ammon-docs-preview/bringing-mom-and-dad-home-page-1.jpg',
     'Letters from Grandma Brenay':'assets/ammon-docs-preview/letters-from-grandma-brenay-page-1.jpg'
@@ -1397,6 +1399,7 @@ function renderEvidence(n){
   window.AtlasDennisPrivate?.mount(wrap,n,()=>renderEvidence(n));
   window.AtlasMosesPrivate?.mount(wrap,n,()=>renderEvidence(n));
   window.AtlasNanniePrivate?.mount(wrap,n,()=>renderEvidence(n));
+  window.AtlasMarthaPrivate?.mount(wrap,n,()=>renderEvidence(n));
   const addGroup=(label,list,kind)=>{
     if(!list.length)return;
     const title=document.createElement('div');
@@ -3323,7 +3326,7 @@ window.__EDWARD_JR_BIOGRAPHY={version:'20261017-jr-full-biography-1',wordCount:l
 <script src="atlas-2d-family.js?v=20261124-identity-guard-v2"></script>
 <script src="atlas-family-portrait-ui-20261123.js?v=20261124-portrait-contain-v1"></script>
 <script src="atlas-artifact-index-20261124.js?v=20261128-sync-t8"></script>
-<script src="atlas-four-doors-20261123.js?v=20261229-nannie-private&amp;reader=20261229-nannie-private"></script>
+<script src="atlas-four-doors-20261123.js?v=20261230-martha-private&amp;reader=20261230-martha-private"></script>
 <script id="aa-reader-init">
 (function(){
  if(!document.documentElement.classList.contains("aa-reader")){
