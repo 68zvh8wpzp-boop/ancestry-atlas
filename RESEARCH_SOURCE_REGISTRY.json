@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "records": [
     {
       "id": "alpena-godfrey-naturalization-1917-1921",
@@ -4247,6 +4247,325 @@
       "researchDetailStatus": "private-original-preserved-no-repeat",
       "note": "NARA M432 roll 396, FS film 443604, DGS 004200556 item 2 image 25/182, manuscript p62 stamped 312, Liberty Township, Clay County Missouri, 19 Aug 1850, dwelling/family 156, lines 12–20. Moses 51 and Jane 51 born NC; Dennis line 14 age 23 farmer born Missouri; Bennett 21 farmer, Elizabeth 14 and M L 14 twins, G W 16 farmer, Aba 14, Sarah 7 all Missouri. Moses's real estate $2000. Index reports Dennis line 17 but manuscript line 14. Census supports estimated 1827 birth (not exact), contradicting unsourced tree 1822–24; relationships not stated in census, father's 1861 will and later guardianship independently link family. Original privately retained. No relationship inferred from co-residence alone.",
       "evidence": "github:research/dennis-roberts-person-page-tranche-01-20261224.md"
+    },
+    {
+      "id": "reed-1860-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "1860 census — Abraham Reed household",
+      "sourceKeys": [
+        "fs:ark:3:1:33S7-9BSD-5DZ",
+        "fs:ark:1:1:MH8M-274"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-9BSD-5DZ",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Abraham 41 Ohio; Catharine 39 Pennsylvania; Stephen 2 Illinois; children Cynthia, Matilda, Abraham and others in household. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1870-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "1870 census — Abraham Reed household head, p11; 1870 census — Abraham Reed household continuation, p12",
+      "sourceKeys": [
+        "fs:ark:3:1:S3HY-DYJ9-6J9",
+        "fs:ark:3:1:S3HY-DYJ9-FP5",
+        "fs:ark:1:1:M46M-PZ8"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-DYJ9-6J9",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Abram Reed, 51, farmer, Ohio; dwelling 78 family 76. Household continues on next page. Catherine 49 Pennsylvania; Abram 14 Illinois; Sicily 12 Illinois; David 10 Missouri; Manerva 9 Missouri. Sicily is written in manuscript. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1900-fulton",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL",
+        "L44C-QGH"
+      ],
+      "event": "1900 census — Fulton, Callaway County, Missouri",
+      "sourceKeys": [
+        "fs:ark:3:1:S3HY-63L7-MJZ",
+        "fs:ark:1:1:M3H1-MC9"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-63L7-MJZ",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Cisseny S Reed (best reading), Oct 1857, 42, married 21 years, Illinois, father Ohio and mother Pennsylvania; tie hacker; Martha, Louis, Annie, Clarence. Likely same family as Cedar enumeration; dates and birthplaces conflict. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1925-death",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "Missouri death certificate no. 29382 — Stephen C. Reed",
+      "sourceKeys": [
+        "missouri:death-certificate:1925:29382"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/images/archives/deathcerts/1925/1925_00031556.PDF",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Stephen C. Reed, widower, retired miner; 1219 Fourth Ave, St Joseph; born Sept 1 1858 Monroe Illinois; age conflicts. Father Abraham Reed, Columbus Ohio; mother maiden unknown, Pennsylvania. Informant Mrs Etta Johns; died Oct 23 1925; buried Mt Auburn Oct 26. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1925-obituary",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "St. Joseph Gazette funeral notice clipping — Stephen Reed",
+      "sourceKeys": [
+        "findagrave:memorial:103062087",
+        "findagrave:photo:352404044",
+        "fs:ark:1:1:QVLT-MKDN",
+        "newspaper:st-joseph-gazette:1925-10-25:p3"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.findagrave.com/memorial/103062087/stephen-cisseny-reed#view-photo=352404044",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Reed, Stephen, 67; address 1219 Fourth Ave, daughter Etta Johns; son Charles Reed, daughter Minnie Hill, sister Cynthia Park, brother Abe Reed; burial Mount Auburn. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-beck-1842-marriage",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "1842 marriage — Abraham Reed and Catharine Beck",
+      "sourceKeys": [
+        "fs:ark:3:1:939K-BJSM-PQ",
+        "fs:ark:1:1:XDPK-XLK",
+        "fs:ark:1:1:XDPK-XL2"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:939K-BJSM-PQ",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Abraham Reed to Catharine Beck; groom sworn as to age, lady’s father present and consents (unnamed). Joined in marriage 16 January 1842, David Jenkins J.P. (best reading). Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-parker-1929-death",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-GPC",
+        "LVLN-3W8"
+      ],
+      "event": "Missouri death certificate no. 40172 — Cynthia Ann Reed Parker",
+      "sourceKeys": [
+        "missouri:death-certificate:1929:40172"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/images/archives/deathcerts/1929/1929_00041289.PDF",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Cynthia Ann Parker, born May 3 1849 Indiana; father Abraham Reed Ohio; maiden name mother Catherine Beck Pennsylvania; informant Abe Reed Gallatin; died Dec 16 1929. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1920-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "1920 census — Stephen and Martha Reed, 1214 Grand Avenue",
+      "sourceKeys": [
+        "fs:ark:3:1:33SQ-GRXH-QPJ",
+        "fs:ark:1:1:M849-ZH6"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRXH-QPJ",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Reed S. C. head 61 married IL OH OH trackman St. Railway; Martha wife 62 married IL IL IL. Grand Ave 1214; dwelling124 family132 (lines38–39). Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-lucy-johns-1920-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7P-NC9",
+        "GFT2-MS9"
+      ],
+      "event": "1920 census — Lucy E. Johns, 1219 Fourth Avenue",
+      "sourceKeys": [
+        "fs:ark:3:1:33S7-9RXH-SP",
+        "fs:ark:1:1:M849-KXF"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-9RXH-SP",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Johns William S. head 43 Ohio Ohio Ohio; Lucy E. wife 42 Missouri Missouri Illinois; Fourth Ave 1219; dwelling206 family231. Same address as Stephen’s 1925 death and daughter Etta Johns. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-brewer-1877-marriage",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "1877 marriage certificate, Daviess County, page 264; 1877 marriage index — Brewer and Reed; 1877 marriage certificate — filing continuation, p265; 1877 marriage index — Reed and Brewer (groom-side)",
+      "sourceKeys": [
+        "fs:ark:3:1:3QS7-L94R-ZW41",
+        "fs:ark:3:1:3QSQ-G9CT-G14Y",
+        "fs:ark:3:1:3QS7-L94R-ZW7J",
+        "fs:ark:3:1:3QS7-L9CT-YVRG",
+        "fs:ark:1:1:V2DG-K26",
+        "fs:ark:1:1:66DC-9G4W",
+        "fs:ark:1:1:WPHG-PRPZ",
+        "fs:ark:1:1:WPHL-F56Z",
+        "fs:ark:1:1:66DZ-CY1S",
+        "fs:ark:1:1:WPC4-19ZM",
+        "fs:ark:1:1:WPCH-WVW2",
+        "fs:ark:1:1:Q2ZS-JMQM",
+        "fs:ark:1:1:V2DG-K2X",
+        "fs:ark:1:1:66DC-9G44",
+        "fs:ark:1:1:WPHG-PRT2",
+        "fs:ark:1:1:WPHL-F5N2",
+        "fs:ark:1:1:66DZ-CY13",
+        "fs:ark:1:1:WPC4-196Z",
+        "fs:ark:1:1:WPCH-WVZM",
+        "fs:ark:1:1:Q2ZS-JMQS"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L94R-ZW41",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Marriage April 5, 1877; certificate signed April 18. Both lived in Monroe Township. Ceremony at the groom’s father’s residence; father not named. The bride’s parents are not named. Filing endorsement on adjoining page 265 separately captured: April 20, 1877. Index locates the filing page of the same marriage; corroborates names/date, does not name parents. The marriage was solemnized April 5, certificate signed April 18, filed April 20, 1877. Same original event and continuation, not independent certificate. Reciprocal groom-side manuscript index; April 5 1877, book C page 265 points to the same certificate and its filing endorsement. No parental names. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1880-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "1880 census — Sheridan Township, Daviess County, Missouri",
+      "sourceKeys": [
+        "fs:ark:3:1:33S7-9YBJ-9ZZD",
+        "fs:ark:1:1:M66B-HMD",
+        "fs:ark:1:1:M66B-HM6"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33S7-9YBJ-9ZZD",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Martha Ann is Stephen’s wife in his household. Two girls are identified as daughters of the head, not independent proof of both parents. Cora’s reported age predates the 1877 marriage. Martha’s parents both reported Illinois. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1900-cedar-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL",
+        "L44C-QGH"
+      ],
+      "event": "1900 census — Cedar Township, Boone County, Missouri",
+      "sourceKeys": [
+        "fs:ark:3:1:S3HY-661Q-P14",
+        "fs:ark:1:1:M3HL-Z39",
+        "fs:ark:1:1:M3HL-Z3S",
+        "fs:ark:1:1:M3HL-Z3Q"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:S3HY-661Q-P14",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "1900 Cedar household identifies Stephen and Martha as married and records Nannie as daughter. Nannie's later certificate independently names both parents. Compare Fulton enumeration nine days earlier; conflicting dates, marriage duration, parental birthplaces and children's names remain qualified. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-1910-household",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "1910 census — Richmond Township, Ray County, Missouri",
+      "sourceKeys": [
+        "fs:ark:3:1:33SQ-GRK3-FQP",
+        "fs:ark:1:1:M2BR-TPL",
+        "fs:ark:1:1:M2BR-TPG"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRK3-FQP",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Stephen and Martha were married 33 years; Martha reported five children, four living, conflicting with 1900 three/three. Sons Louis and Clarence in household; do not identify Warner as Clarence without corroboration. Both of Martha’s parents’ birthplaces Illinois. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-martha-1921-death",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "Missouri death certificate no. 28468 — Martha A. Reed",
+      "sourceKeys": [
+        "missouri:death-certificate:1921:28468"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/images/archives/deathcerts/1921/1921_00030899.PDF",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Martha A. Reed died in St. Joseph on 8 November 1921; husband Stephen C. Reed, informant, and burial Mount Auburn. Parents unknown. Compare 1920 census and newspaper notice address 1214 Grand Avenue. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "reed-martha-1921-observer",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL"
+      ],
+      "event": "St. Joseph Observer death notice — page 5",
+      "sourceKeys": [
+        "newspaper:st-joseph-observer:1921-11-12:p5"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://shsmo.newspapers.com/image/80093639/",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "The newspaper reports age 64 and address; no relatives named. Monday preceding Saturday publication was November 7; certificate reports Tuesday November 8. Keep both readings, do not silently reconcile. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
+    },
+    {
+      "id": "hill-nannie-1957-death",
+      "personId": "LV7L-R3D",
+      "relatedPersonIds": [
+        "LV7L-RQL",
+        "L44C-QGH"
+      ],
+      "event": "Missouri Standard Certificate of Death — Nannie Ella Hill",
+      "sourceKeys": [
+        "missouri:death-certificate:1957:39629"
+      ],
+      "status": "examined",
+      "sourceUrl": "https://www.sos.mo.gov/images/archives/deathcerts/1957/1957_00039629.PDF",
+      "originalRefs": [],
+      "researchDetailStatus": "private-original-preserved-no-repeat",
+      "note": "Contemporaneous civil death and burial evidence; retrospective birth and parental details. Independent of 1900 family census; explicitly confirms surname Brewer and Stephen/Stepen Reed as parents, thus adds two direct ancestors. Gallatin birthplace reported but not civil birth proof; conflicts with FamilySearch Fulton and memorial Clay birth; death at Crescent Lake in Clay, not Gallatin in Daviess. Ross C. is consistent with Roscoe C. by 1940, draft and shared stone; informant uncertain. No inferred biological parentage for Roscoe. Native download was 63,492 bytes; Library create reports 88,458 bytes, likely PDF processing; exact native SHA here, no byte-identical Library claim. Related source citations reconciled; original media retained privately, no public copy.",
+      "evidence": "github:research/stephen-reed-person-page-closeout-20261230.md"
     }
   ],
   "tasks": [
@@ -5252,6 +5571,34 @@
       "next": "1850 census target resolved original. Reconcile exact Moses and Jane profile identities and Missouri birth estimate, distinguish 1860 namesake; then prioritize one distinct source for death interval or birth (not previously screened estate), and stage canonical placement with citations before closure. Technical media, Story and installed iPhone outstanding.",
       "tally": "16/82 (19.5%); Louella research B parked, technical audit remains open; Dennis not yet closed.",
       "census": "Original 1850 household, Dennis age 23 Missouri-born farmer in Moses/Jane household with Bennett; actual line 14, index 17. Do not repeat; estimate c1827 conflicts with unsourced c1823."
+    },
+    "stephen_reed_person_page_20261230": {
+      "date": "2026-12-30",
+      "personId": "LV7L-R3D",
+      "atlasId": "stephen_reed",
+      "researchStatus": "B",
+      "familySearchSources": 15,
+      "memories": 0,
+      "collaborateNotes": 1,
+      "sourceRegistryGroups": 16,
+      "privateDocumentImages": 20,
+      "confirmedNewDirectAncestors": [
+        {
+          "id": "LV7P-GPC",
+          "atlasId": "abraham_reed",
+          "name": "Abraham Reed",
+          "status": "open-own-audit"
+        },
+        {
+          "id": "LVLN-3W8",
+          "atlasId": "catherine_beck",
+          "name": "Catherine Beck Reed",
+          "status": "open-own-audit"
+        }
+      ],
+      "researchTally": "21/87 (24.1%) research A/B only, supersedes 20/85 (23.5%); technical whole-person closure and installed iPhone verification tracked separately",
+      "reason": "Birth predates normal civil registration; Monroe locality unresolved. Full 1925 Gazette issue resource via microfilm or paid archival copy; contributed clipping already preserved. No new meaningful free direct-line original lead found. Exact name and collateral aliases qualified.",
+      "noRepeat": "10 newly secured originals plus 10 reused shared image items; 15 attached source citations reconciled. Do not re-harvest; use private custody ledger. No public original bytes. Next: Abraham Reed."
     }
   }
 }
