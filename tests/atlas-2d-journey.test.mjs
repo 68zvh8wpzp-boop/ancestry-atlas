@@ -28,8 +28,8 @@ test("one canonical graph preserves all source-qualified people, links and unres
   const graph=canonicalGraph();
   assert.match(html,/const DATA = window\.AtlasCanonicalGraph\.read\(\)/);
   assert.ok(!html.includes('const DATA = {"nodes"'),"No second graph inside person UI");
-  assert.equal(graph.nodes.length,125);
-  assert.equal(graph.edges.length,129);
+  assert.equal(graph.nodes.length,127);
+  assert.equal(graph.edges.length,131);
   const ids=new Set(graph.nodes.map(n=>n.id));
   assert.equal(ids.size,graph.nodes.length);
   for(const id of [
@@ -47,6 +47,7 @@ test("one canonical graph preserves all source-qualified people, links and unres
     "morten_pedersen_1771|peder_mortensen_1784",
     "morten_pedersen_1771|mette_jorg",
     "brenay_esther|charles_albert","brenay_joan|marian_skinner",
+    "stephen_reed|abraham_reed","stephen_reed|catherine_beck",
     "richard_francis_skinner|john_a_skinner_c1833",
     "richard_francis_skinner|marian_lewis_skinner_c1838"
   ])assert.ok(edgeKeys.has(key),"canonical relationship missing: "+key);
@@ -133,7 +134,7 @@ test("searchable Atlas records include unlinked relatives and research candidate
   vm.runInNewContext(await read("atlas-2d-layout.js"),sandbox);
   const snap=sandbox.window.AtlasCanonicalGraph.read();
   const mapped=sandbox.window.Atlas2DLayout.create(snap,"you");
-  assert.equal(snap.nodes.length,125);
+  assert.equal(snap.nodes.length,127);
   // Corrected biological links disconnect unsupported candidate branches;
   // those people remain in search without appearing as established ancestors.
   assert.equal(mapped.nodes.length,91);
