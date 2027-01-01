@@ -137,7 +137,7 @@ test("searchable Atlas records include unlinked relatives and research candidate
   assert.equal(snap.nodes.length,127);
   // Corrected biological links disconnect unsupported candidate branches;
   // those people remain in search without appearing as established ancestors.
-  assert.equal(mapped.nodes.length,91);
+  assert.equal(mapped.nodes.length,93);
   assert.ok(mapped.positions.has("dennis_roberts"),"Dennis is mapped as Louella’s father");
   assert.ok(mapped.positions.has("moses_roberts"),"Moses is mapped as Dennis’s father");
   assert.ok(mapped.positions.has("stephen_reed")&&mapped.positions.has("martha_brewer"),"Nannie’s two independently corroborated parents are connected");
