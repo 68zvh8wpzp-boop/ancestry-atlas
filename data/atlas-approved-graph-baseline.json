@@ -1,8 +1,16 @@
 {
   "schema": 1,
   "source": "atlas-canonical-family-data.js",
-  "revision": "2026-12-29 Nannie Reed first marriage, death and confirmed Stephen Reed / Martha Brewer parentage",
+  "revision": "2027-01-01 Reconcile documented Stephen Reed parentage and previously established marriages",
   "nodes": [
+    {
+      "id": "abraham_reed",
+      "name": "Abraham Reed",
+      "years": "c. 1819–after 1870",
+      "branch": "Hill / Reed",
+      "confidence": "confirmed",
+      "collateral": false
+    },
     {
       "id": "abram_weldon_1838",
       "name": "Abram (Abraham) Weldon",
@@ -200,6 +208,14 @@
       "name": "Caroline Amelia Owens",
       "years": "1821–1895",
       "branch": "Webb / Owens",
+      "confidence": "confirmed",
+      "collateral": false
+    },
+    {
+      "id": "catherine_beck",
+      "name": "Catherine Beck Reed",
+      "years": "c. 1821–after 1870",
+      "branch": "Hill / Reed",
       "confidence": "confirmed",
       "collateral": false
     },
@@ -918,7 +934,7 @@
     {
       "id": "stephen_reed",
       "name": "Stephen C. Reed (Cissney reported)",
-      "years": "c. 1858–1925 (death reported)",
+      "years": "c. 1858–1925",
       "branch": "Hill / Reed",
       "confidence": "confirmed",
       "collateral": false
@@ -1596,6 +1612,16 @@
       "confidence": "strong"
     },
     {
+      "a": "stephen_reed",
+      "b": "abraham_reed",
+      "confidence": "confirmed"
+    },
+    {
+      "a": "stephen_reed",
+      "b": "catherine_beck",
+      "confidence": "confirmed"
+    },
+    {
       "a": "thomas_d",
       "b": "franny_weldon",
       "confidence": "strong"
@@ -1653,6 +1679,12 @@
   ],
   "unions": [
     {
+      "a": "abraham_reed",
+      "b": "catherine_beck",
+      "label": "marriage",
+      "confidence": "confirmed"
+    },
+    {
       "a": "abram_weldon_1838",
       "b": "margaret_weldon_1852",
       "label": "marriage",
@@ -1679,6 +1711,12 @@
     {
       "a": "pierre_goulet_1846_candidate",
       "b": "louise_anne_tellier_1846",
+      "label": "marriage",
+      "confidence": "confirmed"
+    },
+    {
+      "a": "stephen_reed",
+      "b": "martha_brewer",
       "label": "marriage",
       "confidence": "confirmed"
     }
